@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>修复工作台 · TaskProof</title>
+<link rel="stylesheet" href="/studio.css">
+<script src="/studio.js" defer></script>
+</head>
+<body class="studio">
+@@SPRITE@@
+<a href="#main" class="skip">跳到工作区</a>
+<header class="barhead">
+ <div class="wrap navline">
+  <a class="brand" href="/studio">@@BRAND@@ TaskProof</a>
+  <nav aria-label="工作区" class="navgroup">
+   <a href="/studio" aria-current="page">{{dash}}修复工作台</a>
+   <button id="research" type="button" aria-haspopup="dialog">{{meter}}实验记录</button>
+   <a href="/">{{checks}}条件审批</a>
+  </nav>
+  <div class="navtools">
+   <span class="status" title="唯一模型：deepseek-flash。是否实时调用由提案来源决定。"><span class="led" aria-hidden="true"></span>DeepSeek Flash</span>
+   <span class="separator"></span>
+   <button id="refresh" type="button" class="icon-btn" aria-label="刷新记录" data-tip="刷新记录">{{refresh}}</button>
+   @@THEME@@
+  </div>
+ </div>
+</header>
+<main class="wrap" id="main">
+ <div class="heading">
+   <div class="row"><h1>修复工作台</h1><span class="build">v1.0</span></div>
+   <span class="guardrail">{{seal}} 只在临时副本上复测</span>
+ </div>
+ <p id="banner" role="status" aria-live="polite" hidden></p>
+ <div class="layout">
+  <aside>
+   <form id="create" class="panel setup">
+    <div class="spread section-title"><h2>{{filter}}会话配置</h2><span id="configMode" class="pill">免计费</span></div>
+    <div data-field="mode">
+     <span class="field-label" id="sourceLabel">提案来源</span>
+     <div class="seg" id="originTabs" role="group" aria-labelledby="sourceLabel">
+      <button type="button" data-value="recorded" aria-pressed="true">{{replay}}回放</button>
+      <button type="button" data-value="online" aria-pressed="false">{{bolt}}实时 API</button>
+     </div>
+     <select id="mode" tabindex="-1" aria-hidden="true" class="proxy"><option value="recorded">DeepSeek 回放</option><option value="online">实时 API</option></select>
+     <p class="hint" id="sourceHelp"></p>
+    </div>
+    <div><label class="field-label" for="task">函数任务</label><div class="select"><select id="task" required></select>{{down}}</div></div>
+    <div id="repeatBox" data-field="seed">
+     <span class="field-label" id="seedLabel">首轮记录</span>
+     <div class="seg trio" role="group" aria-labelledby="seedLabel">
+      <button type="button" data-value="1" aria-pressed="true">第 1 次</button><button type="button" data-value="2" aria-pressed="false">第 2 次</button><button type="button" data-value="3" aria-pressed="false">第 3 次</button>
+     </div>
+     <select id="seed" tabindex="-1" aria-hidden="true" class="proxy"><option value="1">第 1 次</option><option value="2">第 2 次</option><option value="3">第 3 次</option></select>
+    </div>
+    <div data-field="policy">
+     <div class="spread field-label"><span id="policyLabel">重试方式</span><span class="micro">最多 3 轮</span></div>
+     <div class="seg" role="group" aria-labelledby="policyLabel">
+      <button type="button" data-value="feedback" aria-pressed="true">带反例</button><button type="button" data-value="blind" aria-pressed="false">不反馈</button>
+     </div>
+     <select id="policy" tabindex="-1" aria-hidden="true" class="proxy"><option value="feedback">带反例</option><option value="blind">不反馈</option></select>
+    </div>
+    <button type="submit" id="new" class="primary" disabled>创建会话 {{right}}</button>
+   </form>
+   <section class="panel recent" aria-labelledby="past">
+    <div class="spread section-title"><h2 id="past">{{clock}}最近会话</h2><span id="total"></span></div>
+    <div id="history"></div>
+   </section>
+  </aside>
+  <div class="workspace">
+   <section class="panel intro" id="intro">
+    <div class="spotlight">
+     <div class="task-title">
+       <div class="eyebrow"><span class="dash"></span>任务预览 <span class="ghost">/</span> <span id="sceneNo">02 · 06</span></div>
+       <h2 id="previewHeading">列名转序号</h2>
+       <p id="previewGoal">列名不区分大小写。将输入转换为适合全大写字典的文本，再逆序换算列号。</p>
+       <div class="envline"><span>{{code}}Python</span><span>openpyxl 3.1.5</span></div>
+     </div>
+     <div class="visual">@@LAYERS@@</div>
+    </div>
+    <div class="specimen">
+     <div class="spread"><h3>故障现场</h3><span class="hint" id="previewPass"></span></div>
+     <div id="previewCode"></div>
+     <div id="specChecks"></div>
+    </div>
+    <ol class="path">
+     <li><span>{{file}}</span><div><b>读取提案</b><small id="pathHint">复用真实回答</small></div></li>
+     <li><span>{{fork}}</span><div><b>人工审批</b><small>逐行对比差异</small></div></li>
+     <li><span>{{seal}}</span><div><b>独立验收</b><small>执行三组测试</small></div></li>
+    </ol>
+   </section>
+   <section class="panel detail" id="detail" hidden tabindex="-1" aria-labelledby="title">
+     <div class="spread topmeta">
+      <div class="eyebrow"><span id="origin"></span></div>
+      <a id="download" class="smallbtn" download>{{save}}导出 JSON</a>
+     </div>
+     <div class="row titlebox"><h2 id="title"></h2><span class="tag" id="badge" aria-live="polite"></span></div>
+     <p id="goal"></p>
+     <div id="progress" class="progress" aria-label="三轮预算"></div>
+     <p id="identity" class="hint"></p>
+     <details id="baseline">
+      <summary id="beforeTitle">故障源码与公开检查</summary>
+      <div id="code"></div>
+      <div id="before"></div>
+     </details>
+     <div id="rounds"></div>
+     <div class="action">
+       <p id="advice"></p>
+       <div class="actions">
+        <button type="button" id="reject" class="danger">{{close}}拒绝并结束</button>
+        <button type="button" id="approve" class="primary">{{check}}批准并复测</button>
+        <button type="button" id="next" class="primary">读取首轮提案</button>
+       </div>
+     </div>
+     <button type="button" id="resetView" class="as-link">{{left}}返回任务预览</button>
+   </section>
+   <p class="scope-note">测试对象为 6 个开源函数的人工故障副本。保留样例不发送给模型。</p>
+  </div>
+ </div>
+</main>
+<dialog id="results" aria-labelledby="overview">
+ <div class="spread d-head"><h2 id="overview">实验记录</h2><button type="button" id="close" class="icon-btn" aria-label="关闭">{{close}}</button></div>
+ <div id="studies"></div>
+</dialog>
+<div id="toast" role="status" hidden></div>
+</body>
+</html>

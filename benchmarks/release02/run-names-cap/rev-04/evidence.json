@@ -1,0 +1,218 @@
+{
+  "id": "names-cap",
+  "mode": "local",
+  "spec": "订单金额以整数分计，满 10000 分（含）免运费，否则收取 800 分运费。",
+  "rev": 4,
+  "events": [
+    {
+      "seq": 1,
+      "action": "create",
+      "detail": "新建任务，源程序不变；保留用例只交给验收器。"
+    },
+    {
+      "seq": 2,
+      "action": "run_tests",
+      "detail": "原件公开测试：5/5 通过，退出码 0"
+    },
+    {
+      "seq": 3,
+      "action": "inspect_source",
+      "detail": "查看内置 shipping_fee 的实际实现。"
+    },
+    {
+      "seq": 4,
+      "action": "fail",
+      "detail": "提出的候选与原件相同。未做修改，不能记作修复。"
+    }
+  ],
+  "inspected": true,
+  "status": "failed",
+  "before": {
+    "exit_code": 0,
+    "passed": 5,
+    "failed": 0,
+    "cases": [
+      {
+        "input": 0,
+        "expected": 800,
+        "actual": 800,
+        "ok": true
+      },
+      {
+        "input": 9999,
+        "expected": 800,
+        "actual": 800,
+        "ok": true
+      },
+      {
+        "input": 10000,
+        "expected": 0,
+        "actual": 0,
+        "ok": true
+      },
+      {
+        "input": 10001,
+        "expected": 0,
+        "actual": 0,
+        "ok": true
+      },
+      {
+        "input": 50000,
+        "expected": 0,
+        "actual": 0,
+        "ok": true
+      }
+    ],
+    "stdout": "[{\"input\": 0, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 9999, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 10000, \"expected\": 0, \"actual\": 0, \"ok\": true}, {\"input\": 10001, \"expected\": 0, \"actual\": 0, \"ok\": true}, {\"input\": 50000, \"expected\": 0, \"actual\": 0, \"ok\": true}]\n",
+    "stderr": ""
+  },
+  "after": null,
+  "diff": "",
+  "approved": false,
+  "decisions": 3,
+  "case": "cap",
+  "holdout": null,
+  "no_change": false,
+  "candidate": "cap",
+  "trace": [
+    {
+      "tool": "run_tests",
+      "allowed": [
+        "inspect_source",
+        "run_tests",
+        "finish"
+      ],
+      "elapsed_ms": 4126,
+      "prompt_tokens": 185,
+      "completion_tokens": 2,
+      "raw_choice": "run_tests",
+      "input_digest": "41f0676a22266cb1bdb77afa4753a73e11bac8865bffca771e5c37f632392a53",
+      "observation": {
+        "spec": "订单金额以整数分计，满 10000 分（含）免运费，否则收取 800 分运费。",
+        "source": null,
+        "before": null,
+        "history": []
+      }
+    },
+    {
+      "tool": "inspect_source",
+      "allowed": [
+        "inspect_source",
+        "finish"
+      ],
+      "elapsed_ms": 13183,
+      "prompt_tokens": 286,
+      "completion_tokens": 2,
+      "raw_choice": "inspect_source",
+      "input_digest": "9cc22318ef98402ddc19e1889c352393e7ef087ba21e4837d24a22eef15727b5",
+      "observation": {
+        "spec": "订单金额以整数分计，满 10000 分（含）免运费，否则收取 800 分运费。",
+        "source": null,
+        "before": {
+          "exit_code": 0,
+          "cases": [
+            {
+              "input": 0,
+              "expected": 800,
+              "actual": 800,
+              "ok": true
+            },
+            {
+              "input": 9999,
+              "expected": 800,
+              "actual": 800,
+              "ok": true
+            },
+            {
+              "input": 10000,
+              "expected": 0,
+              "actual": 0,
+              "ok": true
+            },
+            {
+              "input": 10001,
+              "expected": 0,
+              "actual": 0,
+              "ok": true
+            },
+            {
+              "input": 50000,
+              "expected": 0,
+              "actual": 0,
+              "ok": true
+            }
+          ]
+        },
+        "history": [
+          "run_tests"
+        ]
+      }
+    },
+    {
+      "tool": "propose_cap_fix",
+      "allowed": [
+        "propose_boundary_fix",
+        "propose_cap_fix",
+        "finish"
+      ],
+      "elapsed_ms": 18964,
+      "prompt_tokens": 377,
+      "completion_tokens": 4,
+      "raw_choice": "propose_cap_fix",
+      "input_digest": "4c8d91b499ff6a76840c4c1fd4ef3767437a632f8844b89ebf9ddf2d6d86d8a6",
+      "observation": {
+        "spec": "订单金额以整数分计，满 10000 分（含）免运费，否则收取 800 分运费。",
+        "source": "def shipping_fee(amount_cents: int) -> int:\n    if 10000 <= amount_cents <= 50000:\n        return 0\n    return 800\n",
+        "before": {
+          "exit_code": 0,
+          "cases": [
+            {
+              "input": 0,
+              "expected": 800,
+              "actual": 800,
+              "ok": true
+            },
+            {
+              "input": 9999,
+              "expected": 800,
+              "actual": 800,
+              "ok": true
+            },
+            {
+              "input": 10000,
+              "expected": 0,
+              "actual": 0,
+              "ok": true
+            },
+            {
+              "input": 10001,
+              "expected": 0,
+              "actual": 0,
+              "ok": true
+            },
+            {
+              "input": 50000,
+              "expected": 0,
+              "actual": 0,
+              "ok": true
+            }
+          ]
+        },
+        "history": [
+          "run_tests",
+          "inspect_source"
+        ]
+      }
+    }
+  ],
+  "model_info": {
+    "name": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "engine": "llama-cpp-python 0.3.19",
+    "profile": "names",
+    "seed": 42,
+    "temperature": 0,
+    "context": 2048
+  },
+  "version": "0.2.0"
+}

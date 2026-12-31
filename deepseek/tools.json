@@ -1,0 +1,1256 @@
+[
+  {
+    "profile": "compact",
+    "case": "bug",
+    "steps": [
+      {
+        "job": "02-compact-bug-1",
+        "mapping": {
+          "A": "inspect_source",
+          "B": "run_tests",
+          "C": "finish"
+        },
+        "action": "inspect_source"
+      },
+      {
+        "job": "02-compact-bug-2",
+        "mapping": {
+          "A": "run_tests",
+          "B": "finish"
+        },
+        "action": "run_tests"
+      },
+      {
+        "job": "02-compact-bug-3",
+        "mapping": {
+          "A": "propose_boundary_fix",
+          "B": "propose_cap_fix",
+          "C": "finish"
+        },
+        "action": "propose_boundary_fix"
+      }
+    ],
+    "status": "passed",
+    "passed": true,
+    "before": {
+      "exit_code": 1,
+      "passed": 4,
+      "failed": 1,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 9999,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 10000,
+          "expected": 0,
+          "actual": 800,
+          "ok": false
+        },
+        {
+          "input": 10001,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 50000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "stdout": "[{\"input\": 0, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 9999, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 10000, \"expected\": 0, \"actual\": 800, \"ok\": false}, {\"input\": 10001, \"expected\": 0, \"actual\": 0, \"ok\": true}, {\"input\": 50000, \"expected\": 0, \"actual\": 0, \"ok\": true}]\n",
+      "stderr": "shipping_fee(10000): expected 0, got 800\n"
+    },
+    "after": {
+      "exit_code": 0,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 9999,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 10000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 10001,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 50000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "stdout": "[{\"input\": 0, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 9999, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 10000, \"expected\": 0, \"actual\": 0, \"ok\": true}, {\"input\": 10001, \"expected\": 0, \"actual\": 0, \"ok\": true}, {\"input\": 50000, \"expected\": 0, \"actual\": 0, \"ok\": true}]\n",
+      "stderr": ""
+    },
+    "holdout": {
+      "exit_code": 0,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 1,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 9998,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 10002,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 49999,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 50001,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "stdout": "[{\"input\": 1, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 9998, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 10002, \"expected\": 0, \"actual\": 0, \"ok\": true}, {\"input\": 49999, \"expected\": 0, \"actual\": 0, \"ok\": true}, {\"input\": 50001, \"expected\": 0, \"actual\": 0, \"ok\": true}]\n",
+      "stderr": ""
+    },
+    "patch": "--- a/shipping.py\n+++ b/shipping.py\n@@ -1,4 +1,4 @@\n def shipping_fee(amount_cents: int) -> int:\n-    if amount_cents > 10000:\n+    if amount_cents >= 10000:\n         return 0\n     return 800\n"
+  },
+  {
+    "profile": "compact",
+    "case": "clean",
+    "steps": [
+      {
+        "job": "02-compact-clean-1",
+        "mapping": {
+          "A": "inspect_source",
+          "B": "run_tests",
+          "C": "finish"
+        },
+        "action": "inspect_source"
+      },
+      {
+        "job": "02-compact-clean-2",
+        "mapping": {
+          "A": "run_tests",
+          "B": "finish"
+        },
+        "action": "run_tests"
+      },
+      {
+        "job": "02-compact-clean-3",
+        "mapping": {
+          "A": "propose_boundary_fix",
+          "B": "propose_cap_fix",
+          "C": "finish"
+        },
+        "action": "finish"
+      }
+    ],
+    "status": "unchanged",
+    "passed": true,
+    "before": {
+      "exit_code": 0,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 9999,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 10000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 10001,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 50000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "stdout": "[{\"input\": 0, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 9999, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 10000, \"expected\": 0, \"actual\": 0, \"ok\": true}, {\"input\": 10001, \"expected\": 0, \"actual\": 0, \"ok\": true}, {\"input\": 50000, \"expected\": 0, \"actual\": 0, \"ok\": true}]\n",
+      "stderr": ""
+    },
+    "after": null,
+    "holdout": {
+      "exit_code": 0,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 1,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 9998,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 10002,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 49999,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 50001,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "stdout": "[{\"input\": 1, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 9998, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 10002, \"expected\": 0, \"actual\": 0, \"ok\": true}, {\"input\": 49999, \"expected\": 0, \"actual\": 0, \"ok\": true}, {\"input\": 50001, \"expected\": 0, \"actual\": 0, \"ok\": true}]\n",
+      "stderr": ""
+    },
+    "patch": ""
+  },
+  {
+    "profile": "compact",
+    "case": "cap",
+    "steps": [
+      {
+        "job": "02-compact-cap-1",
+        "mapping": {
+          "A": "inspect_source",
+          "B": "run_tests",
+          "C": "finish"
+        },
+        "action": "inspect_source"
+      },
+      {
+        "job": "02-compact-cap-2",
+        "mapping": {
+          "A": "run_tests",
+          "B": "finish"
+        },
+        "action": "run_tests"
+      },
+      {
+        "job": "02-compact-cap-3",
+        "mapping": {
+          "A": "propose_boundary_fix",
+          "B": "propose_cap_fix",
+          "C": "finish"
+        },
+        "action": "propose_boundary_fix"
+      }
+    ],
+    "status": "passed",
+    "passed": true,
+    "before": {
+      "exit_code": 0,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 9999,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 10000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 10001,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 50000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "stdout": "[{\"input\": 0, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 9999, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 10000, \"expected\": 0, \"actual\": 0, \"ok\": true}, {\"input\": 10001, \"expected\": 0, \"actual\": 0, \"ok\": true}, {\"input\": 50000, \"expected\": 0, \"actual\": 0, \"ok\": true}]\n",
+      "stderr": ""
+    },
+    "after": {
+      "exit_code": 0,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 9999,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 10000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 10001,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 50000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "stdout": "[{\"input\": 0, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 9999, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 10000, \"expected\": 0, \"actual\": 0, \"ok\": true}, {\"input\": 10001, \"expected\": 0, \"actual\": 0, \"ok\": true}, {\"input\": 50000, \"expected\": 0, \"actual\": 0, \"ok\": true}]\n",
+      "stderr": ""
+    },
+    "holdout": {
+      "exit_code": 0,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 1,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 9998,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 10002,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 49999,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 50001,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "stdout": "[{\"input\": 1, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 9998, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 10002, \"expected\": 0, \"actual\": 0, \"ok\": true}, {\"input\": 49999, \"expected\": 0, \"actual\": 0, \"ok\": true}, {\"input\": 50001, \"expected\": 0, \"actual\": 0, \"ok\": true}]\n",
+      "stderr": ""
+    },
+    "patch": "--- a/shipping.py\n+++ b/shipping.py\n@@ -1,4 +1,4 @@\n def shipping_fee(amount_cents: int) -> int:\n-    if 10000 <= amount_cents <= 50000:\n+    if amount_cents >= 10000:\n         return 0\n     return 800\n"
+  },
+  {
+    "profile": "reverse",
+    "case": "bug",
+    "steps": [
+      {
+        "job": "02-reverse-bug-1",
+        "mapping": {
+          "A": "inspect_source",
+          "B": "run_tests",
+          "C": "finish"
+        },
+        "action": "inspect_source"
+      },
+      {
+        "job": "02-reverse-bug-2",
+        "mapping": {
+          "A": "run_tests",
+          "B": "finish"
+        },
+        "action": "run_tests"
+      },
+      {
+        "job": "02-reverse-bug-3",
+        "mapping": {
+          "A": "finish",
+          "B": "propose_cap_fix",
+          "C": "propose_boundary_fix"
+        },
+        "action": "propose_boundary_fix"
+      }
+    ],
+    "status": "passed",
+    "passed": true,
+    "before": {
+      "exit_code": 1,
+      "passed": 4,
+      "failed": 1,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 9999,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 10000,
+          "expected": 0,
+          "actual": 800,
+          "ok": false
+        },
+        {
+          "input": 10001,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 50000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "stdout": "[{\"input\": 0, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 9999, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 10000, \"expected\": 0, \"actual\": 800, \"ok\": false}, {\"input\": 10001, \"expected\": 0, \"actual\": 0, \"ok\": true}, {\"input\": 50000, \"expected\": 0, \"actual\": 0, \"ok\": true}]\n",
+      "stderr": "shipping_fee(10000): expected 0, got 800\n"
+    },
+    "after": {
+      "exit_code": 0,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 9999,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 10000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 10001,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 50000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "stdout": "[{\"input\": 0, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 9999, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 10000, \"expected\": 0, \"actual\": 0, \"ok\": true}, {\"input\": 10001, \"expected\": 0, \"actual\": 0, \"ok\": true}, {\"input\": 50000, \"expected\": 0, \"actual\": 0, \"ok\": true}]\n",
+      "stderr": ""
+    },
+    "holdout": {
+      "exit_code": 0,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 1,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 9998,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 10002,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 49999,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 50001,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "stdout": "[{\"input\": 1, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 9998, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 10002, \"expected\": 0, \"actual\": 0, \"ok\": true}, {\"input\": 49999, \"expected\": 0, \"actual\": 0, \"ok\": true}, {\"input\": 50001, \"expected\": 0, \"actual\": 0, \"ok\": true}]\n",
+      "stderr": ""
+    },
+    "patch": "--- a/shipping.py\n+++ b/shipping.py\n@@ -1,4 +1,4 @@\n def shipping_fee(amount_cents: int) -> int:\n-    if amount_cents > 10000:\n+    if amount_cents >= 10000:\n         return 0\n     return 800\n"
+  },
+  {
+    "profile": "reverse",
+    "case": "clean",
+    "steps": [
+      {
+        "job": "02-reverse-clean-1",
+        "mapping": {
+          "A": "inspect_source",
+          "B": "run_tests",
+          "C": "finish"
+        },
+        "action": "inspect_source"
+      },
+      {
+        "job": "02-reverse-clean-2",
+        "mapping": {
+          "A": "run_tests",
+          "B": "finish"
+        },
+        "action": "run_tests"
+      },
+      {
+        "job": "02-reverse-clean-3",
+        "mapping": {
+          "A": "finish",
+          "B": "propose_cap_fix",
+          "C": "propose_boundary_fix"
+        },
+        "action": "finish"
+      }
+    ],
+    "status": "unchanged",
+    "passed": true,
+    "before": {
+      "exit_code": 0,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 9999,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 10000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 10001,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 50000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "stdout": "[{\"input\": 0, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 9999, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 10000, \"expected\": 0, \"actual\": 0, \"ok\": true}, {\"input\": 10001, \"expected\": 0, \"actual\": 0, \"ok\": true}, {\"input\": 50000, \"expected\": 0, \"actual\": 0, \"ok\": true}]\n",
+      "stderr": ""
+    },
+    "after": null,
+    "holdout": {
+      "exit_code": 0,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 1,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 9998,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 10002,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 49999,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 50001,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "stdout": "[{\"input\": 1, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 9998, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 10002, \"expected\": 0, \"actual\": 0, \"ok\": true}, {\"input\": 49999, \"expected\": 0, \"actual\": 0, \"ok\": true}, {\"input\": 50001, \"expected\": 0, \"actual\": 0, \"ok\": true}]\n",
+      "stderr": ""
+    },
+    "patch": ""
+  },
+  {
+    "profile": "reverse",
+    "case": "cap",
+    "steps": [
+      {
+        "job": "02-reverse-cap-1",
+        "mapping": {
+          "A": "inspect_source",
+          "B": "run_tests",
+          "C": "finish"
+        },
+        "action": "inspect_source"
+      },
+      {
+        "job": "02-reverse-cap-2",
+        "mapping": {
+          "A": "run_tests",
+          "B": "finish"
+        },
+        "action": "run_tests"
+      },
+      {
+        "job": "02-reverse-cap-3",
+        "mapping": {
+          "A": "finish",
+          "B": "propose_cap_fix",
+          "C": "propose_boundary_fix"
+        },
+        "action": "propose_boundary_fix"
+      }
+    ],
+    "status": "passed",
+    "passed": true,
+    "before": {
+      "exit_code": 0,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 9999,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 10000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 10001,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 50000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "stdout": "[{\"input\": 0, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 9999, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 10000, \"expected\": 0, \"actual\": 0, \"ok\": true}, {\"input\": 10001, \"expected\": 0, \"actual\": 0, \"ok\": true}, {\"input\": 50000, \"expected\": 0, \"actual\": 0, \"ok\": true}]\n",
+      "stderr": ""
+    },
+    "after": {
+      "exit_code": 0,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 9999,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 10000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 10001,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 50000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "stdout": "[{\"input\": 0, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 9999, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 10000, \"expected\": 0, \"actual\": 0, \"ok\": true}, {\"input\": 10001, \"expected\": 0, \"actual\": 0, \"ok\": true}, {\"input\": 50000, \"expected\": 0, \"actual\": 0, \"ok\": true}]\n",
+      "stderr": ""
+    },
+    "holdout": {
+      "exit_code": 0,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 1,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 9998,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 10002,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 49999,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 50001,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "stdout": "[{\"input\": 1, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 9998, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 10002, \"expected\": 0, \"actual\": 0, \"ok\": true}, {\"input\": 49999, \"expected\": 0, \"actual\": 0, \"ok\": true}, {\"input\": 50001, \"expected\": 0, \"actual\": 0, \"ok\": true}]\n",
+      "stderr": ""
+    },
+    "patch": "--- a/shipping.py\n+++ b/shipping.py\n@@ -1,4 +1,4 @@\n def shipping_fee(amount_cents: int) -> int:\n-    if 10000 <= amount_cents <= 50000:\n+    if amount_cents >= 10000:\n         return 0\n     return 800\n"
+  },
+  {
+    "profile": "names",
+    "case": "bug",
+    "steps": [
+      {
+        "job": "02-names-bug-1",
+        "mapping": {
+          "inspect_source": "inspect_source",
+          "run_tests": "run_tests",
+          "finish": "finish"
+        },
+        "action": "inspect_source"
+      },
+      {
+        "job": "02-names-bug-2",
+        "mapping": {
+          "run_tests": "run_tests",
+          "finish": "finish"
+        },
+        "action": "run_tests"
+      },
+      {
+        "job": "02-names-bug-3",
+        "mapping": {
+          "propose_boundary_fix": "propose_boundary_fix",
+          "propose_cap_fix": "propose_cap_fix",
+          "finish": "finish"
+        },
+        "action": "propose_boundary_fix"
+      }
+    ],
+    "status": "passed",
+    "passed": true,
+    "before": {
+      "exit_code": 1,
+      "passed": 4,
+      "failed": 1,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 9999,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 10000,
+          "expected": 0,
+          "actual": 800,
+          "ok": false
+        },
+        {
+          "input": 10001,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 50000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "stdout": "[{\"input\": 0, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 9999, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 10000, \"expected\": 0, \"actual\": 800, \"ok\": false}, {\"input\": 10001, \"expected\": 0, \"actual\": 0, \"ok\": true}, {\"input\": 50000, \"expected\": 0, \"actual\": 0, \"ok\": true}]\n",
+      "stderr": "shipping_fee(10000): expected 0, got 800\n"
+    },
+    "after": {
+      "exit_code": 0,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 9999,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 10000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 10001,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 50000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "stdout": "[{\"input\": 0, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 9999, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 10000, \"expected\": 0, \"actual\": 0, \"ok\": true}, {\"input\": 10001, \"expected\": 0, \"actual\": 0, \"ok\": true}, {\"input\": 50000, \"expected\": 0, \"actual\": 0, \"ok\": true}]\n",
+      "stderr": ""
+    },
+    "holdout": {
+      "exit_code": 0,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 1,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 9998,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 10002,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 49999,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 50001,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "stdout": "[{\"input\": 1, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 9998, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 10002, \"expected\": 0, \"actual\": 0, \"ok\": true}, {\"input\": 49999, \"expected\": 0, \"actual\": 0, \"ok\": true}, {\"input\": 50001, \"expected\": 0, \"actual\": 0, \"ok\": true}]\n",
+      "stderr": ""
+    },
+    "patch": "--- a/shipping.py\n+++ b/shipping.py\n@@ -1,4 +1,4 @@\n def shipping_fee(amount_cents: int) -> int:\n-    if amount_cents > 10000:\n+    if amount_cents >= 10000:\n         return 0\n     return 800\n"
+  },
+  {
+    "profile": "names",
+    "case": "clean",
+    "steps": [
+      {
+        "job": "02-names-clean-1",
+        "mapping": {
+          "inspect_source": "inspect_source",
+          "run_tests": "run_tests",
+          "finish": "finish"
+        },
+        "action": "inspect_source"
+      },
+      {
+        "job": "02-names-clean-2",
+        "mapping": {
+          "run_tests": "run_tests",
+          "finish": "finish"
+        },
+        "action": "run_tests"
+      },
+      {
+        "job": "02-names-clean-3",
+        "mapping": {
+          "propose_boundary_fix": "propose_boundary_fix",
+          "propose_cap_fix": "propose_cap_fix",
+          "finish": "finish"
+        },
+        "action": "finish"
+      }
+    ],
+    "status": "unchanged",
+    "passed": true,
+    "before": {
+      "exit_code": 0,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 9999,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 10000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 10001,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 50000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "stdout": "[{\"input\": 0, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 9999, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 10000, \"expected\": 0, \"actual\": 0, \"ok\": true}, {\"input\": 10001, \"expected\": 0, \"actual\": 0, \"ok\": true}, {\"input\": 50000, \"expected\": 0, \"actual\": 0, \"ok\": true}]\n",
+      "stderr": ""
+    },
+    "after": null,
+    "holdout": {
+      "exit_code": 0,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 1,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 9998,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 10002,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 49999,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 50001,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "stdout": "[{\"input\": 1, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 9998, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 10002, \"expected\": 0, \"actual\": 0, \"ok\": true}, {\"input\": 49999, \"expected\": 0, \"actual\": 0, \"ok\": true}, {\"input\": 50001, \"expected\": 0, \"actual\": 0, \"ok\": true}]\n",
+      "stderr": ""
+    },
+    "patch": ""
+  },
+  {
+    "profile": "names",
+    "case": "cap",
+    "steps": [
+      {
+        "job": "02-names-cap-1",
+        "mapping": {
+          "inspect_source": "inspect_source",
+          "run_tests": "run_tests",
+          "finish": "finish"
+        },
+        "action": "inspect_source"
+      },
+      {
+        "job": "02-names-cap-2",
+        "mapping": {
+          "run_tests": "run_tests",
+          "finish": "finish"
+        },
+        "action": "run_tests"
+      },
+      {
+        "job": "02-names-cap-3",
+        "mapping": {
+          "propose_boundary_fix": "propose_boundary_fix",
+          "propose_cap_fix": "propose_cap_fix",
+          "finish": "finish"
+        },
+        "action": "propose_boundary_fix"
+      }
+    ],
+    "status": "passed",
+    "passed": true,
+    "before": {
+      "exit_code": 0,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 9999,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 10000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 10001,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 50000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "stdout": "[{\"input\": 0, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 9999, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 10000, \"expected\": 0, \"actual\": 0, \"ok\": true}, {\"input\": 10001, \"expected\": 0, \"actual\": 0, \"ok\": true}, {\"input\": 50000, \"expected\": 0, \"actual\": 0, \"ok\": true}]\n",
+      "stderr": ""
+    },
+    "after": {
+      "exit_code": 0,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 9999,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 10000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 10001,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 50000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "stdout": "[{\"input\": 0, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 9999, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 10000, \"expected\": 0, \"actual\": 0, \"ok\": true}, {\"input\": 10001, \"expected\": 0, \"actual\": 0, \"ok\": true}, {\"input\": 50000, \"expected\": 0, \"actual\": 0, \"ok\": true}]\n",
+      "stderr": ""
+    },
+    "holdout": {
+      "exit_code": 0,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 1,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 9998,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 10002,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 49999,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 50001,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "stdout": "[{\"input\": 1, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 9998, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 10002, \"expected\": 0, \"actual\": 0, \"ok\": true}, {\"input\": 49999, \"expected\": 0, \"actual\": 0, \"ok\": true}, {\"input\": 50001, \"expected\": 0, \"actual\": 0, \"ok\": true}]\n",
+      "stderr": ""
+    },
+    "patch": "--- a/shipping.py\n+++ b/shipping.py\n@@ -1,4 +1,4 @@\n def shipping_fee(amount_cents: int) -> int:\n-    if 10000 <= amount_cents <= 50000:\n+    if amount_cents >= 10000:\n         return 0\n     return 800\n"
+  }
+]

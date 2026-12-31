@@ -1,0 +1,71 @@
+{
+  "version": "1.0.0",
+  "model": "deepseek-flash",
+  "new_api_calls": 0,
+  "archive_size": 226,
+  "condition_records": 120,
+  "first": {
+    "n": 110,
+    "previous": 105,
+    "accepted": 108,
+    "outcomes": {
+      "passed": 107,
+      "unchanged": 1,
+      "invalid": 1,
+      "failed": 1
+    },
+    "recovered": [
+      "04-source-page",
+      "04-spec-page",
+      "05-page-clean"
+    ],
+    "residual": [
+      "06-pixel-both-3",
+      "06-pixel-tests-1"
+    ]
+  },
+  "retry": {
+    "n": 10,
+    "outcomes": {
+      "passed": 7,
+      "unchanged": 2,
+      "failed": 1
+    }
+  },
+  "paired": {
+    "extra_archived_feedback": 2,
+    "accepted_after_one_retry": 110
+  },
+  "run": {
+    "inputs": 146,
+    "rows": 145,
+    "approvals": 140,
+    "missed_rejected": 24
+  },
+  "grid": {
+    "total": 2688,
+    "equivalent": 40,
+    "wrong": 2648,
+    "previous_misses": 24,
+    "false_accept": 0,
+    "false_reject": 0,
+    "wrong_witness": 0
+  },
+  "stress": {
+    "tasks": 24,
+    "total": 168,
+    "equivalent": 48,
+    "wrong": 120,
+    "four_only_misses": 24,
+    "final_misses": 0,
+    "false_reject": 0
+  },
+  "trace_sha256": "9ced1b57d448e3834837375af5577d05d95a0aed3c9b1374aa37a7e3828b27dd",
+  "stress_sha256": "56502c33b0f6addc31e280a24e3b68715ae528f866204d2bdd57318a796613ae",
+  "protocol_sha256": "4befd4e7498fa7dfb1771bf6f6deca42cb1e121aab821b269642326fbde16a54",
+  "sources": {
+    "mutations.json": "2c9ba008e4b7c69461b887681dffe09dd43deab73c774a0697bbe8160e0a2c06",
+    "history.json": "1c065c0be8b7e893d18039caa7604d163a84f142ac123c8c775e4822c05bbada",
+    "results.json": "dc1bce7550e4849eb219216542a2d1cc25e5e908214cf000f05ec2ccb3acdfac"
+  }
+}

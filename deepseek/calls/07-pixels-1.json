@@ -1,0 +1,15 @@
+{
+  "at": "2026-12-24T00:50:52.684076+00:00",
+  "model": "deepseek-flash",
+  "http_status": 200,
+  "prompt": "b3878194a2e76d5986c14f72877a86f2726705df509fb986877c42ed58ae5c41",
+  "body": "a4022e92da37a2edb17fc0e1377cd0b1c07f3f87bdfcbebb04d13b56a4564ab7",
+  "total_tokens": 171,
+  "answer": {
+    "text": "math.ceil(value * dpi / 72)",
+    "reason": "stop",
+    "ms": 1265,
+    "input_tokens": 160,
+    "output_tokens": 11
+  }
+}

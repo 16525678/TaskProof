@@ -1,0 +1,70 @@
+{
+  "package": "openpyxl",
+  "version": "3.1.5",
+  "upstream": "https://pypi.org/project/openpyxl/3.1.5/",
+  "copyright": "Copyright (c) 2010 openpyxl",
+  "license": "MIT",
+  "license_sha256": "0c84bb42f5d367e5ebf9fc2dde35b16141df5ee0fdc189250858bc6c5560f69e",
+  "functions": {
+    "sheet": {
+      "name": "quote_sheetname",
+      "module": "openpyxl/utils/cell.py",
+      "dist_file_sha256": "3fba20e1ce0971237ffda988b2e6c832048c950e12ac0039799d1c8e4a1795a4",
+      "lines": [
+        232,
+        240
+      ],
+      "snippet_sha256": "e75889d595095026829c89eda18e2d3d347350a166021dca556611c6599031c6"
+    },
+    "index": {
+      "name": "column_index_from_string",
+      "module": "openpyxl/utils/cell.py",
+      "dist_file_sha256": "3fba20e1ce0971237ffda988b2e6c832048c950e12ac0039799d1c8e4a1795a4",
+      "lines": [
+        115,
+        136
+      ],
+      "snippet_sha256": "93b7de1cfa7582b3df963b89cea4c384fd0f4cde3b4761b35545f6aa095c8271"
+    },
+    "letters": {
+      "name": "get_column_letter",
+      "module": "openpyxl/utils/cell.py",
+      "dist_file_sha256": "3fba20e1ce0971237ffda988b2e6c832048c950e12ac0039799d1c8e4a1795a4",
+      "lines": [
+        79,
+        108
+      ],
+      "snippet_sha256": "f4b21dda48dffea89c95fc804143f64c0e82923d5b7f5ce02639f811ab916c46"
+    },
+    "pixels": {
+      "name": "points_to_pixels",
+      "module": "openpyxl/utils/units.py",
+      "dist_file_sha256": "786a46addcf2a0a96a2ecf7d7802cd0b97358122d7468e06754340a9d078c338",
+      "lines": [
+        91,
+        92
+      ],
+      "snippet_sha256": "f95cc0ec11b5d563bd8c7a8be2700b2c61326da5e900b386cb90a7682cf813df"
+    },
+    "iso": {
+      "name": "to_ISO8601",
+      "module": "openpyxl/utils/datetime.py",
+      "dist_file_sha256": "c50f331c915bfa7e2794de9f03f7c564a1e51de34e07b125e3ca7df9838fbc61",
+      "lines": [
+        28,
+        32
+      ],
+      "snippet_sha256": "c2bce07cb8d84b42b12768adaba408eecd45c958ec4849b8917926364ae3222b"
+    },
+    "clock": {
+      "name": "time_to_days",
+      "module": "openpyxl/utils/datetime.py",
+      "dist_file_sha256": "c50f331c915bfa7e2794de9f03f7c564a1e51de34e07b125e3ca7df9838fbc61",
+      "lines": [
+        122,
+        129
+      ],
+      "snippet_sha256": "51e6010700a5530e2d2ec8781830b76f8b1d2eea23620796afaed236eb7e2553"
+    }
+  }
+}

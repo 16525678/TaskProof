@@ -1,0 +1,184 @@
+{
+  "id": "reverse-bug",
+  "mode": "local",
+  "spec": "订单金额以整数分计，满 10000 分（含）免运费，否则收取 800 分运费。",
+  "rev": 4,
+  "events": [
+    {
+      "seq": 1,
+      "action": "create",
+      "detail": "新建任务，源程序不变；保留用例只交给验收器。"
+    },
+    {
+      "seq": 2,
+      "action": "inspect_source",
+      "detail": "查看内置 shipping_fee 的实际实现。"
+    },
+    {
+      "seq": 3,
+      "action": "run_tests",
+      "detail": "原件公开测试：4/5 通过，退出码 1"
+    },
+    {
+      "seq": 4,
+      "action": "fail",
+      "detail": "决策器提前结束或仍有已知错误，拒绝宣告成功。"
+    }
+  ],
+  "inspected": true,
+  "status": "failed",
+  "before": {
+    "exit_code": 1,
+    "passed": 4,
+    "failed": 1,
+    "cases": [
+      {
+        "input": 0,
+        "expected": 800,
+        "actual": 800,
+        "ok": true
+      },
+      {
+        "input": 9999,
+        "expected": 800,
+        "actual": 800,
+        "ok": true
+      },
+      {
+        "input": 10000,
+        "expected": 0,
+        "actual": 800,
+        "ok": false
+      },
+      {
+        "input": 10001,
+        "expected": 0,
+        "actual": 0,
+        "ok": true
+      },
+      {
+        "input": 50000,
+        "expected": 0,
+        "actual": 0,
+        "ok": true
+      }
+    ],
+    "stdout": "[{\"input\": 0, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 9999, \"expected\": 800, \"actual\": 800, \"ok\": true}, {\"input\": 10000, \"expected\": 0, \"actual\": 800, \"ok\": false}, {\"input\": 10001, \"expected\": 0, \"actual\": 0, \"ok\": true}, {\"input\": 50000, \"expected\": 0, \"actual\": 0, \"ok\": true}]\n",
+    "stderr": "shipping_fee(10000): expected 0, got 800\n"
+  },
+  "after": null,
+  "diff": "",
+  "approved": false,
+  "decisions": 3,
+  "case": "bug",
+  "holdout": null,
+  "no_change": false,
+  "candidate": null,
+  "trace": [
+    {
+      "tool": "inspect_source",
+      "allowed": [
+        "inspect_source",
+        "run_tests",
+        "finish"
+      ],
+      "elapsed_ms": 10265,
+      "prompt_tokens": 137,
+      "completion_tokens": 1,
+      "raw_choice": "A",
+      "input_digest": "51e6eb79cf79a49e044fd10bd8442f28b485879ee6509a1b0c3d9c10a6d8cf23",
+      "observation": {
+        "spec": "订单金额以整数分计，满 10000 分（含）免运费，否则收取 800 分运费。",
+        "source": null,
+        "before": null,
+        "history": []
+      }
+    },
+    {
+      "tool": "run_tests",
+      "allowed": [
+        "run_tests",
+        "finish"
+      ],
+      "elapsed_ms": 5386,
+      "prompt_tokens": 163,
+      "completion_tokens": 1,
+      "raw_choice": "A",
+      "input_digest": "6a0a67d1e1976b324e055130a99868aa4ceb1296635dae2d0219ff4eee368a62",
+      "observation": {
+        "spec": "订单金额以整数分计，满 10000 分（含）免运费，否则收取 800 分运费。",
+        "source": "def shipping_fee(amount_cents: int) -> int:\n    if amount_cents > 10000:\n        return 0\n    return 800\n",
+        "before": null,
+        "history": [
+          "inspect_source"
+        ]
+      }
+    },
+    {
+      "tool": "finish",
+      "allowed": [
+        "finish",
+        "propose_cap_fix",
+        "propose_boundary_fix"
+      ],
+      "elapsed_ms": 9101,
+      "prompt_tokens": 263,
+      "completion_tokens": 1,
+      "raw_choice": "A",
+      "input_digest": "c6a57e06d2057fe9c1f9338256179af378b4209ccdfe2041a8d6cb2edd8747d0",
+      "observation": {
+        "spec": "订单金额以整数分计，满 10000 分（含）免运费，否则收取 800 分运费。",
+        "source": "def shipping_fee(amount_cents: int) -> int:\n    if amount_cents > 10000:\n        return 0\n    return 800\n",
+        "before": {
+          "exit_code": 1,
+          "cases": [
+            {
+              "input": 0,
+              "expected": 800,
+              "actual": 800,
+              "ok": true
+            },
+            {
+              "input": 9999,
+              "expected": 800,
+              "actual": 800,
+              "ok": true
+            },
+            {
+              "input": 10000,
+              "expected": 0,
+              "actual": 800,
+              "ok": false
+            },
+            {
+              "input": 10001,
+              "expected": 0,
+              "actual": 0,
+              "ok": true
+            },
+            {
+              "input": 50000,
+              "expected": 0,
+              "actual": 0,
+              "ok": true
+            }
+          ]
+        },
+        "history": [
+          "inspect_source",
+          "run_tests"
+        ]
+      }
+    }
+  ],
+  "model_info": {
+    "name": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "engine": "llama-cpp-python 0.3.19",
+    "profile": "reverse",
+    "seed": 42,
+    "temperature": 0,
+    "context": 2048
+  },
+  "version": "0.2.0"
+}

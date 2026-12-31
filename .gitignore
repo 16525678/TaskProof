@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.sqlite
+*.sqlite3
+*.db
+.env
+runs/
+review-demo/
+qa-empty/
+qa-output/

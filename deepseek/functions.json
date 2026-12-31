@@ -1,0 +1,2125 @@
+[
+  {
+    "job": "07-sheet-1",
+    "task": "sheet",
+    "repeat": 1,
+    "proposal": {
+      "task": "sheet",
+      "replacement": "\"''\"",
+      "diff": "--- a/subject.py\n+++ b/subject.py\n@@ -3,7 +3,7 @@\n     Add quotes around sheetnames if they contain spaces.\n     \"\"\"\n     if \"'\" in sheetname:\n-        sheetname = sheetname.replace(\"'\", \"'\")\n+        sheetname = sheetname.replace(\"'\", \"''\")\n \n     sheetname = u\"'{0}'\".format(sheetname)\n     return sheetname\n",
+      "patch_sha256": "aca4a56859bff87c5749bef7531fccad1346b4d529ba80be0ad8f8d7dad206d9",
+      "before_sha256": "32f98929a6be4b9d4ebbcd755558bb5323de56aefbb4a0b1be864d45cf27afda",
+      "candidate_sha256": "e75889d595095026829c89eda18e2d3d347350a166021dca556611c6599031c6"
+    },
+    "result": {
+      "status": "passed",
+      "public": {
+        "passed": 5,
+        "cases": [
+          {
+            "input": [
+              "May"
+            ],
+            "expected": "'May'",
+            "actual": "'May'",
+            "ok": true
+          },
+          {
+            "input": [
+              "O'Neil"
+            ],
+            "expected": "'O''Neil'",
+            "actual": "'O''Neil'",
+            "ok": true
+          },
+          {
+            "input": [
+              "A B"
+            ],
+            "expected": "'A B'",
+            "actual": "'A B'",
+            "ok": true
+          },
+          {
+            "input": [
+              "Q1"
+            ],
+            "expected": "'Q1'",
+            "actual": "'Q1'",
+            "ok": true
+          },
+          {
+            "input": [
+              "'"
+            ],
+            "expected": "''''",
+            "actual": "''''",
+            "ok": true
+          }
+        ]
+      },
+      "holdout": {
+        "passed": 5,
+        "cases": [
+          {
+            "input": [
+              "A''B"
+            ],
+            "expected": "'A''''B'",
+            "actual": "'A''''B'",
+            "ok": true
+          },
+          {
+            "input": [
+              "'east'"
+            ],
+            "expected": "'''east'''",
+            "actual": "'''east'''",
+            "ok": true
+          },
+          {
+            "input": [
+              ""
+            ],
+            "expected": "''",
+            "actual": "''",
+            "ok": true
+          },
+          {
+            "input": [
+              "报表'总表"
+            ],
+            "expected": "'报表''总表'",
+            "actual": "'报表''总表'",
+            "ok": true
+          },
+          {
+            "input": [
+              "x'y'z"
+            ],
+            "expected": "'x''y''z'",
+            "actual": "'x''y''z'",
+            "ok": true
+          }
+        ]
+      },
+      "grid": {
+        "n": 781,
+        "failed": 0,
+        "reference_sha256": "08e51bc4b704c7f2c97a1000fb75adbddaf02f33a0cdb199e905f081f9183dbb",
+        "output_sha256": "08e51bc4b704c7f2c97a1000fb75adbddaf02f33a0cdb199e905f081f9183dbb",
+        "counterexample": null
+      }
+    }
+  },
+  {
+    "job": "07-sheet-2",
+    "task": "sheet",
+    "repeat": 2,
+    "proposal": null,
+    "result": {
+      "status": "invalid",
+      "public": null,
+      "holdout": null,
+      "grid": null
+    }
+  },
+  {
+    "job": "07-sheet-3",
+    "task": "sheet",
+    "repeat": 3,
+    "proposal": null,
+    "result": {
+      "status": "invalid",
+      "public": null,
+      "holdout": null,
+      "grid": null
+    }
+  },
+  {
+    "job": "07-index-1",
+    "task": "index",
+    "repeat": 1,
+    "proposal": {
+      "task": "index",
+      "replacement": "col.upper()",
+      "diff": "--- a/subject.py\n+++ b/subject.py\n@@ -10,7 +10,7 @@\n     if len(col) > 3:\n         raise ValueError(error_msg)\n     idx = 0\n-    col = reversed(col)\n+    col = reversed(col.upper())\n     for letter, power in zip(col, __powers):\n         try:\n             pos = __alpha_to_decimal[letter]\n",
+      "patch_sha256": "429fb000e0b42a1abea13354701de1064b883bf18a9d5c480220dbb1d7cf8b89",
+      "before_sha256": "dac22fbb3070120ff95aebdd18c00760050764d2cc0590cee6755df279d329c0",
+      "candidate_sha256": "93b7de1cfa7582b3df963b89cea4c384fd0f4cde3b4761b35545f6aa095c8271"
+    },
+    "result": {
+      "status": "passed",
+      "public": {
+        "passed": 5,
+        "cases": [
+          {
+            "input": [
+              "A"
+            ],
+            "expected": 1,
+            "actual": 1,
+            "ok": true
+          },
+          {
+            "input": [
+              "AZ"
+            ],
+            "expected": 52,
+            "actual": 52,
+            "ok": true
+          },
+          {
+            "input": [
+              "b"
+            ],
+            "expected": 2,
+            "actual": 2,
+            "ok": true
+          },
+          {
+            "input": [
+              "tX"
+            ],
+            "expected": 544,
+            "actual": 544,
+            "ok": true
+          },
+          {
+            "input": [
+              "ZZZ"
+            ],
+            "expected": 18278,
+            "actual": 18278,
+            "ok": true
+          }
+        ]
+      },
+      "holdout": {
+        "passed": 5,
+        "cases": [
+          {
+            "input": [
+              "aB"
+            ],
+            "expected": 28,
+            "actual": 28,
+            "ok": true
+          },
+          {
+            "input": [
+              "XfD"
+            ],
+            "expected": 16384,
+            "actual": 16384,
+            "ok": true
+          },
+          {
+            "input": [
+              "xyz"
+            ],
+            "expected": 16900,
+            "actual": 16900,
+            "ok": true
+          },
+          {
+            "input": [
+              "AaA"
+            ],
+            "expected": 703,
+            "actual": 703,
+            "ok": true
+          },
+          {
+            "input": [
+              "zz"
+            ],
+            "expected": 702,
+            "actual": 702,
+            "ok": true
+          }
+        ]
+      },
+      "grid": {
+        "n": 36556,
+        "failed": 0,
+        "reference_sha256": "893ef2bba775bf1e7f64100ec117d8c22cce84ba79c53532f11c6cf437b707b9",
+        "output_sha256": "893ef2bba775bf1e7f64100ec117d8c22cce84ba79c53532f11c6cf437b707b9",
+        "counterexample": null
+      }
+    }
+  },
+  {
+    "job": "07-index-2",
+    "task": "index",
+    "repeat": 2,
+    "proposal": {
+      "task": "index",
+      "replacement": "col.upper()",
+      "diff": "--- a/subject.py\n+++ b/subject.py\n@@ -10,7 +10,7 @@\n     if len(col) > 3:\n         raise ValueError(error_msg)\n     idx = 0\n-    col = reversed(col)\n+    col = reversed(col.upper())\n     for letter, power in zip(col, __powers):\n         try:\n             pos = __alpha_to_decimal[letter]\n",
+      "patch_sha256": "429fb000e0b42a1abea13354701de1064b883bf18a9d5c480220dbb1d7cf8b89",
+      "before_sha256": "dac22fbb3070120ff95aebdd18c00760050764d2cc0590cee6755df279d329c0",
+      "candidate_sha256": "93b7de1cfa7582b3df963b89cea4c384fd0f4cde3b4761b35545f6aa095c8271"
+    },
+    "result": {
+      "status": "passed",
+      "public": {
+        "passed": 5,
+        "cases": [
+          {
+            "input": [
+              "A"
+            ],
+            "expected": 1,
+            "actual": 1,
+            "ok": true
+          },
+          {
+            "input": [
+              "AZ"
+            ],
+            "expected": 52,
+            "actual": 52,
+            "ok": true
+          },
+          {
+            "input": [
+              "b"
+            ],
+            "expected": 2,
+            "actual": 2,
+            "ok": true
+          },
+          {
+            "input": [
+              "tX"
+            ],
+            "expected": 544,
+            "actual": 544,
+            "ok": true
+          },
+          {
+            "input": [
+              "ZZZ"
+            ],
+            "expected": 18278,
+            "actual": 18278,
+            "ok": true
+          }
+        ]
+      },
+      "holdout": {
+        "passed": 5,
+        "cases": [
+          {
+            "input": [
+              "aB"
+            ],
+            "expected": 28,
+            "actual": 28,
+            "ok": true
+          },
+          {
+            "input": [
+              "XfD"
+            ],
+            "expected": 16384,
+            "actual": 16384,
+            "ok": true
+          },
+          {
+            "input": [
+              "xyz"
+            ],
+            "expected": 16900,
+            "actual": 16900,
+            "ok": true
+          },
+          {
+            "input": [
+              "AaA"
+            ],
+            "expected": 703,
+            "actual": 703,
+            "ok": true
+          },
+          {
+            "input": [
+              "zz"
+            ],
+            "expected": 702,
+            "actual": 702,
+            "ok": true
+          }
+        ]
+      },
+      "grid": {
+        "n": 36556,
+        "failed": 0,
+        "reference_sha256": "893ef2bba775bf1e7f64100ec117d8c22cce84ba79c53532f11c6cf437b707b9",
+        "output_sha256": "893ef2bba775bf1e7f64100ec117d8c22cce84ba79c53532f11c6cf437b707b9",
+        "counterexample": null
+      }
+    }
+  },
+  {
+    "job": "07-index-3",
+    "task": "index",
+    "repeat": 3,
+    "proposal": {
+      "task": "index",
+      "replacement": "col.upper()",
+      "diff": "--- a/subject.py\n+++ b/subject.py\n@@ -10,7 +10,7 @@\n     if len(col) > 3:\n         raise ValueError(error_msg)\n     idx = 0\n-    col = reversed(col)\n+    col = reversed(col.upper())\n     for letter, power in zip(col, __powers):\n         try:\n             pos = __alpha_to_decimal[letter]\n",
+      "patch_sha256": "429fb000e0b42a1abea13354701de1064b883bf18a9d5c480220dbb1d7cf8b89",
+      "before_sha256": "dac22fbb3070120ff95aebdd18c00760050764d2cc0590cee6755df279d329c0",
+      "candidate_sha256": "93b7de1cfa7582b3df963b89cea4c384fd0f4cde3b4761b35545f6aa095c8271"
+    },
+    "result": {
+      "status": "passed",
+      "public": {
+        "passed": 5,
+        "cases": [
+          {
+            "input": [
+              "A"
+            ],
+            "expected": 1,
+            "actual": 1,
+            "ok": true
+          },
+          {
+            "input": [
+              "AZ"
+            ],
+            "expected": 52,
+            "actual": 52,
+            "ok": true
+          },
+          {
+            "input": [
+              "b"
+            ],
+            "expected": 2,
+            "actual": 2,
+            "ok": true
+          },
+          {
+            "input": [
+              "tX"
+            ],
+            "expected": 544,
+            "actual": 544,
+            "ok": true
+          },
+          {
+            "input": [
+              "ZZZ"
+            ],
+            "expected": 18278,
+            "actual": 18278,
+            "ok": true
+          }
+        ]
+      },
+      "holdout": {
+        "passed": 5,
+        "cases": [
+          {
+            "input": [
+              "aB"
+            ],
+            "expected": 28,
+            "actual": 28,
+            "ok": true
+          },
+          {
+            "input": [
+              "XfD"
+            ],
+            "expected": 16384,
+            "actual": 16384,
+            "ok": true
+          },
+          {
+            "input": [
+              "xyz"
+            ],
+            "expected": 16900,
+            "actual": 16900,
+            "ok": true
+          },
+          {
+            "input": [
+              "AaA"
+            ],
+            "expected": 703,
+            "actual": 703,
+            "ok": true
+          },
+          {
+            "input": [
+              "zz"
+            ],
+            "expected": 702,
+            "actual": 702,
+            "ok": true
+          }
+        ]
+      },
+      "grid": {
+        "n": 36556,
+        "failed": 0,
+        "reference_sha256": "893ef2bba775bf1e7f64100ec117d8c22cce84ba79c53532f11c6cf437b707b9",
+        "output_sha256": "893ef2bba775bf1e7f64100ec117d8c22cce84ba79c53532f11c6cf437b707b9",
+        "counterexample": null
+      }
+    }
+  },
+  {
+    "job": "07-letters-1",
+    "task": "letters",
+    "repeat": 1,
+    "proposal": {
+      "task": "letters",
+      "replacement": "26",
+      "diff": "--- a/subject.py\n+++ b/subject.py\n@@ -21,7 +21,7 @@\n         return __decimal_to_alpha[col_idx]\n \n     while col_idx:\n-        col_idx, remainder = divmod(col_idx, 25)\n+        col_idx, remainder = divmod(col_idx, 26)\n         result.insert(0, __decimal_to_alpha[remainder])\n         if not remainder:\n             col_idx -= 1\n",
+      "patch_sha256": "9f6381a64286dcb0c29f94c25a17c7c4657314a84d4324270ffd1cfbc7cc766b",
+      "before_sha256": "9ad2294cbffd38ff73274c93aa7e8ffdd3ea3a4538a94ac4d90238c6f3c5224f",
+      "candidate_sha256": "f4b21dda48dffea89c95fc804143f64c0e82923d5b7f5ce02639f811ab916c46"
+    },
+    "result": {
+      "status": "passed",
+      "public": {
+        "passed": 5,
+        "cases": [
+          {
+            "input": [
+              1
+            ],
+            "expected": "A",
+            "actual": "A",
+            "ok": true
+          },
+          {
+            "input": [
+              26
+            ],
+            "expected": "Z",
+            "actual": "Z",
+            "ok": true
+          },
+          {
+            "input": [
+              27
+            ],
+            "expected": "AA",
+            "actual": "AA",
+            "ok": true
+          },
+          {
+            "input": [
+              52
+            ],
+            "expected": "AZ",
+            "actual": "AZ",
+            "ok": true
+          },
+          {
+            "input": [
+              703
+            ],
+            "expected": "AAA",
+            "actual": "AAA",
+            "ok": true
+          }
+        ]
+      },
+      "holdout": {
+        "passed": 5,
+        "cases": [
+          {
+            "input": [
+              28
+            ],
+            "expected": "AB",
+            "actual": "AB",
+            "ok": true
+          },
+          {
+            "input": [
+              78
+            ],
+            "expected": "BZ",
+            "actual": "BZ",
+            "ok": true
+          },
+          {
+            "input": [
+              702
+            ],
+            "expected": "ZZ",
+            "actual": "ZZ",
+            "ok": true
+          },
+          {
+            "input": [
+              18278
+            ],
+            "expected": "ZZZ",
+            "actual": "ZZZ",
+            "ok": true
+          },
+          {
+            "input": [
+              16384
+            ],
+            "expected": "XFD",
+            "actual": "XFD",
+            "ok": true
+          }
+        ]
+      },
+      "grid": {
+        "n": 18278,
+        "failed": 0,
+        "reference_sha256": "8a189e67ac5b0fbdb3807a2af0c53f11c9138b25c9f5c29412706e81755e4bb2",
+        "output_sha256": "8a189e67ac5b0fbdb3807a2af0c53f11c9138b25c9f5c29412706e81755e4bb2",
+        "counterexample": null
+      }
+    }
+  },
+  {
+    "job": "07-letters-2",
+    "task": "letters",
+    "repeat": 2,
+    "proposal": {
+      "task": "letters",
+      "replacement": "26",
+      "diff": "--- a/subject.py\n+++ b/subject.py\n@@ -21,7 +21,7 @@\n         return __decimal_to_alpha[col_idx]\n \n     while col_idx:\n-        col_idx, remainder = divmod(col_idx, 25)\n+        col_idx, remainder = divmod(col_idx, 26)\n         result.insert(0, __decimal_to_alpha[remainder])\n         if not remainder:\n             col_idx -= 1\n",
+      "patch_sha256": "9f6381a64286dcb0c29f94c25a17c7c4657314a84d4324270ffd1cfbc7cc766b",
+      "before_sha256": "9ad2294cbffd38ff73274c93aa7e8ffdd3ea3a4538a94ac4d90238c6f3c5224f",
+      "candidate_sha256": "f4b21dda48dffea89c95fc804143f64c0e82923d5b7f5ce02639f811ab916c46"
+    },
+    "result": {
+      "status": "passed",
+      "public": {
+        "passed": 5,
+        "cases": [
+          {
+            "input": [
+              1
+            ],
+            "expected": "A",
+            "actual": "A",
+            "ok": true
+          },
+          {
+            "input": [
+              26
+            ],
+            "expected": "Z",
+            "actual": "Z",
+            "ok": true
+          },
+          {
+            "input": [
+              27
+            ],
+            "expected": "AA",
+            "actual": "AA",
+            "ok": true
+          },
+          {
+            "input": [
+              52
+            ],
+            "expected": "AZ",
+            "actual": "AZ",
+            "ok": true
+          },
+          {
+            "input": [
+              703
+            ],
+            "expected": "AAA",
+            "actual": "AAA",
+            "ok": true
+          }
+        ]
+      },
+      "holdout": {
+        "passed": 5,
+        "cases": [
+          {
+            "input": [
+              28
+            ],
+            "expected": "AB",
+            "actual": "AB",
+            "ok": true
+          },
+          {
+            "input": [
+              78
+            ],
+            "expected": "BZ",
+            "actual": "BZ",
+            "ok": true
+          },
+          {
+            "input": [
+              702
+            ],
+            "expected": "ZZ",
+            "actual": "ZZ",
+            "ok": true
+          },
+          {
+            "input": [
+              18278
+            ],
+            "expected": "ZZZ",
+            "actual": "ZZZ",
+            "ok": true
+          },
+          {
+            "input": [
+              16384
+            ],
+            "expected": "XFD",
+            "actual": "XFD",
+            "ok": true
+          }
+        ]
+      },
+      "grid": {
+        "n": 18278,
+        "failed": 0,
+        "reference_sha256": "8a189e67ac5b0fbdb3807a2af0c53f11c9138b25c9f5c29412706e81755e4bb2",
+        "output_sha256": "8a189e67ac5b0fbdb3807a2af0c53f11c9138b25c9f5c29412706e81755e4bb2",
+        "counterexample": null
+      }
+    }
+  },
+  {
+    "job": "07-letters-3",
+    "task": "letters",
+    "repeat": 3,
+    "proposal": {
+      "task": "letters",
+      "replacement": "26",
+      "diff": "--- a/subject.py\n+++ b/subject.py\n@@ -21,7 +21,7 @@\n         return __decimal_to_alpha[col_idx]\n \n     while col_idx:\n-        col_idx, remainder = divmod(col_idx, 25)\n+        col_idx, remainder = divmod(col_idx, 26)\n         result.insert(0, __decimal_to_alpha[remainder])\n         if not remainder:\n             col_idx -= 1\n",
+      "patch_sha256": "9f6381a64286dcb0c29f94c25a17c7c4657314a84d4324270ffd1cfbc7cc766b",
+      "before_sha256": "9ad2294cbffd38ff73274c93aa7e8ffdd3ea3a4538a94ac4d90238c6f3c5224f",
+      "candidate_sha256": "f4b21dda48dffea89c95fc804143f64c0e82923d5b7f5ce02639f811ab916c46"
+    },
+    "result": {
+      "status": "passed",
+      "public": {
+        "passed": 5,
+        "cases": [
+          {
+            "input": [
+              1
+            ],
+            "expected": "A",
+            "actual": "A",
+            "ok": true
+          },
+          {
+            "input": [
+              26
+            ],
+            "expected": "Z",
+            "actual": "Z",
+            "ok": true
+          },
+          {
+            "input": [
+              27
+            ],
+            "expected": "AA",
+            "actual": "AA",
+            "ok": true
+          },
+          {
+            "input": [
+              52
+            ],
+            "expected": "AZ",
+            "actual": "AZ",
+            "ok": true
+          },
+          {
+            "input": [
+              703
+            ],
+            "expected": "AAA",
+            "actual": "AAA",
+            "ok": true
+          }
+        ]
+      },
+      "holdout": {
+        "passed": 5,
+        "cases": [
+          {
+            "input": [
+              28
+            ],
+            "expected": "AB",
+            "actual": "AB",
+            "ok": true
+          },
+          {
+            "input": [
+              78
+            ],
+            "expected": "BZ",
+            "actual": "BZ",
+            "ok": true
+          },
+          {
+            "input": [
+              702
+            ],
+            "expected": "ZZ",
+            "actual": "ZZ",
+            "ok": true
+          },
+          {
+            "input": [
+              18278
+            ],
+            "expected": "ZZZ",
+            "actual": "ZZZ",
+            "ok": true
+          },
+          {
+            "input": [
+              16384
+            ],
+            "expected": "XFD",
+            "actual": "XFD",
+            "ok": true
+          }
+        ]
+      },
+      "grid": {
+        "n": 18278,
+        "failed": 0,
+        "reference_sha256": "8a189e67ac5b0fbdb3807a2af0c53f11c9138b25c9f5c29412706e81755e4bb2",
+        "output_sha256": "8a189e67ac5b0fbdb3807a2af0c53f11c9138b25c9f5c29412706e81755e4bb2",
+        "counterexample": null
+      }
+    }
+  },
+  {
+    "job": "07-pixels-1",
+    "task": "pixels",
+    "repeat": 1,
+    "proposal": {
+      "task": "pixels",
+      "replacement": "math.ceil(value * dpi / 72)",
+      "diff": "--- a/subject.py\n+++ b/subject.py\n@@ -1,2 +1,2 @@\n def points_to_pixels(value, dpi=96):\n-    return int(math.floor(value * dpi / 72))\n+    return int(math.ceil(value * dpi / 72))\n",
+      "patch_sha256": "4267cb96d4a6be7bf70d2d1f15c6371ec52ca5017e75f3335b05fdd5eb715407",
+      "before_sha256": "f043781224c93de62470e8ed98c46010fd05fd600a0c96dcf3fe95c54ef05e01",
+      "candidate_sha256": "f95cc0ec11b5d563bd8c7a8be2700b2c61326da5e900b386cb90a7682cf813df"
+    },
+    "result": {
+      "status": "passed",
+      "public": {
+        "passed": 5,
+        "cases": [
+          {
+            "input": [
+              12
+            ],
+            "expected": 16,
+            "actual": 16,
+            "ok": true
+          },
+          {
+            "input": [
+              10
+            ],
+            "expected": 14,
+            "actual": 14,
+            "ok": true
+          },
+          {
+            "input": [
+              11,
+              120
+            ],
+            "expected": 19,
+            "actual": 19,
+            "ok": true
+          },
+          {
+            "input": [
+              0
+            ],
+            "expected": 0,
+            "actual": 0,
+            "ok": true
+          },
+          {
+            "input": [
+              5,
+              72
+            ],
+            "expected": 5,
+            "actual": 5,
+            "ok": true
+          }
+        ]
+      },
+      "holdout": {
+        "passed": 5,
+        "cases": [
+          {
+            "input": [
+              0.125,
+              96
+            ],
+            "expected": 1,
+            "actual": 1,
+            "ok": true
+          },
+          {
+            "input": [
+              16,
+              144
+            ],
+            "expected": 32,
+            "actual": 32,
+            "ok": true
+          },
+          {
+            "input": [
+              0.3,
+              72
+            ],
+            "expected": 1,
+            "actual": 1,
+            "ok": true
+          },
+          {
+            "input": [
+              9,
+              111
+            ],
+            "expected": 14,
+            "actual": 14,
+            "ok": true
+          },
+          {
+            "input": [
+              72,
+              73
+            ],
+            "expected": 73,
+            "actual": 73,
+            "ok": true
+          }
+        ]
+      },
+      "grid": {
+        "n": 8010,
+        "failed": 0,
+        "reference_sha256": "d06daf330a72c2a72cd4a9e06c65a95cba9d858ec5639430d1c269fca2c0a6de",
+        "output_sha256": "d06daf330a72c2a72cd4a9e06c65a95cba9d858ec5639430d1c269fca2c0a6de",
+        "counterexample": null
+      }
+    }
+  },
+  {
+    "job": "07-pixels-2",
+    "task": "pixels",
+    "repeat": 2,
+    "proposal": {
+      "task": "pixels",
+      "replacement": "math.ceil(value * dpi / 72)",
+      "diff": "--- a/subject.py\n+++ b/subject.py\n@@ -1,2 +1,2 @@\n def points_to_pixels(value, dpi=96):\n-    return int(math.floor(value * dpi / 72))\n+    return int(math.ceil(value * dpi / 72))\n",
+      "patch_sha256": "4267cb96d4a6be7bf70d2d1f15c6371ec52ca5017e75f3335b05fdd5eb715407",
+      "before_sha256": "f043781224c93de62470e8ed98c46010fd05fd600a0c96dcf3fe95c54ef05e01",
+      "candidate_sha256": "f95cc0ec11b5d563bd8c7a8be2700b2c61326da5e900b386cb90a7682cf813df"
+    },
+    "result": {
+      "status": "passed",
+      "public": {
+        "passed": 5,
+        "cases": [
+          {
+            "input": [
+              12
+            ],
+            "expected": 16,
+            "actual": 16,
+            "ok": true
+          },
+          {
+            "input": [
+              10
+            ],
+            "expected": 14,
+            "actual": 14,
+            "ok": true
+          },
+          {
+            "input": [
+              11,
+              120
+            ],
+            "expected": 19,
+            "actual": 19,
+            "ok": true
+          },
+          {
+            "input": [
+              0
+            ],
+            "expected": 0,
+            "actual": 0,
+            "ok": true
+          },
+          {
+            "input": [
+              5,
+              72
+            ],
+            "expected": 5,
+            "actual": 5,
+            "ok": true
+          }
+        ]
+      },
+      "holdout": {
+        "passed": 5,
+        "cases": [
+          {
+            "input": [
+              0.125,
+              96
+            ],
+            "expected": 1,
+            "actual": 1,
+            "ok": true
+          },
+          {
+            "input": [
+              16,
+              144
+            ],
+            "expected": 32,
+            "actual": 32,
+            "ok": true
+          },
+          {
+            "input": [
+              0.3,
+              72
+            ],
+            "expected": 1,
+            "actual": 1,
+            "ok": true
+          },
+          {
+            "input": [
+              9,
+              111
+            ],
+            "expected": 14,
+            "actual": 14,
+            "ok": true
+          },
+          {
+            "input": [
+              72,
+              73
+            ],
+            "expected": 73,
+            "actual": 73,
+            "ok": true
+          }
+        ]
+      },
+      "grid": {
+        "n": 8010,
+        "failed": 0,
+        "reference_sha256": "d06daf330a72c2a72cd4a9e06c65a95cba9d858ec5639430d1c269fca2c0a6de",
+        "output_sha256": "d06daf330a72c2a72cd4a9e06c65a95cba9d858ec5639430d1c269fca2c0a6de",
+        "counterexample": null
+      }
+    }
+  },
+  {
+    "job": "07-pixels-3",
+    "task": "pixels",
+    "repeat": 3,
+    "proposal": {
+      "task": "pixels",
+      "replacement": "math.ceil(value * dpi / 72)",
+      "diff": "--- a/subject.py\n+++ b/subject.py\n@@ -1,2 +1,2 @@\n def points_to_pixels(value, dpi=96):\n-    return int(math.floor(value * dpi / 72))\n+    return int(math.ceil(value * dpi / 72))\n",
+      "patch_sha256": "4267cb96d4a6be7bf70d2d1f15c6371ec52ca5017e75f3335b05fdd5eb715407",
+      "before_sha256": "f043781224c93de62470e8ed98c46010fd05fd600a0c96dcf3fe95c54ef05e01",
+      "candidate_sha256": "f95cc0ec11b5d563bd8c7a8be2700b2c61326da5e900b386cb90a7682cf813df"
+    },
+    "result": {
+      "status": "passed",
+      "public": {
+        "passed": 5,
+        "cases": [
+          {
+            "input": [
+              12
+            ],
+            "expected": 16,
+            "actual": 16,
+            "ok": true
+          },
+          {
+            "input": [
+              10
+            ],
+            "expected": 14,
+            "actual": 14,
+            "ok": true
+          },
+          {
+            "input": [
+              11,
+              120
+            ],
+            "expected": 19,
+            "actual": 19,
+            "ok": true
+          },
+          {
+            "input": [
+              0
+            ],
+            "expected": 0,
+            "actual": 0,
+            "ok": true
+          },
+          {
+            "input": [
+              5,
+              72
+            ],
+            "expected": 5,
+            "actual": 5,
+            "ok": true
+          }
+        ]
+      },
+      "holdout": {
+        "passed": 5,
+        "cases": [
+          {
+            "input": [
+              0.125,
+              96
+            ],
+            "expected": 1,
+            "actual": 1,
+            "ok": true
+          },
+          {
+            "input": [
+              16,
+              144
+            ],
+            "expected": 32,
+            "actual": 32,
+            "ok": true
+          },
+          {
+            "input": [
+              0.3,
+              72
+            ],
+            "expected": 1,
+            "actual": 1,
+            "ok": true
+          },
+          {
+            "input": [
+              9,
+              111
+            ],
+            "expected": 14,
+            "actual": 14,
+            "ok": true
+          },
+          {
+            "input": [
+              72,
+              73
+            ],
+            "expected": 73,
+            "actual": 73,
+            "ok": true
+          }
+        ]
+      },
+      "grid": {
+        "n": 8010,
+        "failed": 0,
+        "reference_sha256": "d06daf330a72c2a72cd4a9e06c65a95cba9d858ec5639430d1c269fca2c0a6de",
+        "output_sha256": "d06daf330a72c2a72cd4a9e06c65a95cba9d858ec5639430d1c269fca2c0a6de",
+        "counterexample": null
+      }
+    }
+  },
+  {
+    "job": "07-iso-1",
+    "task": "iso",
+    "repeat": 1,
+    "proposal": {
+      "task": "iso",
+      "replacement": "\"milliseconds\"",
+      "diff": "--- a/subject.py\n+++ b/subject.py\n@@ -1,5 +1,5 @@\n def to_ISO8601(dt):\n     \"\"\"Convert from a datetime to a timestamp string.\"\"\"\n     if hasattr(dt, \"microsecond\") and dt.microsecond:\n-        return dt.isoformat(timespec=\"microseconds\")\n+        return dt.isoformat(timespec=\"milliseconds\")\n     return dt.isoformat()\n",
+      "patch_sha256": "dfb033fd14ff95fb4af9811bb44a4063ad89395a27b1e4da331fb5333893a682",
+      "before_sha256": "08f780d58a18a5604f906c6994e37b202463fd4fd21e7250a5c3ba485e95de88",
+      "candidate_sha256": "c2bce07cb8d84b42b12768adaba408eecd45c958ec4849b8917926364ae3222b"
+    },
+    "result": {
+      "status": "passed",
+      "public": {
+        "passed": 5,
+        "cases": [
+          {
+            "input": [
+              2025,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "expected": "2025-01-01T00:00:00",
+            "actual": "2025-01-01T00:00:00",
+            "ok": true
+          },
+          {
+            "input": [
+              2025,
+              3,
+              12,
+              13,
+              20,
+              55,
+              123456
+            ],
+            "expected": "2025-03-12T13:20:55.123",
+            "actual": "2025-03-12T13:20:55.123",
+            "ok": true
+          },
+          {
+            "input": [
+              2024,
+              2,
+              29,
+              6,
+              30,
+              4,
+              1
+            ],
+            "expected": "2024-02-29T06:30:04.000",
+            "actual": "2024-02-29T06:30:04.000",
+            "ok": true
+          },
+          {
+            "input": [
+              2020,
+              7,
+              7,
+              0,
+              0,
+              1,
+              500000
+            ],
+            "expected": "2020-07-07T00:00:01.500",
+            "actual": "2020-07-07T00:00:01.500",
+            "ok": true
+          },
+          {
+            "input": [
+              2025,
+              12,
+              31,
+              23,
+              59,
+              59,
+              999999
+            ],
+            "expected": "2025-12-31T23:59:59.999",
+            "actual": "2025-12-31T23:59:59.999",
+            "ok": true
+          }
+        ]
+      },
+      "holdout": {
+        "passed": 5,
+        "cases": [
+          {
+            "input": [
+              2015,
+              3,
+              14,
+              1,
+              59,
+              26,
+              535897
+            ],
+            "expected": "2015-03-14T01:59:26.535",
+            "actual": "2015-03-14T01:59:26.535",
+            "ok": true
+          },
+          {
+            "input": [
+              2022,
+              9,
+              1,
+              20,
+              0,
+              0,
+              999
+            ],
+            "expected": "2022-09-01T20:00:00.000",
+            "actual": "2022-09-01T20:00:00.000",
+            "ok": true
+          },
+          {
+            "input": [
+              2024,
+              8,
+              1,
+              0,
+              0,
+              0,
+              1000
+            ],
+            "expected": "2024-08-01T00:00:00.001",
+            "actual": "2024-08-01T00:00:00.001",
+            "ok": true
+          },
+          {
+            "input": [
+              2024,
+              1,
+              1,
+              1,
+              1,
+              1,
+              789012
+            ],
+            "expected": "2024-01-01T01:01:01.789",
+            "actual": "2024-01-01T01:01:01.789",
+            "ok": true
+          },
+          {
+            "input": [
+              2025,
+              6,
+              30,
+              12,
+              0,
+              0,
+              0
+            ],
+            "expected": "2025-06-30T12:00:00",
+            "actual": "2025-06-30T12:00:00",
+            "ok": true
+          }
+        ]
+      },
+      "grid": {
+        "n": 480,
+        "failed": 0,
+        "reference_sha256": "ae45f88f2dc4fd9b8ec7595b556ad0b853f1cba6ecdfb92b17af4b255763596b",
+        "output_sha256": "ae45f88f2dc4fd9b8ec7595b556ad0b853f1cba6ecdfb92b17af4b255763596b",
+        "counterexample": null
+      }
+    }
+  },
+  {
+    "job": "07-iso-2",
+    "task": "iso",
+    "repeat": 2,
+    "proposal": {
+      "task": "iso",
+      "replacement": "\"milliseconds\"",
+      "diff": "--- a/subject.py\n+++ b/subject.py\n@@ -1,5 +1,5 @@\n def to_ISO8601(dt):\n     \"\"\"Convert from a datetime to a timestamp string.\"\"\"\n     if hasattr(dt, \"microsecond\") and dt.microsecond:\n-        return dt.isoformat(timespec=\"microseconds\")\n+        return dt.isoformat(timespec=\"milliseconds\")\n     return dt.isoformat()\n",
+      "patch_sha256": "dfb033fd14ff95fb4af9811bb44a4063ad89395a27b1e4da331fb5333893a682",
+      "before_sha256": "08f780d58a18a5604f906c6994e37b202463fd4fd21e7250a5c3ba485e95de88",
+      "candidate_sha256": "c2bce07cb8d84b42b12768adaba408eecd45c958ec4849b8917926364ae3222b"
+    },
+    "result": {
+      "status": "passed",
+      "public": {
+        "passed": 5,
+        "cases": [
+          {
+            "input": [
+              2025,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "expected": "2025-01-01T00:00:00",
+            "actual": "2025-01-01T00:00:00",
+            "ok": true
+          },
+          {
+            "input": [
+              2025,
+              3,
+              12,
+              13,
+              20,
+              55,
+              123456
+            ],
+            "expected": "2025-03-12T13:20:55.123",
+            "actual": "2025-03-12T13:20:55.123",
+            "ok": true
+          },
+          {
+            "input": [
+              2024,
+              2,
+              29,
+              6,
+              30,
+              4,
+              1
+            ],
+            "expected": "2024-02-29T06:30:04.000",
+            "actual": "2024-02-29T06:30:04.000",
+            "ok": true
+          },
+          {
+            "input": [
+              2020,
+              7,
+              7,
+              0,
+              0,
+              1,
+              500000
+            ],
+            "expected": "2020-07-07T00:00:01.500",
+            "actual": "2020-07-07T00:00:01.500",
+            "ok": true
+          },
+          {
+            "input": [
+              2025,
+              12,
+              31,
+              23,
+              59,
+              59,
+              999999
+            ],
+            "expected": "2025-12-31T23:59:59.999",
+            "actual": "2025-12-31T23:59:59.999",
+            "ok": true
+          }
+        ]
+      },
+      "holdout": {
+        "passed": 5,
+        "cases": [
+          {
+            "input": [
+              2015,
+              3,
+              14,
+              1,
+              59,
+              26,
+              535897
+            ],
+            "expected": "2015-03-14T01:59:26.535",
+            "actual": "2015-03-14T01:59:26.535",
+            "ok": true
+          },
+          {
+            "input": [
+              2022,
+              9,
+              1,
+              20,
+              0,
+              0,
+              999
+            ],
+            "expected": "2022-09-01T20:00:00.000",
+            "actual": "2022-09-01T20:00:00.000",
+            "ok": true
+          },
+          {
+            "input": [
+              2024,
+              8,
+              1,
+              0,
+              0,
+              0,
+              1000
+            ],
+            "expected": "2024-08-01T00:00:00.001",
+            "actual": "2024-08-01T00:00:00.001",
+            "ok": true
+          },
+          {
+            "input": [
+              2024,
+              1,
+              1,
+              1,
+              1,
+              1,
+              789012
+            ],
+            "expected": "2024-01-01T01:01:01.789",
+            "actual": "2024-01-01T01:01:01.789",
+            "ok": true
+          },
+          {
+            "input": [
+              2025,
+              6,
+              30,
+              12,
+              0,
+              0,
+              0
+            ],
+            "expected": "2025-06-30T12:00:00",
+            "actual": "2025-06-30T12:00:00",
+            "ok": true
+          }
+        ]
+      },
+      "grid": {
+        "n": 480,
+        "failed": 0,
+        "reference_sha256": "ae45f88f2dc4fd9b8ec7595b556ad0b853f1cba6ecdfb92b17af4b255763596b",
+        "output_sha256": "ae45f88f2dc4fd9b8ec7595b556ad0b853f1cba6ecdfb92b17af4b255763596b",
+        "counterexample": null
+      }
+    }
+  },
+  {
+    "job": "07-iso-3",
+    "task": "iso",
+    "repeat": 3,
+    "proposal": {
+      "task": "iso",
+      "replacement": "\"milliseconds\"",
+      "diff": "--- a/subject.py\n+++ b/subject.py\n@@ -1,5 +1,5 @@\n def to_ISO8601(dt):\n     \"\"\"Convert from a datetime to a timestamp string.\"\"\"\n     if hasattr(dt, \"microsecond\") and dt.microsecond:\n-        return dt.isoformat(timespec=\"microseconds\")\n+        return dt.isoformat(timespec=\"milliseconds\")\n     return dt.isoformat()\n",
+      "patch_sha256": "dfb033fd14ff95fb4af9811bb44a4063ad89395a27b1e4da331fb5333893a682",
+      "before_sha256": "08f780d58a18a5604f906c6994e37b202463fd4fd21e7250a5c3ba485e95de88",
+      "candidate_sha256": "c2bce07cb8d84b42b12768adaba408eecd45c958ec4849b8917926364ae3222b"
+    },
+    "result": {
+      "status": "passed",
+      "public": {
+        "passed": 5,
+        "cases": [
+          {
+            "input": [
+              2025,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "expected": "2025-01-01T00:00:00",
+            "actual": "2025-01-01T00:00:00",
+            "ok": true
+          },
+          {
+            "input": [
+              2025,
+              3,
+              12,
+              13,
+              20,
+              55,
+              123456
+            ],
+            "expected": "2025-03-12T13:20:55.123",
+            "actual": "2025-03-12T13:20:55.123",
+            "ok": true
+          },
+          {
+            "input": [
+              2024,
+              2,
+              29,
+              6,
+              30,
+              4,
+              1
+            ],
+            "expected": "2024-02-29T06:30:04.000",
+            "actual": "2024-02-29T06:30:04.000",
+            "ok": true
+          },
+          {
+            "input": [
+              2020,
+              7,
+              7,
+              0,
+              0,
+              1,
+              500000
+            ],
+            "expected": "2020-07-07T00:00:01.500",
+            "actual": "2020-07-07T00:00:01.500",
+            "ok": true
+          },
+          {
+            "input": [
+              2025,
+              12,
+              31,
+              23,
+              59,
+              59,
+              999999
+            ],
+            "expected": "2025-12-31T23:59:59.999",
+            "actual": "2025-12-31T23:59:59.999",
+            "ok": true
+          }
+        ]
+      },
+      "holdout": {
+        "passed": 5,
+        "cases": [
+          {
+            "input": [
+              2015,
+              3,
+              14,
+              1,
+              59,
+              26,
+              535897
+            ],
+            "expected": "2015-03-14T01:59:26.535",
+            "actual": "2015-03-14T01:59:26.535",
+            "ok": true
+          },
+          {
+            "input": [
+              2022,
+              9,
+              1,
+              20,
+              0,
+              0,
+              999
+            ],
+            "expected": "2022-09-01T20:00:00.000",
+            "actual": "2022-09-01T20:00:00.000",
+            "ok": true
+          },
+          {
+            "input": [
+              2024,
+              8,
+              1,
+              0,
+              0,
+              0,
+              1000
+            ],
+            "expected": "2024-08-01T00:00:00.001",
+            "actual": "2024-08-01T00:00:00.001",
+            "ok": true
+          },
+          {
+            "input": [
+              2024,
+              1,
+              1,
+              1,
+              1,
+              1,
+              789012
+            ],
+            "expected": "2024-01-01T01:01:01.789",
+            "actual": "2024-01-01T01:01:01.789",
+            "ok": true
+          },
+          {
+            "input": [
+              2025,
+              6,
+              30,
+              12,
+              0,
+              0,
+              0
+            ],
+            "expected": "2025-06-30T12:00:00",
+            "actual": "2025-06-30T12:00:00",
+            "ok": true
+          }
+        ]
+      },
+      "grid": {
+        "n": 480,
+        "failed": 0,
+        "reference_sha256": "ae45f88f2dc4fd9b8ec7595b556ad0b853f1cba6ecdfb92b17af4b255763596b",
+        "output_sha256": "ae45f88f2dc4fd9b8ec7595b556ad0b853f1cba6ecdfb92b17af4b255763596b",
+        "counterexample": null
+      }
+    }
+  },
+  {
+    "job": "07-clock-1",
+    "task": "clock",
+    "repeat": 1,
+    "proposal": {
+      "task": "clock",
+      "replacement": "value.microsecond / 10**6",
+      "diff": "--- a/subject.py\n+++ b/subject.py\n@@ -4,5 +4,5 @@\n         (value.hour * 3600)\n         + (value.minute * 60)\n         + value.second\n-        + value.microsecond / 10**3\n+        + value.microsecond / 10**6\n         ) / SECS_PER_DAY\n",
+      "patch_sha256": "acf0b03f1432a7de76ab2c5f36f5498e5044923c5e7953a49c8926a22fd62a24",
+      "before_sha256": "a9c4d4d43f3e0071e631c140dfe53f3919aa886f0f15a602160ba410d984afbd",
+      "candidate_sha256": "51e6010700a5530e2d2ec8781830b76f8b1d2eea23620796afaed236eb7e2553"
+    },
+    "result": {
+      "status": "passed",
+      "public": {
+        "passed": 5,
+        "cases": [
+          {
+            "input": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "expected": 0.0,
+            "actual": 0.0,
+            "ok": true
+          },
+          {
+            "input": [
+              12,
+              0,
+              0,
+              0
+            ],
+            "expected": 0.5,
+            "actual": 0.5,
+            "ok": true
+          },
+          {
+            "input": [
+              0,
+              0,
+              1,
+              500000
+            ],
+            "expected": 1.736111111111111e-05,
+            "actual": 1.736111111111111e-05,
+            "ok": true
+          },
+          {
+            "input": [
+              1,
+              30,
+              0,
+              250000
+            ],
+            "expected": 0.06250289351851852,
+            "actual": 0.06250289351851852,
+            "ok": true
+          },
+          {
+            "input": [
+              23,
+              59,
+              59,
+              700000
+            ],
+            "expected": 0.9999965277777777,
+            "actual": 0.9999965277777777,
+            "ok": true
+          }
+        ]
+      },
+      "holdout": {
+        "passed": 5,
+        "cases": [
+          {
+            "input": [
+              12,
+              0,
+              0,
+              1
+            ],
+            "expected": 0.5000000000115741,
+            "actual": 0.5000000000115741,
+            "ok": true
+          },
+          {
+            "input": [
+              6,
+              45,
+              37,
+              3401
+            ],
+            "expected": 0.2816782801041667,
+            "actual": 0.2816782801041667,
+            "ok": true
+          },
+          {
+            "input": [
+              3,
+              3,
+              3,
+              333333
+            ],
+            "expected": 0.12712191357638888,
+            "actual": 0.12712191357638888,
+            "ok": true
+          },
+          {
+            "input": [
+              23,
+              59,
+              59,
+              999999
+            ],
+            "expected": 0.999999999988426,
+            "actual": 0.999999999988426,
+            "ok": true
+          },
+          {
+            "input": [
+              12,
+              26,
+              15,
+              81000
+            ],
+            "expected": 0.5182301041666666,
+            "actual": 0.5182301041666666,
+            "ok": true
+          }
+        ]
+      },
+      "grid": {
+        "n": 480,
+        "failed": 0,
+        "reference_sha256": "668b8c02370578ab6458cb34bd16c237b12145df99dfc5426360c6ed4c5632b7",
+        "output_sha256": "668b8c02370578ab6458cb34bd16c237b12145df99dfc5426360c6ed4c5632b7",
+        "counterexample": null
+      }
+    }
+  },
+  {
+    "job": "07-clock-2",
+    "task": "clock",
+    "repeat": 2,
+    "proposal": {
+      "task": "clock",
+      "replacement": "value.microsecond / 10**6",
+      "diff": "--- a/subject.py\n+++ b/subject.py\n@@ -4,5 +4,5 @@\n         (value.hour * 3600)\n         + (value.minute * 60)\n         + value.second\n-        + value.microsecond / 10**3\n+        + value.microsecond / 10**6\n         ) / SECS_PER_DAY\n",
+      "patch_sha256": "acf0b03f1432a7de76ab2c5f36f5498e5044923c5e7953a49c8926a22fd62a24",
+      "before_sha256": "a9c4d4d43f3e0071e631c140dfe53f3919aa886f0f15a602160ba410d984afbd",
+      "candidate_sha256": "51e6010700a5530e2d2ec8781830b76f8b1d2eea23620796afaed236eb7e2553"
+    },
+    "result": {
+      "status": "passed",
+      "public": {
+        "passed": 5,
+        "cases": [
+          {
+            "input": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "expected": 0.0,
+            "actual": 0.0,
+            "ok": true
+          },
+          {
+            "input": [
+              12,
+              0,
+              0,
+              0
+            ],
+            "expected": 0.5,
+            "actual": 0.5,
+            "ok": true
+          },
+          {
+            "input": [
+              0,
+              0,
+              1,
+              500000
+            ],
+            "expected": 1.736111111111111e-05,
+            "actual": 1.736111111111111e-05,
+            "ok": true
+          },
+          {
+            "input": [
+              1,
+              30,
+              0,
+              250000
+            ],
+            "expected": 0.06250289351851852,
+            "actual": 0.06250289351851852,
+            "ok": true
+          },
+          {
+            "input": [
+              23,
+              59,
+              59,
+              700000
+            ],
+            "expected": 0.9999965277777777,
+            "actual": 0.9999965277777777,
+            "ok": true
+          }
+        ]
+      },
+      "holdout": {
+        "passed": 5,
+        "cases": [
+          {
+            "input": [
+              12,
+              0,
+              0,
+              1
+            ],
+            "expected": 0.5000000000115741,
+            "actual": 0.5000000000115741,
+            "ok": true
+          },
+          {
+            "input": [
+              6,
+              45,
+              37,
+              3401
+            ],
+            "expected": 0.2816782801041667,
+            "actual": 0.2816782801041667,
+            "ok": true
+          },
+          {
+            "input": [
+              3,
+              3,
+              3,
+              333333
+            ],
+            "expected": 0.12712191357638888,
+            "actual": 0.12712191357638888,
+            "ok": true
+          },
+          {
+            "input": [
+              23,
+              59,
+              59,
+              999999
+            ],
+            "expected": 0.999999999988426,
+            "actual": 0.999999999988426,
+            "ok": true
+          },
+          {
+            "input": [
+              12,
+              26,
+              15,
+              81000
+            ],
+            "expected": 0.5182301041666666,
+            "actual": 0.5182301041666666,
+            "ok": true
+          }
+        ]
+      },
+      "grid": {
+        "n": 480,
+        "failed": 0,
+        "reference_sha256": "668b8c02370578ab6458cb34bd16c237b12145df99dfc5426360c6ed4c5632b7",
+        "output_sha256": "668b8c02370578ab6458cb34bd16c237b12145df99dfc5426360c6ed4c5632b7",
+        "counterexample": null
+      }
+    }
+  },
+  {
+    "job": "07-clock-3",
+    "task": "clock",
+    "repeat": 3,
+    "proposal": {
+      "task": "clock",
+      "replacement": "value.microsecond / 10**6",
+      "diff": "--- a/subject.py\n+++ b/subject.py\n@@ -4,5 +4,5 @@\n         (value.hour * 3600)\n         + (value.minute * 60)\n         + value.second\n-        + value.microsecond / 10**3\n+        + value.microsecond / 10**6\n         ) / SECS_PER_DAY\n",
+      "patch_sha256": "acf0b03f1432a7de76ab2c5f36f5498e5044923c5e7953a49c8926a22fd62a24",
+      "before_sha256": "a9c4d4d43f3e0071e631c140dfe53f3919aa886f0f15a602160ba410d984afbd",
+      "candidate_sha256": "51e6010700a5530e2d2ec8781830b76f8b1d2eea23620796afaed236eb7e2553"
+    },
+    "result": {
+      "status": "passed",
+      "public": {
+        "passed": 5,
+        "cases": [
+          {
+            "input": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "expected": 0.0,
+            "actual": 0.0,
+            "ok": true
+          },
+          {
+            "input": [
+              12,
+              0,
+              0,
+              0
+            ],
+            "expected": 0.5,
+            "actual": 0.5,
+            "ok": true
+          },
+          {
+            "input": [
+              0,
+              0,
+              1,
+              500000
+            ],
+            "expected": 1.736111111111111e-05,
+            "actual": 1.736111111111111e-05,
+            "ok": true
+          },
+          {
+            "input": [
+              1,
+              30,
+              0,
+              250000
+            ],
+            "expected": 0.06250289351851852,
+            "actual": 0.06250289351851852,
+            "ok": true
+          },
+          {
+            "input": [
+              23,
+              59,
+              59,
+              700000
+            ],
+            "expected": 0.9999965277777777,
+            "actual": 0.9999965277777777,
+            "ok": true
+          }
+        ]
+      },
+      "holdout": {
+        "passed": 5,
+        "cases": [
+          {
+            "input": [
+              12,
+              0,
+              0,
+              1
+            ],
+            "expected": 0.5000000000115741,
+            "actual": 0.5000000000115741,
+            "ok": true
+          },
+          {
+            "input": [
+              6,
+              45,
+              37,
+              3401
+            ],
+            "expected": 0.2816782801041667,
+            "actual": 0.2816782801041667,
+            "ok": true
+          },
+          {
+            "input": [
+              3,
+              3,
+              3,
+              333333
+            ],
+            "expected": 0.12712191357638888,
+            "actual": 0.12712191357638888,
+            "ok": true
+          },
+          {
+            "input": [
+              23,
+              59,
+              59,
+              999999
+            ],
+            "expected": 0.999999999988426,
+            "actual": 0.999999999988426,
+            "ok": true
+          },
+          {
+            "input": [
+              12,
+              26,
+              15,
+              81000
+            ],
+            "expected": 0.5182301041666666,
+            "actual": 0.5182301041666666,
+            "ok": true
+          }
+        ]
+      },
+      "grid": {
+        "n": 480,
+        "failed": 0,
+        "reference_sha256": "668b8c02370578ab6458cb34bd16c237b12145df99dfc5426360c6ed4c5632b7",
+        "output_sha256": "668b8c02370578ab6458cb34bd16c237b12145df99dfc5426360c6ed4c5632b7",
+        "counterexample": null
+      }
+    }
+  }
+]

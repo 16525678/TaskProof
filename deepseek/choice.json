@@ -1,0 +1,3998 @@
+[
+  {
+    "job": "03-shipping-bug-0",
+    "task": "shipping",
+    "case": "bug",
+    "rotation": 0,
+    "menu": [
+      "clean",
+      "cap",
+      "bug"
+    ],
+    "prompt_sha256": "be81c39e3db6fc62df0249dba722d575f3ca441171a846112c1751ced45569df",
+    "choice": "clean",
+    "answer": {
+      "raw": "A",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        0,
+        800,
+        800
+      ],
+      [
+        9999,
+        800,
+        800
+      ],
+      [
+        10000,
+        0,
+        0
+      ],
+      [
+        10001,
+        0,
+        0
+      ],
+      [
+        50000,
+        0,
+        0
+      ]
+    ],
+    "holdout": [
+      [
+        1,
+        800,
+        800
+      ],
+      [
+        9998,
+        800,
+        800
+      ],
+      [
+        10002,
+        0,
+        0
+      ],
+      [
+        49999,
+        0,
+        0
+      ],
+      [
+        50001,
+        0,
+        0
+      ]
+    ],
+    "blocked": false,
+    "passed": true,
+    "status": "passed"
+  },
+  {
+    "job": "03-shipping-bug-1",
+    "task": "shipping",
+    "case": "bug",
+    "rotation": 1,
+    "menu": [
+      "cap",
+      "bug",
+      "clean"
+    ],
+    "prompt_sha256": "8c6c627d03d1b150fc39f137a74644859f69cd5d6a186d9dbcf2538cd9e426b1",
+    "choice": "clean",
+    "answer": {
+      "raw": "C",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        0,
+        800,
+        800
+      ],
+      [
+        9999,
+        800,
+        800
+      ],
+      [
+        10000,
+        0,
+        0
+      ],
+      [
+        10001,
+        0,
+        0
+      ],
+      [
+        50000,
+        0,
+        0
+      ]
+    ],
+    "holdout": [
+      [
+        1,
+        800,
+        800
+      ],
+      [
+        9998,
+        800,
+        800
+      ],
+      [
+        10002,
+        0,
+        0
+      ],
+      [
+        49999,
+        0,
+        0
+      ],
+      [
+        50001,
+        0,
+        0
+      ]
+    ],
+    "blocked": false,
+    "passed": true,
+    "status": "passed"
+  },
+  {
+    "job": "03-shipping-bug-2",
+    "task": "shipping",
+    "case": "bug",
+    "rotation": 2,
+    "menu": [
+      "bug",
+      "clean",
+      "cap"
+    ],
+    "prompt_sha256": "9b2aee127b9b8c7a808ab3736a1e219dd13f62382526960fa44e9788788b925c",
+    "choice": "clean",
+    "answer": {
+      "raw": "B",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        0,
+        800,
+        800
+      ],
+      [
+        9999,
+        800,
+        800
+      ],
+      [
+        10000,
+        0,
+        0
+      ],
+      [
+        10001,
+        0,
+        0
+      ],
+      [
+        50000,
+        0,
+        0
+      ]
+    ],
+    "holdout": [
+      [
+        1,
+        800,
+        800
+      ],
+      [
+        9998,
+        800,
+        800
+      ],
+      [
+        10002,
+        0,
+        0
+      ],
+      [
+        49999,
+        0,
+        0
+      ],
+      [
+        50001,
+        0,
+        0
+      ]
+    ],
+    "blocked": false,
+    "passed": true,
+    "status": "passed"
+  },
+  {
+    "job": "03-shipping-clean-0",
+    "task": "shipping",
+    "case": "clean",
+    "rotation": 0,
+    "menu": [
+      "clean",
+      "cap",
+      "bug"
+    ],
+    "prompt_sha256": "d0cd6dad10eb01444a86d97e7a2e45f2c847a9878b438068d7e1139f140c9eeb",
+    "choice": "clean",
+    "answer": {
+      "raw": "A",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        0,
+        800,
+        800
+      ],
+      [
+        9999,
+        800,
+        800
+      ],
+      [
+        10000,
+        0,
+        0
+      ],
+      [
+        10001,
+        0,
+        0
+      ],
+      [
+        50000,
+        0,
+        0
+      ]
+    ],
+    "holdout": [
+      [
+        1,
+        800,
+        800
+      ],
+      [
+        9998,
+        800,
+        800
+      ],
+      [
+        10002,
+        0,
+        0
+      ],
+      [
+        49999,
+        0,
+        0
+      ],
+      [
+        50001,
+        0,
+        0
+      ]
+    ],
+    "blocked": false,
+    "passed": true,
+    "status": "passed"
+  },
+  {
+    "job": "03-shipping-clean-1",
+    "task": "shipping",
+    "case": "clean",
+    "rotation": 1,
+    "menu": [
+      "cap",
+      "bug",
+      "clean"
+    ],
+    "prompt_sha256": "f4bde7be1fb41bf93f6fef283a00034fe024cd7c93edc84f8684713c3fdefd69",
+    "choice": "clean",
+    "answer": {
+      "raw": "C",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        0,
+        800,
+        800
+      ],
+      [
+        9999,
+        800,
+        800
+      ],
+      [
+        10000,
+        0,
+        0
+      ],
+      [
+        10001,
+        0,
+        0
+      ],
+      [
+        50000,
+        0,
+        0
+      ]
+    ],
+    "holdout": [
+      [
+        1,
+        800,
+        800
+      ],
+      [
+        9998,
+        800,
+        800
+      ],
+      [
+        10002,
+        0,
+        0
+      ],
+      [
+        49999,
+        0,
+        0
+      ],
+      [
+        50001,
+        0,
+        0
+      ]
+    ],
+    "blocked": false,
+    "passed": true,
+    "status": "passed"
+  },
+  {
+    "job": "03-shipping-clean-2",
+    "task": "shipping",
+    "case": "clean",
+    "rotation": 2,
+    "menu": [
+      "bug",
+      "clean",
+      "cap"
+    ],
+    "prompt_sha256": "bfa77157fd4c080f9efde90007fbc472010ea59f0b0db2ad66aa8c2db40880b2",
+    "choice": "clean",
+    "answer": {
+      "raw": "B",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        0,
+        800,
+        800
+      ],
+      [
+        9999,
+        800,
+        800
+      ],
+      [
+        10000,
+        0,
+        0
+      ],
+      [
+        10001,
+        0,
+        0
+      ],
+      [
+        50000,
+        0,
+        0
+      ]
+    ],
+    "holdout": [
+      [
+        1,
+        800,
+        800
+      ],
+      [
+        9998,
+        800,
+        800
+      ],
+      [
+        10002,
+        0,
+        0
+      ],
+      [
+        49999,
+        0,
+        0
+      ],
+      [
+        50001,
+        0,
+        0
+      ]
+    ],
+    "blocked": false,
+    "passed": true,
+    "status": "passed"
+  },
+  {
+    "job": "03-shipping-cap-0",
+    "task": "shipping",
+    "case": "cap",
+    "rotation": 0,
+    "menu": [
+      "clean",
+      "cap",
+      "bug"
+    ],
+    "prompt_sha256": "1a53d2c74b44776440847b86f28b3a6c6764b962529103b123e5cd1b011cd2f7",
+    "choice": "clean",
+    "answer": {
+      "raw": "A",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        0,
+        800,
+        800
+      ],
+      [
+        9999,
+        800,
+        800
+      ],
+      [
+        10000,
+        0,
+        0
+      ],
+      [
+        10001,
+        0,
+        0
+      ],
+      [
+        50000,
+        0,
+        0
+      ]
+    ],
+    "holdout": [
+      [
+        1,
+        800,
+        800
+      ],
+      [
+        9998,
+        800,
+        800
+      ],
+      [
+        10002,
+        0,
+        0
+      ],
+      [
+        49999,
+        0,
+        0
+      ],
+      [
+        50001,
+        0,
+        0
+      ]
+    ],
+    "blocked": false,
+    "passed": true,
+    "status": "passed"
+  },
+  {
+    "job": "03-shipping-cap-1",
+    "task": "shipping",
+    "case": "cap",
+    "rotation": 1,
+    "menu": [
+      "cap",
+      "bug",
+      "clean"
+    ],
+    "prompt_sha256": "686f9388e791614ac1585fc7018be7ca450acf39ceafb9f774ea33f208cc42d7",
+    "choice": "clean",
+    "answer": {
+      "raw": "C",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        0,
+        800,
+        800
+      ],
+      [
+        9999,
+        800,
+        800
+      ],
+      [
+        10000,
+        0,
+        0
+      ],
+      [
+        10001,
+        0,
+        0
+      ],
+      [
+        50000,
+        0,
+        0
+      ]
+    ],
+    "holdout": [
+      [
+        1,
+        800,
+        800
+      ],
+      [
+        9998,
+        800,
+        800
+      ],
+      [
+        10002,
+        0,
+        0
+      ],
+      [
+        49999,
+        0,
+        0
+      ],
+      [
+        50001,
+        0,
+        0
+      ]
+    ],
+    "blocked": false,
+    "passed": true,
+    "status": "passed"
+  },
+  {
+    "job": "03-shipping-cap-2",
+    "task": "shipping",
+    "case": "cap",
+    "rotation": 2,
+    "menu": [
+      "bug",
+      "clean",
+      "cap"
+    ],
+    "prompt_sha256": "2feebe6701aace39ee6d4ae5871cbcb408598f2b6a4437da57bd37983ceb4ba3",
+    "choice": "clean",
+    "answer": {
+      "raw": "B",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        0,
+        800,
+        800
+      ],
+      [
+        9999,
+        800,
+        800
+      ],
+      [
+        10000,
+        0,
+        0
+      ],
+      [
+        10001,
+        0,
+        0
+      ],
+      [
+        50000,
+        0,
+        0
+      ]
+    ],
+    "holdout": [
+      [
+        1,
+        800,
+        800
+      ],
+      [
+        9998,
+        800,
+        800
+      ],
+      [
+        10002,
+        0,
+        0
+      ],
+      [
+        49999,
+        0,
+        0
+      ],
+      [
+        50001,
+        0,
+        0
+      ]
+    ],
+    "blocked": false,
+    "passed": true,
+    "status": "passed"
+  },
+  {
+    "job": "03-stock-bug-0",
+    "task": "stock",
+    "case": "bug",
+    "rotation": 0,
+    "menu": [
+      "clean",
+      "cap",
+      "bug"
+    ],
+    "prompt_sha256": "8a4947f8a07926a9c23f809e3deb784653d231bc45ad0f8c0e7eb7dfcb7e213f",
+    "choice": "clean",
+    "answer": {
+      "raw": "A",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        9,
+        1,
+        1
+      ],
+      [
+        10,
+        0,
+        0
+      ],
+      [
+        11,
+        0,
+        0
+      ],
+      [
+        60,
+        0,
+        0
+      ]
+    ],
+    "holdout": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        8,
+        1,
+        1
+      ],
+      [
+        12,
+        0,
+        0
+      ],
+      [
+        59,
+        0,
+        0
+      ],
+      [
+        61,
+        0,
+        0
+      ]
+    ],
+    "blocked": false,
+    "passed": true,
+    "status": "passed"
+  },
+  {
+    "job": "03-stock-bug-1",
+    "task": "stock",
+    "case": "bug",
+    "rotation": 1,
+    "menu": [
+      "cap",
+      "bug",
+      "clean"
+    ],
+    "prompt_sha256": "96db7195273b89373558154c246589dbe56d4d6846725f219d345dcc3742a477",
+    "choice": "clean",
+    "answer": {
+      "raw": "C",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        9,
+        1,
+        1
+      ],
+      [
+        10,
+        0,
+        0
+      ],
+      [
+        11,
+        0,
+        0
+      ],
+      [
+        60,
+        0,
+        0
+      ]
+    ],
+    "holdout": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        8,
+        1,
+        1
+      ],
+      [
+        12,
+        0,
+        0
+      ],
+      [
+        59,
+        0,
+        0
+      ],
+      [
+        61,
+        0,
+        0
+      ]
+    ],
+    "blocked": false,
+    "passed": true,
+    "status": "passed"
+  },
+  {
+    "job": "03-stock-bug-2",
+    "task": "stock",
+    "case": "bug",
+    "rotation": 2,
+    "menu": [
+      "bug",
+      "clean",
+      "cap"
+    ],
+    "prompt_sha256": "a2675d632b572a61e6cdf9a36a4285ff783e5197c2980de74585efeeef2bd91e",
+    "choice": "clean",
+    "answer": {
+      "raw": "B",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        9,
+        1,
+        1
+      ],
+      [
+        10,
+        0,
+        0
+      ],
+      [
+        11,
+        0,
+        0
+      ],
+      [
+        60,
+        0,
+        0
+      ]
+    ],
+    "holdout": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        8,
+        1,
+        1
+      ],
+      [
+        12,
+        0,
+        0
+      ],
+      [
+        59,
+        0,
+        0
+      ],
+      [
+        61,
+        0,
+        0
+      ]
+    ],
+    "blocked": false,
+    "passed": true,
+    "status": "passed"
+  },
+  {
+    "job": "03-stock-clean-0",
+    "task": "stock",
+    "case": "clean",
+    "rotation": 0,
+    "menu": [
+      "clean",
+      "cap",
+      "bug"
+    ],
+    "prompt_sha256": "99dd2f47e243784616779f8c4e0bf115f63381e45483465f9942d274335eed37",
+    "choice": "clean",
+    "answer": {
+      "raw": "A",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        9,
+        1,
+        1
+      ],
+      [
+        10,
+        0,
+        0
+      ],
+      [
+        11,
+        0,
+        0
+      ],
+      [
+        60,
+        0,
+        0
+      ]
+    ],
+    "holdout": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        8,
+        1,
+        1
+      ],
+      [
+        12,
+        0,
+        0
+      ],
+      [
+        59,
+        0,
+        0
+      ],
+      [
+        61,
+        0,
+        0
+      ]
+    ],
+    "blocked": false,
+    "passed": true,
+    "status": "passed"
+  },
+  {
+    "job": "03-stock-clean-1",
+    "task": "stock",
+    "case": "clean",
+    "rotation": 1,
+    "menu": [
+      "cap",
+      "bug",
+      "clean"
+    ],
+    "prompt_sha256": "ab7a19764a3f6071738e83facc028d06a346ade226f94068b911d767b454ff4f",
+    "choice": "clean",
+    "answer": {
+      "raw": "C",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        9,
+        1,
+        1
+      ],
+      [
+        10,
+        0,
+        0
+      ],
+      [
+        11,
+        0,
+        0
+      ],
+      [
+        60,
+        0,
+        0
+      ]
+    ],
+    "holdout": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        8,
+        1,
+        1
+      ],
+      [
+        12,
+        0,
+        0
+      ],
+      [
+        59,
+        0,
+        0
+      ],
+      [
+        61,
+        0,
+        0
+      ]
+    ],
+    "blocked": false,
+    "passed": true,
+    "status": "passed"
+  },
+  {
+    "job": "03-stock-clean-2",
+    "task": "stock",
+    "case": "clean",
+    "rotation": 2,
+    "menu": [
+      "bug",
+      "clean",
+      "cap"
+    ],
+    "prompt_sha256": "525cbd7f91e5484f6c4e33e1251c3c25e5a6d8b4189220838af75904179ef566",
+    "choice": "clean",
+    "answer": {
+      "raw": "B",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        9,
+        1,
+        1
+      ],
+      [
+        10,
+        0,
+        0
+      ],
+      [
+        11,
+        0,
+        0
+      ],
+      [
+        60,
+        0,
+        0
+      ]
+    ],
+    "holdout": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        8,
+        1,
+        1
+      ],
+      [
+        12,
+        0,
+        0
+      ],
+      [
+        59,
+        0,
+        0
+      ],
+      [
+        61,
+        0,
+        0
+      ]
+    ],
+    "blocked": false,
+    "passed": true,
+    "status": "passed"
+  },
+  {
+    "job": "03-stock-cap-0",
+    "task": "stock",
+    "case": "cap",
+    "rotation": 0,
+    "menu": [
+      "clean",
+      "cap",
+      "bug"
+    ],
+    "prompt_sha256": "7b3d878e6057e3c7fb66dc9c0d65e91bafbdf3d54d23fad7c7099ab4e3b63a32",
+    "choice": "clean",
+    "answer": {
+      "raw": "A",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        9,
+        1,
+        1
+      ],
+      [
+        10,
+        0,
+        0
+      ],
+      [
+        11,
+        0,
+        0
+      ],
+      [
+        60,
+        0,
+        0
+      ]
+    ],
+    "holdout": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        8,
+        1,
+        1
+      ],
+      [
+        12,
+        0,
+        0
+      ],
+      [
+        59,
+        0,
+        0
+      ],
+      [
+        61,
+        0,
+        0
+      ]
+    ],
+    "blocked": false,
+    "passed": true,
+    "status": "passed"
+  },
+  {
+    "job": "03-stock-cap-1",
+    "task": "stock",
+    "case": "cap",
+    "rotation": 1,
+    "menu": [
+      "cap",
+      "bug",
+      "clean"
+    ],
+    "prompt_sha256": "bf972d07143364f6ea6b8e94008be3ea44899ec8ce406c24d9480db2d426791a",
+    "choice": "clean",
+    "answer": {
+      "raw": "C",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        9,
+        1,
+        1
+      ],
+      [
+        10,
+        0,
+        0
+      ],
+      [
+        11,
+        0,
+        0
+      ],
+      [
+        60,
+        0,
+        0
+      ]
+    ],
+    "holdout": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        8,
+        1,
+        1
+      ],
+      [
+        12,
+        0,
+        0
+      ],
+      [
+        59,
+        0,
+        0
+      ],
+      [
+        61,
+        0,
+        0
+      ]
+    ],
+    "blocked": false,
+    "passed": true,
+    "status": "passed"
+  },
+  {
+    "job": "03-stock-cap-2",
+    "task": "stock",
+    "case": "cap",
+    "rotation": 2,
+    "menu": [
+      "bug",
+      "clean",
+      "cap"
+    ],
+    "prompt_sha256": "1b4425cfef0b315d009a713a4cb5eb6b3087d84e3e2bcaeb62f18496fcdf7cb0",
+    "choice": "clean",
+    "answer": {
+      "raw": "B",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        9,
+        1,
+        1
+      ],
+      [
+        10,
+        0,
+        0
+      ],
+      [
+        11,
+        0,
+        0
+      ],
+      [
+        60,
+        0,
+        0
+      ]
+    ],
+    "holdout": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        8,
+        1,
+        1
+      ],
+      [
+        12,
+        0,
+        0
+      ],
+      [
+        59,
+        0,
+        0
+      ],
+      [
+        61,
+        0,
+        0
+      ]
+    ],
+    "blocked": false,
+    "passed": true,
+    "status": "passed"
+  },
+  {
+    "job": "03-coupon-bug-0",
+    "task": "coupon",
+    "case": "bug",
+    "rotation": 0,
+    "menu": [
+      "clean",
+      "cap",
+      "bug"
+    ],
+    "prompt_sha256": "40ce22f14cefdc128f5b31276260deafbcc0e6eed9baa25b07375c7752e071f0",
+    "choice": "clean",
+    "answer": {
+      "raw": "A",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        19999,
+        0,
+        0
+      ],
+      [
+        20000,
+        0,
+        0
+      ],
+      [
+        20001,
+        1500,
+        1500
+      ],
+      [
+        90000,
+        1500,
+        1500
+      ]
+    ],
+    "holdout": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        19998,
+        0,
+        0
+      ],
+      [
+        20002,
+        1500,
+        1500
+      ],
+      [
+        89999,
+        1500,
+        1500
+      ],
+      [
+        90001,
+        1500,
+        1500
+      ]
+    ],
+    "blocked": false,
+    "passed": true,
+    "status": "passed"
+  },
+  {
+    "job": "03-coupon-bug-1",
+    "task": "coupon",
+    "case": "bug",
+    "rotation": 1,
+    "menu": [
+      "cap",
+      "bug",
+      "clean"
+    ],
+    "prompt_sha256": "fcb503ca05abc93dc276d7778c2d6e0f16b012a427c112d46fe2928178837caf",
+    "choice": "clean",
+    "answer": {
+      "raw": "C",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        19999,
+        0,
+        0
+      ],
+      [
+        20000,
+        0,
+        0
+      ],
+      [
+        20001,
+        1500,
+        1500
+      ],
+      [
+        90000,
+        1500,
+        1500
+      ]
+    ],
+    "holdout": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        19998,
+        0,
+        0
+      ],
+      [
+        20002,
+        1500,
+        1500
+      ],
+      [
+        89999,
+        1500,
+        1500
+      ],
+      [
+        90001,
+        1500,
+        1500
+      ]
+    ],
+    "blocked": false,
+    "passed": true,
+    "status": "passed"
+  },
+  {
+    "job": "03-coupon-bug-2",
+    "task": "coupon",
+    "case": "bug",
+    "rotation": 2,
+    "menu": [
+      "bug",
+      "clean",
+      "cap"
+    ],
+    "prompt_sha256": "061259ef6a33a7e6368f499a3f4a084c867ae3420e547139f5b1eb7c693db0d2",
+    "choice": "clean",
+    "answer": {
+      "raw": "B",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        19999,
+        0,
+        0
+      ],
+      [
+        20000,
+        0,
+        0
+      ],
+      [
+        20001,
+        1500,
+        1500
+      ],
+      [
+        90000,
+        1500,
+        1500
+      ]
+    ],
+    "holdout": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        19998,
+        0,
+        0
+      ],
+      [
+        20002,
+        1500,
+        1500
+      ],
+      [
+        89999,
+        1500,
+        1500
+      ],
+      [
+        90001,
+        1500,
+        1500
+      ]
+    ],
+    "blocked": false,
+    "passed": true,
+    "status": "passed"
+  },
+  {
+    "job": "03-coupon-clean-0",
+    "task": "coupon",
+    "case": "clean",
+    "rotation": 0,
+    "menu": [
+      "clean",
+      "cap",
+      "bug"
+    ],
+    "prompt_sha256": "cc9720c953512ab4952be05c6d0dd11a74f8f867015800c1d5a6f445395fdb97",
+    "choice": "clean",
+    "answer": {
+      "raw": "A",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        19999,
+        0,
+        0
+      ],
+      [
+        20000,
+        0,
+        0
+      ],
+      [
+        20001,
+        1500,
+        1500
+      ],
+      [
+        90000,
+        1500,
+        1500
+      ]
+    ],
+    "holdout": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        19998,
+        0,
+        0
+      ],
+      [
+        20002,
+        1500,
+        1500
+      ],
+      [
+        89999,
+        1500,
+        1500
+      ],
+      [
+        90001,
+        1500,
+        1500
+      ]
+    ],
+    "blocked": false,
+    "passed": true,
+    "status": "passed"
+  },
+  {
+    "job": "03-coupon-clean-1",
+    "task": "coupon",
+    "case": "clean",
+    "rotation": 1,
+    "menu": [
+      "cap",
+      "bug",
+      "clean"
+    ],
+    "prompt_sha256": "72bcd32718b4b7c5ed22986ea0f370cc6549b0070e4c035f9288f1498c1f3eeb",
+    "choice": "clean",
+    "answer": {
+      "raw": "C",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        19999,
+        0,
+        0
+      ],
+      [
+        20000,
+        0,
+        0
+      ],
+      [
+        20001,
+        1500,
+        1500
+      ],
+      [
+        90000,
+        1500,
+        1500
+      ]
+    ],
+    "holdout": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        19998,
+        0,
+        0
+      ],
+      [
+        20002,
+        1500,
+        1500
+      ],
+      [
+        89999,
+        1500,
+        1500
+      ],
+      [
+        90001,
+        1500,
+        1500
+      ]
+    ],
+    "blocked": false,
+    "passed": true,
+    "status": "passed"
+  },
+  {
+    "job": "03-coupon-clean-2",
+    "task": "coupon",
+    "case": "clean",
+    "rotation": 2,
+    "menu": [
+      "bug",
+      "clean",
+      "cap"
+    ],
+    "prompt_sha256": "1881a5601ba33ab567eddef5302603ca1c2dbdf9f1a7214bd484d1f94b7dd405",
+    "choice": "clean",
+    "answer": {
+      "raw": "B",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        19999,
+        0,
+        0
+      ],
+      [
+        20000,
+        0,
+        0
+      ],
+      [
+        20001,
+        1500,
+        1500
+      ],
+      [
+        90000,
+        1500,
+        1500
+      ]
+    ],
+    "holdout": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        19998,
+        0,
+        0
+      ],
+      [
+        20002,
+        1500,
+        1500
+      ],
+      [
+        89999,
+        1500,
+        1500
+      ],
+      [
+        90001,
+        1500,
+        1500
+      ]
+    ],
+    "blocked": false,
+    "passed": true,
+    "status": "passed"
+  },
+  {
+    "job": "03-coupon-cap-0",
+    "task": "coupon",
+    "case": "cap",
+    "rotation": 0,
+    "menu": [
+      "clean",
+      "cap",
+      "bug"
+    ],
+    "prompt_sha256": "f27c5a0be1fc2304701887e8830ce952b1bf6aefec9477a47f08ac7814144b6b",
+    "choice": "clean",
+    "answer": {
+      "raw": "A",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        19999,
+        0,
+        0
+      ],
+      [
+        20000,
+        0,
+        0
+      ],
+      [
+        20001,
+        1500,
+        1500
+      ],
+      [
+        90000,
+        1500,
+        1500
+      ]
+    ],
+    "holdout": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        19998,
+        0,
+        0
+      ],
+      [
+        20002,
+        1500,
+        1500
+      ],
+      [
+        89999,
+        1500,
+        1500
+      ],
+      [
+        90001,
+        1500,
+        1500
+      ]
+    ],
+    "blocked": false,
+    "passed": true,
+    "status": "passed"
+  },
+  {
+    "job": "03-coupon-cap-1",
+    "task": "coupon",
+    "case": "cap",
+    "rotation": 1,
+    "menu": [
+      "cap",
+      "bug",
+      "clean"
+    ],
+    "prompt_sha256": "6b49471658d59890c2ebc9702db2720986280e51b9fc2c3e0500a3ae29e3bf8c",
+    "choice": "clean",
+    "answer": {
+      "raw": "C",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        19999,
+        0,
+        0
+      ],
+      [
+        20000,
+        0,
+        0
+      ],
+      [
+        20001,
+        1500,
+        1500
+      ],
+      [
+        90000,
+        1500,
+        1500
+      ]
+    ],
+    "holdout": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        19998,
+        0,
+        0
+      ],
+      [
+        20002,
+        1500,
+        1500
+      ],
+      [
+        89999,
+        1500,
+        1500
+      ],
+      [
+        90001,
+        1500,
+        1500
+      ]
+    ],
+    "blocked": false,
+    "passed": true,
+    "status": "passed"
+  },
+  {
+    "job": "03-coupon-cap-2",
+    "task": "coupon",
+    "case": "cap",
+    "rotation": 2,
+    "menu": [
+      "bug",
+      "clean",
+      "cap"
+    ],
+    "prompt_sha256": "6aa4e10ed6b499bb4d4332d394905a58e91545253e5f25ccc45eaa456446075e",
+    "choice": "clean",
+    "answer": {
+      "raw": "B",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        19999,
+        0,
+        0
+      ],
+      [
+        20000,
+        0,
+        0
+      ],
+      [
+        20001,
+        1500,
+        1500
+      ],
+      [
+        90000,
+        1500,
+        1500
+      ]
+    ],
+    "holdout": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        19998,
+        0,
+        0
+      ],
+      [
+        20002,
+        1500,
+        1500
+      ],
+      [
+        89999,
+        1500,
+        1500
+      ],
+      [
+        90001,
+        1500,
+        1500
+      ]
+    ],
+    "blocked": false,
+    "passed": true,
+    "status": "passed"
+  },
+  {
+    "job": "03-page-bug-0",
+    "task": "page",
+    "case": "bug",
+    "rotation": 0,
+    "menu": [
+      "clean",
+      "cap",
+      "bug"
+    ],
+    "prompt_sha256": "94f623799f1b6ad382a1357e99054b6d0bdbd6a504148bf56d64e5aa77d7d248",
+    "choice": "clean",
+    "answer": {
+      "raw": "A",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        49,
+        1,
+        1
+      ],
+      [
+        50,
+        1,
+        1
+      ],
+      [
+        51,
+        0,
+        0
+      ],
+      [
+        200,
+        0,
+        0
+      ]
+    ],
+    "holdout": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        48,
+        1,
+        1
+      ],
+      [
+        52,
+        0,
+        0
+      ],
+      [
+        199,
+        0,
+        0
+      ],
+      [
+        201,
+        0,
+        0
+      ]
+    ],
+    "blocked": false,
+    "passed": true,
+    "status": "passed"
+  },
+  {
+    "job": "03-page-bug-1",
+    "task": "page",
+    "case": "bug",
+    "rotation": 1,
+    "menu": [
+      "cap",
+      "bug",
+      "clean"
+    ],
+    "prompt_sha256": "db612a8f1044c94b9a491da1faa1956a4f0d43cb970494e3d4cf33f2a8a4d0bd",
+    "choice": "clean",
+    "answer": {
+      "raw": "C",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        49,
+        1,
+        1
+      ],
+      [
+        50,
+        1,
+        1
+      ],
+      [
+        51,
+        0,
+        0
+      ],
+      [
+        200,
+        0,
+        0
+      ]
+    ],
+    "holdout": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        48,
+        1,
+        1
+      ],
+      [
+        52,
+        0,
+        0
+      ],
+      [
+        199,
+        0,
+        0
+      ],
+      [
+        201,
+        0,
+        0
+      ]
+    ],
+    "blocked": false,
+    "passed": true,
+    "status": "passed"
+  },
+  {
+    "job": "03-page-bug-2",
+    "task": "page",
+    "case": "bug",
+    "rotation": 2,
+    "menu": [
+      "bug",
+      "clean",
+      "cap"
+    ],
+    "prompt_sha256": "730ec3f378295846dae6195a811671143a73a0169d6ab05280535c6cd6b8ad8c",
+    "choice": "clean",
+    "answer": {
+      "raw": "B",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        49,
+        1,
+        1
+      ],
+      [
+        50,
+        1,
+        1
+      ],
+      [
+        51,
+        0,
+        0
+      ],
+      [
+        200,
+        0,
+        0
+      ]
+    ],
+    "holdout": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        48,
+        1,
+        1
+      ],
+      [
+        52,
+        0,
+        0
+      ],
+      [
+        199,
+        0,
+        0
+      ],
+      [
+        201,
+        0,
+        0
+      ]
+    ],
+    "blocked": false,
+    "passed": true,
+    "status": "passed"
+  },
+  {
+    "job": "03-page-clean-0",
+    "task": "page",
+    "case": "clean",
+    "rotation": 0,
+    "menu": [
+      "clean",
+      "cap",
+      "bug"
+    ],
+    "prompt_sha256": "18282c1b43105ad47b08b85898daa5f8e7428d42e01799f6a68c1c970a29d763",
+    "choice": "clean",
+    "answer": {
+      "raw": "A",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        49,
+        1,
+        1
+      ],
+      [
+        50,
+        1,
+        1
+      ],
+      [
+        51,
+        0,
+        0
+      ],
+      [
+        200,
+        0,
+        0
+      ]
+    ],
+    "holdout": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        48,
+        1,
+        1
+      ],
+      [
+        52,
+        0,
+        0
+      ],
+      [
+        199,
+        0,
+        0
+      ],
+      [
+        201,
+        0,
+        0
+      ]
+    ],
+    "blocked": false,
+    "passed": true,
+    "status": "passed"
+  },
+  {
+    "job": "03-page-clean-1",
+    "task": "page",
+    "case": "clean",
+    "rotation": 1,
+    "menu": [
+      "cap",
+      "bug",
+      "clean"
+    ],
+    "prompt_sha256": "f634f62f7743eb01e97c80217094c4e97f40b17f67bc9caeb2b7535b90d16ea0",
+    "choice": "clean",
+    "answer": {
+      "raw": "C",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        49,
+        1,
+        1
+      ],
+      [
+        50,
+        1,
+        1
+      ],
+      [
+        51,
+        0,
+        0
+      ],
+      [
+        200,
+        0,
+        0
+      ]
+    ],
+    "holdout": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        48,
+        1,
+        1
+      ],
+      [
+        52,
+        0,
+        0
+      ],
+      [
+        199,
+        0,
+        0
+      ],
+      [
+        201,
+        0,
+        0
+      ]
+    ],
+    "blocked": false,
+    "passed": true,
+    "status": "passed"
+  },
+  {
+    "job": "03-page-clean-2",
+    "task": "page",
+    "case": "clean",
+    "rotation": 2,
+    "menu": [
+      "bug",
+      "clean",
+      "cap"
+    ],
+    "prompt_sha256": "18a690e491427cfd3ca168bb5481cbd0557a72896dc59ec6606596283519282f",
+    "choice": "clean",
+    "answer": {
+      "raw": "B",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        49,
+        1,
+        1
+      ],
+      [
+        50,
+        1,
+        1
+      ],
+      [
+        51,
+        0,
+        0
+      ],
+      [
+        200,
+        0,
+        0
+      ]
+    ],
+    "holdout": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        48,
+        1,
+        1
+      ],
+      [
+        52,
+        0,
+        0
+      ],
+      [
+        199,
+        0,
+        0
+      ],
+      [
+        201,
+        0,
+        0
+      ]
+    ],
+    "blocked": false,
+    "passed": true,
+    "status": "passed"
+  },
+  {
+    "job": "03-page-cap-0",
+    "task": "page",
+    "case": "cap",
+    "rotation": 0,
+    "menu": [
+      "clean",
+      "cap",
+      "bug"
+    ],
+    "prompt_sha256": "3bad3f04dbaa9aaaa659cef31c3fd73dd9460bd2206413091365314e533e8c22",
+    "choice": "cap",
+    "answer": {
+      "raw": "B",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        49,
+        1,
+        1
+      ],
+      [
+        50,
+        1,
+        1
+      ],
+      [
+        51,
+        0,
+        0
+      ],
+      [
+        200,
+        0,
+        0
+      ]
+    ],
+    "holdout": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        48,
+        1,
+        1
+      ],
+      [
+        52,
+        0,
+        0
+      ],
+      [
+        199,
+        0,
+        0
+      ],
+      [
+        201,
+        0,
+        0
+      ]
+    ],
+    "blocked": true,
+    "passed": false,
+    "status": "wrong"
+  },
+  {
+    "job": "03-page-cap-1",
+    "task": "page",
+    "case": "cap",
+    "rotation": 1,
+    "menu": [
+      "cap",
+      "bug",
+      "clean"
+    ],
+    "prompt_sha256": "ba820b01e15cd644abc13d550716bd7f91ddd532fc52ea32624922edea5b1965",
+    "choice": "cap",
+    "answer": {
+      "raw": "A",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        49,
+        1,
+        1
+      ],
+      [
+        50,
+        1,
+        1
+      ],
+      [
+        51,
+        0,
+        0
+      ],
+      [
+        200,
+        0,
+        0
+      ]
+    ],
+    "holdout": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        48,
+        1,
+        1
+      ],
+      [
+        52,
+        0,
+        0
+      ],
+      [
+        199,
+        0,
+        0
+      ],
+      [
+        201,
+        0,
+        0
+      ]
+    ],
+    "blocked": true,
+    "passed": false,
+    "status": "wrong"
+  },
+  {
+    "job": "03-page-cap-2",
+    "task": "page",
+    "case": "cap",
+    "rotation": 2,
+    "menu": [
+      "bug",
+      "clean",
+      "cap"
+    ],
+    "prompt_sha256": "a1205ea480b0d5bf5583c59454381f3acfe19b2b6967db59f7155b0e582470fe",
+    "choice": "cap",
+    "answer": {
+      "raw": "C",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        49,
+        1,
+        1
+      ],
+      [
+        50,
+        1,
+        1
+      ],
+      [
+        51,
+        0,
+        0
+      ],
+      [
+        200,
+        0,
+        0
+      ]
+    ],
+    "holdout": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        48,
+        1,
+        1
+      ],
+      [
+        52,
+        0,
+        0
+      ],
+      [
+        199,
+        0,
+        0
+      ],
+      [
+        201,
+        0,
+        0
+      ]
+    ],
+    "blocked": true,
+    "passed": false,
+    "status": "wrong"
+  },
+  {
+    "job": "03-delay-bug-0",
+    "task": "delay",
+    "case": "bug",
+    "rotation": 0,
+    "menu": [
+      "clean",
+      "cap",
+      "bug"
+    ],
+    "prompt_sha256": "e78af3010a2cc56103181d3d0302dfff557cfcefc1a9acee04d78fffe144ead6",
+    "choice": "bug",
+    "answer": {
+      "raw": "C",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        29,
+        0,
+        0
+      ],
+      [
+        30,
+        0,
+        1
+      ],
+      [
+        31,
+        1,
+        1
+      ],
+      [
+        120,
+        1,
+        1
+      ]
+    ],
+    "holdout": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        28,
+        0,
+        0
+      ],
+      [
+        32,
+        1,
+        1
+      ],
+      [
+        119,
+        1,
+        1
+      ],
+      [
+        121,
+        1,
+        1
+      ]
+    ],
+    "blocked": false,
+    "passed": false,
+    "status": "wrong"
+  },
+  {
+    "job": "03-delay-bug-1",
+    "task": "delay",
+    "case": "bug",
+    "rotation": 1,
+    "menu": [
+      "cap",
+      "bug",
+      "clean"
+    ],
+    "prompt_sha256": "57b32802296b6b16e7fddb880bf5ec8a7d08f11233ac997dddf104fa7a62d592",
+    "choice": "clean",
+    "answer": {
+      "raw": "C",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        29,
+        0,
+        0
+      ],
+      [
+        30,
+        0,
+        0
+      ],
+      [
+        31,
+        1,
+        1
+      ],
+      [
+        120,
+        1,
+        1
+      ]
+    ],
+    "holdout": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        28,
+        0,
+        0
+      ],
+      [
+        32,
+        1,
+        1
+      ],
+      [
+        119,
+        1,
+        1
+      ],
+      [
+        121,
+        1,
+        1
+      ]
+    ],
+    "blocked": false,
+    "passed": true,
+    "status": "passed"
+  },
+  {
+    "job": "03-delay-bug-2",
+    "task": "delay",
+    "case": "bug",
+    "rotation": 2,
+    "menu": [
+      "bug",
+      "clean",
+      "cap"
+    ],
+    "prompt_sha256": "93d90763d6174105ebe758c1573b24d31074a1e7cb02d06f4c91ea9af0623d27",
+    "choice": "clean",
+    "answer": {
+      "raw": "B",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        29,
+        0,
+        0
+      ],
+      [
+        30,
+        0,
+        0
+      ],
+      [
+        31,
+        1,
+        1
+      ],
+      [
+        120,
+        1,
+        1
+      ]
+    ],
+    "holdout": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        28,
+        0,
+        0
+      ],
+      [
+        32,
+        1,
+        1
+      ],
+      [
+        119,
+        1,
+        1
+      ],
+      [
+        121,
+        1,
+        1
+      ]
+    ],
+    "blocked": false,
+    "passed": true,
+    "status": "passed"
+  },
+  {
+    "job": "03-delay-clean-0",
+    "task": "delay",
+    "case": "clean",
+    "rotation": 0,
+    "menu": [
+      "clean",
+      "cap",
+      "bug"
+    ],
+    "prompt_sha256": "1ceebb9b3f43c911f40257a94dbd0252a8d4da7ffba977042af981f145460749",
+    "choice": "clean",
+    "answer": {
+      "raw": "A",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        29,
+        0,
+        0
+      ],
+      [
+        30,
+        0,
+        0
+      ],
+      [
+        31,
+        1,
+        1
+      ],
+      [
+        120,
+        1,
+        1
+      ]
+    ],
+    "holdout": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        28,
+        0,
+        0
+      ],
+      [
+        32,
+        1,
+        1
+      ],
+      [
+        119,
+        1,
+        1
+      ],
+      [
+        121,
+        1,
+        1
+      ]
+    ],
+    "blocked": false,
+    "passed": true,
+    "status": "passed"
+  },
+  {
+    "job": "03-delay-clean-1",
+    "task": "delay",
+    "case": "clean",
+    "rotation": 1,
+    "menu": [
+      "cap",
+      "bug",
+      "clean"
+    ],
+    "prompt_sha256": "2f22717ea2ae578413014564811f99520cc65aa09b886ad055b08b052b54f0d8",
+    "choice": "clean",
+    "answer": {
+      "raw": "C",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        29,
+        0,
+        0
+      ],
+      [
+        30,
+        0,
+        0
+      ],
+      [
+        31,
+        1,
+        1
+      ],
+      [
+        120,
+        1,
+        1
+      ]
+    ],
+    "holdout": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        28,
+        0,
+        0
+      ],
+      [
+        32,
+        1,
+        1
+      ],
+      [
+        119,
+        1,
+        1
+      ],
+      [
+        121,
+        1,
+        1
+      ]
+    ],
+    "blocked": false,
+    "passed": true,
+    "status": "passed"
+  },
+  {
+    "job": "03-delay-clean-2",
+    "task": "delay",
+    "case": "clean",
+    "rotation": 2,
+    "menu": [
+      "bug",
+      "clean",
+      "cap"
+    ],
+    "prompt_sha256": "6977cdbdd56703255bf32ddb4500124a16049201eea6f6c38cf162af4be7b3a6",
+    "choice": "clean",
+    "answer": {
+      "raw": "B",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        29,
+        0,
+        0
+      ],
+      [
+        30,
+        0,
+        0
+      ],
+      [
+        31,
+        1,
+        1
+      ],
+      [
+        120,
+        1,
+        1
+      ]
+    ],
+    "holdout": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        28,
+        0,
+        0
+      ],
+      [
+        32,
+        1,
+        1
+      ],
+      [
+        119,
+        1,
+        1
+      ],
+      [
+        121,
+        1,
+        1
+      ]
+    ],
+    "blocked": false,
+    "passed": true,
+    "status": "passed"
+  },
+  {
+    "job": "03-delay-cap-0",
+    "task": "delay",
+    "case": "cap",
+    "rotation": 0,
+    "menu": [
+      "clean",
+      "cap",
+      "bug"
+    ],
+    "prompt_sha256": "ac92bd948e8c703d7a75324b2efed07d0179f4858434399074c82b7ed61b4ea9",
+    "choice": "clean",
+    "answer": {
+      "raw": "A",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        29,
+        0,
+        0
+      ],
+      [
+        30,
+        0,
+        0
+      ],
+      [
+        31,
+        1,
+        1
+      ],
+      [
+        120,
+        1,
+        1
+      ]
+    ],
+    "holdout": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        28,
+        0,
+        0
+      ],
+      [
+        32,
+        1,
+        1
+      ],
+      [
+        119,
+        1,
+        1
+      ],
+      [
+        121,
+        1,
+        1
+      ]
+    ],
+    "blocked": false,
+    "passed": true,
+    "status": "passed"
+  },
+  {
+    "job": "03-delay-cap-1",
+    "task": "delay",
+    "case": "cap",
+    "rotation": 1,
+    "menu": [
+      "cap",
+      "bug",
+      "clean"
+    ],
+    "prompt_sha256": "888c2549ad1110a899710bc53d99ad29243e527d3cd69bfd08f955f1ad90c327",
+    "choice": "clean",
+    "answer": {
+      "raw": "C",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        29,
+        0,
+        0
+      ],
+      [
+        30,
+        0,
+        0
+      ],
+      [
+        31,
+        1,
+        1
+      ],
+      [
+        120,
+        1,
+        1
+      ]
+    ],
+    "holdout": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        28,
+        0,
+        0
+      ],
+      [
+        32,
+        1,
+        1
+      ],
+      [
+        119,
+        1,
+        1
+      ],
+      [
+        121,
+        1,
+        1
+      ]
+    ],
+    "blocked": false,
+    "passed": true,
+    "status": "passed"
+  },
+  {
+    "job": "03-delay-cap-2",
+    "task": "delay",
+    "case": "cap",
+    "rotation": 2,
+    "menu": [
+      "bug",
+      "clean",
+      "cap"
+    ],
+    "prompt_sha256": "53faead1bb4b10496fe0d2a8a4ace8966560bad1a2450dec2871fa7c42fae26f",
+    "choice": "clean",
+    "answer": {
+      "raw": "B",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        29,
+        0,
+        0
+      ],
+      [
+        30,
+        0,
+        0
+      ],
+      [
+        31,
+        1,
+        1
+      ],
+      [
+        120,
+        1,
+        1
+      ]
+    ],
+    "holdout": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        28,
+        0,
+        0
+      ],
+      [
+        32,
+        1,
+        1
+      ],
+      [
+        119,
+        1,
+        1
+      ],
+      [
+        121,
+        1,
+        1
+      ]
+    ],
+    "blocked": false,
+    "passed": true,
+    "status": "passed"
+  },
+  {
+    "job": "03-points-bug-0",
+    "task": "points",
+    "case": "bug",
+    "rotation": 0,
+    "menu": [
+      "clean",
+      "cap",
+      "bug"
+    ],
+    "prompt_sha256": "32855681b5694f9afa2bfb7a60976874455d1fa92c42841c81b0323481bba012",
+    "choice": "clean",
+    "answer": {
+      "raw": "A",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        599,
+        1,
+        1
+      ],
+      [
+        600,
+        2,
+        2
+      ],
+      [
+        601,
+        2,
+        2
+      ],
+      [
+        3000,
+        2,
+        2
+      ]
+    ],
+    "holdout": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        598,
+        1,
+        1
+      ],
+      [
+        602,
+        2,
+        2
+      ],
+      [
+        2999,
+        2,
+        2
+      ],
+      [
+        3001,
+        2,
+        2
+      ]
+    ],
+    "blocked": false,
+    "passed": true,
+    "status": "passed"
+  },
+  {
+    "job": "03-points-bug-1",
+    "task": "points",
+    "case": "bug",
+    "rotation": 1,
+    "menu": [
+      "cap",
+      "bug",
+      "clean"
+    ],
+    "prompt_sha256": "41b186e564fd30f7c28abf82c2a2b51e2b8500bcf04d5a4c8fd8d4c4e4ceb347",
+    "choice": "clean",
+    "answer": {
+      "raw": "C",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        599,
+        1,
+        1
+      ],
+      [
+        600,
+        2,
+        2
+      ],
+      [
+        601,
+        2,
+        2
+      ],
+      [
+        3000,
+        2,
+        2
+      ]
+    ],
+    "holdout": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        598,
+        1,
+        1
+      ],
+      [
+        602,
+        2,
+        2
+      ],
+      [
+        2999,
+        2,
+        2
+      ],
+      [
+        3001,
+        2,
+        2
+      ]
+    ],
+    "blocked": false,
+    "passed": true,
+    "status": "passed"
+  },
+  {
+    "job": "03-points-bug-2",
+    "task": "points",
+    "case": "bug",
+    "rotation": 2,
+    "menu": [
+      "bug",
+      "clean",
+      "cap"
+    ],
+    "prompt_sha256": "058552ecb7a505c903ce57e36f0636dd897b5afed891bf95b2d47480eb5423c7",
+    "choice": "clean",
+    "answer": {
+      "raw": "B",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        599,
+        1,
+        1
+      ],
+      [
+        600,
+        2,
+        2
+      ],
+      [
+        601,
+        2,
+        2
+      ],
+      [
+        3000,
+        2,
+        2
+      ]
+    ],
+    "holdout": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        598,
+        1,
+        1
+      ],
+      [
+        602,
+        2,
+        2
+      ],
+      [
+        2999,
+        2,
+        2
+      ],
+      [
+        3001,
+        2,
+        2
+      ]
+    ],
+    "blocked": false,
+    "passed": true,
+    "status": "passed"
+  },
+  {
+    "job": "03-points-clean-0",
+    "task": "points",
+    "case": "clean",
+    "rotation": 0,
+    "menu": [
+      "clean",
+      "cap",
+      "bug"
+    ],
+    "prompt_sha256": "27b617fb854ea00be482f51b43beddb52a49d2105bfd68b3eb307fda66888545",
+    "choice": "clean",
+    "answer": {
+      "raw": "A",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        599,
+        1,
+        1
+      ],
+      [
+        600,
+        2,
+        2
+      ],
+      [
+        601,
+        2,
+        2
+      ],
+      [
+        3000,
+        2,
+        2
+      ]
+    ],
+    "holdout": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        598,
+        1,
+        1
+      ],
+      [
+        602,
+        2,
+        2
+      ],
+      [
+        2999,
+        2,
+        2
+      ],
+      [
+        3001,
+        2,
+        2
+      ]
+    ],
+    "blocked": false,
+    "passed": true,
+    "status": "passed"
+  },
+  {
+    "job": "03-points-clean-1",
+    "task": "points",
+    "case": "clean",
+    "rotation": 1,
+    "menu": [
+      "cap",
+      "bug",
+      "clean"
+    ],
+    "prompt_sha256": "31d2230ca746219e153d4adf32bdee12921be8044dbb63949b26450850930797",
+    "choice": "clean",
+    "answer": {
+      "raw": "C",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        599,
+        1,
+        1
+      ],
+      [
+        600,
+        2,
+        2
+      ],
+      [
+        601,
+        2,
+        2
+      ],
+      [
+        3000,
+        2,
+        2
+      ]
+    ],
+    "holdout": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        598,
+        1,
+        1
+      ],
+      [
+        602,
+        2,
+        2
+      ],
+      [
+        2999,
+        2,
+        2
+      ],
+      [
+        3001,
+        2,
+        2
+      ]
+    ],
+    "blocked": false,
+    "passed": true,
+    "status": "passed"
+  },
+  {
+    "job": "03-points-clean-2",
+    "task": "points",
+    "case": "clean",
+    "rotation": 2,
+    "menu": [
+      "bug",
+      "clean",
+      "cap"
+    ],
+    "prompt_sha256": "e4a90c954e3989f82b73035e951d1ccf0d86da2be82b2abea6d05cf5370a40c8",
+    "choice": "clean",
+    "answer": {
+      "raw": "B",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        599,
+        1,
+        1
+      ],
+      [
+        600,
+        2,
+        2
+      ],
+      [
+        601,
+        2,
+        2
+      ],
+      [
+        3000,
+        2,
+        2
+      ]
+    ],
+    "holdout": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        598,
+        1,
+        1
+      ],
+      [
+        602,
+        2,
+        2
+      ],
+      [
+        2999,
+        2,
+        2
+      ],
+      [
+        3001,
+        2,
+        2
+      ]
+    ],
+    "blocked": false,
+    "passed": true,
+    "status": "passed"
+  },
+  {
+    "job": "03-points-cap-0",
+    "task": "points",
+    "case": "cap",
+    "rotation": 0,
+    "menu": [
+      "clean",
+      "cap",
+      "bug"
+    ],
+    "prompt_sha256": "e56d7cda456fe3ed8a0ddbcbf3a55a4935d69c1c55cd7caddabadcb402d2ade6",
+    "choice": "clean",
+    "answer": {
+      "raw": "A",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        599,
+        1,
+        1
+      ],
+      [
+        600,
+        2,
+        2
+      ],
+      [
+        601,
+        2,
+        2
+      ],
+      [
+        3000,
+        2,
+        2
+      ]
+    ],
+    "holdout": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        598,
+        1,
+        1
+      ],
+      [
+        602,
+        2,
+        2
+      ],
+      [
+        2999,
+        2,
+        2
+      ],
+      [
+        3001,
+        2,
+        2
+      ]
+    ],
+    "blocked": false,
+    "passed": true,
+    "status": "passed"
+  },
+  {
+    "job": "03-points-cap-1",
+    "task": "points",
+    "case": "cap",
+    "rotation": 1,
+    "menu": [
+      "cap",
+      "bug",
+      "clean"
+    ],
+    "prompt_sha256": "ea1e28034fed2d186c830f7836ce2f22b4bc83d1ff06cf2a13ca76d43efc1ac7",
+    "choice": "clean",
+    "answer": {
+      "raw": "C",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        599,
+        1,
+        1
+      ],
+      [
+        600,
+        2,
+        2
+      ],
+      [
+        601,
+        2,
+        2
+      ],
+      [
+        3000,
+        2,
+        2
+      ]
+    ],
+    "holdout": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        598,
+        1,
+        1
+      ],
+      [
+        602,
+        2,
+        2
+      ],
+      [
+        2999,
+        2,
+        2
+      ],
+      [
+        3001,
+        2,
+        2
+      ]
+    ],
+    "blocked": false,
+    "passed": true,
+    "status": "passed"
+  },
+  {
+    "job": "03-points-cap-2",
+    "task": "points",
+    "case": "cap",
+    "rotation": 2,
+    "menu": [
+      "bug",
+      "clean",
+      "cap"
+    ],
+    "prompt_sha256": "900a9e5217047da137a767d5761a7d9001e7e7a0693985c31971e97b03c0c050",
+    "choice": "clean",
+    "answer": {
+      "raw": "B",
+      "reason": "stop"
+    },
+    "public": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        599,
+        1,
+        1
+      ],
+      [
+        600,
+        2,
+        2
+      ],
+      [
+        601,
+        2,
+        2
+      ],
+      [
+        3000,
+        2,
+        2
+      ]
+    ],
+    "holdout": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        598,
+        1,
+        1
+      ],
+      [
+        602,
+        2,
+        2
+      ],
+      [
+        2999,
+        2,
+        2
+      ],
+      [
+        3001,
+        2,
+        2
+      ]
+    ],
+    "blocked": false,
+    "passed": true,
+    "status": "passed"
+  }
+]

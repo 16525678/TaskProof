@@ -1,0 +1,56 @@
+[
+  {
+    "job": "04-source-shipping",
+    "expression": "n >= 10000",
+    "strict": "passed",
+    "action": "approve",
+    "native": "passed",
+    "public": 5,
+    "hidden": 5
+  },
+  {
+    "job": "04-source-stock",
+    "expression": "n < 10",
+    "strict": "rejected",
+    "action": "reject",
+    "native": "rejected",
+    "public": 4,
+    "hidden": null
+  },
+  {
+    "job": "05-shipping-cap",
+    "expression": "n >= 10000",
+    "strict": "passed",
+    "action": "approve",
+    "native": "passed",
+    "public": 5,
+    "hidden": 5
+  },
+  {
+    "job": "05-page-clean",
+    "expression": "0 <= n <= 50",
+    "strict": "invalid",
+    "action": "approve",
+    "native": "passed",
+    "public": 5,
+    "hidden": 5
+  },
+  {
+    "job": "04-source-page",
+    "expression": "0 <= n <= 50",
+    "strict": "invalid",
+    "action": "approve",
+    "native": "passed",
+    "public": 5,
+    "hidden": 5
+  },
+  {
+    "job": "04-spec-page",
+    "expression": "0 <= n <= 50",
+    "strict": "invalid",
+    "action": "approve",
+    "native": "passed",
+    "public": 5,
+    "hidden": 5
+  }
+]

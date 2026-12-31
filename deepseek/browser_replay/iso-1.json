@@ -1,0 +1,557 @@
+{
+  "format": "TaskProof/studio-1",
+  "events": [
+    {
+      "at": "2026-12-24T00:56:40.378349+00:00",
+      "job": "e6310dd1a7354e39acae0428b959766f",
+      "kind": "start",
+      "payload": {
+        "arm": "deepseek-flash",
+        "first": 1,
+        "mode": "recorded",
+        "policy": "feedback",
+        "task": "iso"
+      },
+      "prior": null,
+      "rev": 1,
+      "sha256": "844af4f34f9bb06c1b98b98dc6ed28986ae8c18d39e0d04a37ca616ac54c1488",
+      "state": {
+        "before": {
+          "cases": [
+            {
+              "actual": "2025-01-01T00:00:00",
+              "expected": "2025-01-01T00:00:00",
+              "input": [
+                2025,
+                1,
+                1,
+                0,
+                0,
+                0,
+                0
+              ],
+              "ok": true
+            },
+            {
+              "actual": "2025-03-12T13:20:55.123456",
+              "expected": "2025-03-12T13:20:55.123",
+              "input": [
+                2025,
+                3,
+                12,
+                13,
+                20,
+                55,
+                123456
+              ],
+              "ok": false
+            },
+            {
+              "actual": "2024-02-29T06:30:04.000001",
+              "expected": "2024-02-29T06:30:04.000",
+              "input": [
+                2024,
+                2,
+                29,
+                6,
+                30,
+                4,
+                1
+              ],
+              "ok": false
+            },
+            {
+              "actual": "2020-07-07T00:00:01.500000",
+              "expected": "2020-07-07T00:00:01.500",
+              "input": [
+                2020,
+                7,
+                7,
+                0,
+                0,
+                1,
+                500000
+              ],
+              "ok": false
+            },
+            {
+              "actual": "2025-12-31T23:59:59.999999",
+              "expected": "2025-12-31T23:59:59.999",
+              "input": [
+                2025,
+                12,
+                31,
+                23,
+                59,
+                59,
+                999999
+              ],
+              "ok": false
+            }
+          ],
+          "passed": 1
+        },
+        "broken": "\"microseconds\"",
+        "config": {
+          "arm": "deepseek-flash",
+          "first": 1,
+          "mode": "recorded",
+          "policy": "feedback",
+          "task": "iso"
+        },
+        "goal": "有小数秒的日期时间导出 ISO 字符串时，固定保留三位小数，不要做四舍五入。",
+        "source_code": "def to_ISO8601(dt):\n    \"\"\"Convert from a datetime to a timestamp string.\"\"\"\n    if hasattr(dt, \"microsecond\") and dt.microsecond:\n        return dt.isoformat(timespec=\"microseconds\")\n    return dt.isoformat()\n",
+        "status": "ready",
+        "steps": [],
+        "title": "时间戳精度"
+      }
+    },
+    {
+      "at": "2026-12-24T00:56:41.685195+00:00",
+      "job": "e6310dd1a7354e39acae0428b959766f",
+      "kind": "draft",
+      "payload": {
+        "answer": {
+          "input_tokens": 234,
+          "ms": 1250,
+          "output_tokens": 4,
+          "reason": "stop",
+          "text": "\"milliseconds\""
+        },
+        "meta": {
+          "at": "2026-12-24T00:50:57.241714+00:00",
+          "body": "dec310989634d45caac9364a13cfee5d2eb431f3b5509abfd84634d1e2f4e909",
+          "http_status": 200,
+          "model": "deepseek-flash",
+          "total_tokens": 238
+        },
+        "prompt": "d219fa7c276c908c562fc81b21ec9785c39e205da4979a3c73c66352783a304d",
+        "source": "deepseek:recorded"
+      },
+      "prior": "844af4f34f9bb06c1b98b98dc6ed28986ae8c18d39e0d04a37ca616ac54c1488",
+      "rev": 2,
+      "sha256": "f0ad54e61bdc38244e8faacdb5ff9f6e13d18b58ae8ace53c8b867042b16bae0",
+      "state": {
+        "before": {
+          "cases": [
+            {
+              "actual": "2025-01-01T00:00:00",
+              "expected": "2025-01-01T00:00:00",
+              "input": [
+                2025,
+                1,
+                1,
+                0,
+                0,
+                0,
+                0
+              ],
+              "ok": true
+            },
+            {
+              "actual": "2025-03-12T13:20:55.123456",
+              "expected": "2025-03-12T13:20:55.123",
+              "input": [
+                2025,
+                3,
+                12,
+                13,
+                20,
+                55,
+                123456
+              ],
+              "ok": false
+            },
+            {
+              "actual": "2024-02-29T06:30:04.000001",
+              "expected": "2024-02-29T06:30:04.000",
+              "input": [
+                2024,
+                2,
+                29,
+                6,
+                30,
+                4,
+                1
+              ],
+              "ok": false
+            },
+            {
+              "actual": "2020-07-07T00:00:01.500000",
+              "expected": "2020-07-07T00:00:01.500",
+              "input": [
+                2020,
+                7,
+                7,
+                0,
+                0,
+                1,
+                500000
+              ],
+              "ok": false
+            },
+            {
+              "actual": "2025-12-31T23:59:59.999999",
+              "expected": "2025-12-31T23:59:59.999",
+              "input": [
+                2025,
+                12,
+                31,
+                23,
+                59,
+                59,
+                999999
+              ],
+              "ok": false
+            }
+          ],
+          "passed": 1
+        },
+        "broken": "\"microseconds\"",
+        "config": {
+          "arm": "deepseek-flash",
+          "first": 1,
+          "mode": "recorded",
+          "policy": "feedback",
+          "task": "iso"
+        },
+        "goal": "有小数秒的日期时间导出 ISO 字符串时，固定保留三位小数，不要做四舍五入。",
+        "source_code": "def to_ISO8601(dt):\n    \"\"\"Convert from a datetime to a timestamp string.\"\"\"\n    if hasattr(dt, \"microsecond\") and dt.microsecond:\n        return dt.isoformat(timespec=\"microseconds\")\n    return dt.isoformat()\n",
+        "status": "awaiting_approval",
+        "steps": [
+          {
+            "answer": {
+              "input_tokens": 234,
+              "ms": 1250,
+              "output_tokens": 4,
+              "reason": "stop",
+              "text": "\"milliseconds\""
+            },
+            "decision": null,
+            "feedback": [],
+            "meta": {
+              "at": "2026-12-24T00:50:57.241714+00:00",
+              "body": "dec310989634d45caac9364a13cfee5d2eb431f3b5509abfd84634d1e2f4e909",
+              "http_status": 200,
+              "model": "deepseek-flash",
+              "total_tokens": 238
+            },
+            "prompt": "d219fa7c276c908c562fc81b21ec9785c39e205da4979a3c73c66352783a304d",
+            "proposal": {
+              "before_sha256": "08f780d58a18a5604f906c6994e37b202463fd4fd21e7250a5c3ba485e95de88",
+              "candidate_sha256": "c2bce07cb8d84b42b12768adaba408eecd45c958ec4849b8917926364ae3222b",
+              "diff": "--- a/subject.py\n+++ b/subject.py\n@@ -1,5 +1,5 @@\n def to_ISO8601(dt):\n     \"\"\"Convert from a datetime to a timestamp string.\"\"\"\n     if hasattr(dt, \"microsecond\") and dt.microsecond:\n-        return dt.isoformat(timespec=\"microseconds\")\n+        return dt.isoformat(timespec=\"milliseconds\")\n     return dt.isoformat()\n",
+              "patch_sha256": "dfb033fd14ff95fb4af9811bb44a4063ad89395a27b1e4da331fb5333893a682",
+              "replacement": "\"milliseconds\"",
+              "task": "iso"
+            },
+            "repeat": 1,
+            "result": {
+              "grid": null,
+              "holdout": null,
+              "public": null,
+              "status": "awaiting_approval"
+            },
+            "source": "deepseek:recorded",
+            "task": "iso"
+          }
+        ],
+        "title": "时间戳精度"
+      }
+    },
+    {
+      "at": "2026-12-24T00:56:48.462149+00:00",
+      "job": "e6310dd1a7354e39acae0428b959766f",
+      "kind": "decision",
+      "payload": {
+        "approve": true,
+        "patch_sha256": "dfb033fd14ff95fb4af9811bb44a4063ad89395a27b1e4da331fb5333893a682"
+      },
+      "prior": "f0ad54e61bdc38244e8faacdb5ff9f6e13d18b58ae8ace53c8b867042b16bae0",
+      "rev": 3,
+      "sha256": "b4f7e51d1bf3e7354d75c3a13bcbb87261c51d394ed2293899dc9f4f3fff9626",
+      "state": {
+        "before": {
+          "cases": [
+            {
+              "actual": "2025-01-01T00:00:00",
+              "expected": "2025-01-01T00:00:00",
+              "input": [
+                2025,
+                1,
+                1,
+                0,
+                0,
+                0,
+                0
+              ],
+              "ok": true
+            },
+            {
+              "actual": "2025-03-12T13:20:55.123456",
+              "expected": "2025-03-12T13:20:55.123",
+              "input": [
+                2025,
+                3,
+                12,
+                13,
+                20,
+                55,
+                123456
+              ],
+              "ok": false
+            },
+            {
+              "actual": "2024-02-29T06:30:04.000001",
+              "expected": "2024-02-29T06:30:04.000",
+              "input": [
+                2024,
+                2,
+                29,
+                6,
+                30,
+                4,
+                1
+              ],
+              "ok": false
+            },
+            {
+              "actual": "2020-07-07T00:00:01.500000",
+              "expected": "2020-07-07T00:00:01.500",
+              "input": [
+                2020,
+                7,
+                7,
+                0,
+                0,
+                1,
+                500000
+              ],
+              "ok": false
+            },
+            {
+              "actual": "2025-12-31T23:59:59.999999",
+              "expected": "2025-12-31T23:59:59.999",
+              "input": [
+                2025,
+                12,
+                31,
+                23,
+                59,
+                59,
+                999999
+              ],
+              "ok": false
+            }
+          ],
+          "passed": 1
+        },
+        "broken": "\"microseconds\"",
+        "config": {
+          "arm": "deepseek-flash",
+          "first": 1,
+          "mode": "recorded",
+          "policy": "feedback",
+          "task": "iso"
+        },
+        "goal": "有小数秒的日期时间导出 ISO 字符串时，固定保留三位小数，不要做四舍五入。",
+        "source_code": "def to_ISO8601(dt):\n    \"\"\"Convert from a datetime to a timestamp string.\"\"\"\n    if hasattr(dt, \"microsecond\") and dt.microsecond:\n        return dt.isoformat(timespec=\"microseconds\")\n    return dt.isoformat()\n",
+        "status": "passed",
+        "steps": [
+          {
+            "answer": {
+              "input_tokens": 234,
+              "ms": 1250,
+              "output_tokens": 4,
+              "reason": "stop",
+              "text": "\"milliseconds\""
+            },
+            "decision": "approve",
+            "feedback": [],
+            "meta": {
+              "at": "2026-12-24T00:50:57.241714+00:00",
+              "body": "dec310989634d45caac9364a13cfee5d2eb431f3b5509abfd84634d1e2f4e909",
+              "http_status": 200,
+              "model": "deepseek-flash",
+              "total_tokens": 238
+            },
+            "prompt": "d219fa7c276c908c562fc81b21ec9785c39e205da4979a3c73c66352783a304d",
+            "proposal": {
+              "before_sha256": "08f780d58a18a5604f906c6994e37b202463fd4fd21e7250a5c3ba485e95de88",
+              "candidate_sha256": "c2bce07cb8d84b42b12768adaba408eecd45c958ec4849b8917926364ae3222b",
+              "diff": "--- a/subject.py\n+++ b/subject.py\n@@ -1,5 +1,5 @@\n def to_ISO8601(dt):\n     \"\"\"Convert from a datetime to a timestamp string.\"\"\"\n     if hasattr(dt, \"microsecond\") and dt.microsecond:\n-        return dt.isoformat(timespec=\"microseconds\")\n+        return dt.isoformat(timespec=\"milliseconds\")\n     return dt.isoformat()\n",
+              "patch_sha256": "dfb033fd14ff95fb4af9811bb44a4063ad89395a27b1e4da331fb5333893a682",
+              "replacement": "\"milliseconds\"",
+              "task": "iso"
+            },
+            "repeat": 1,
+            "result": {
+              "grid": {
+                "counterexample": null,
+                "failed": 0,
+                "n": 480,
+                "output_sha256": "ae45f88f2dc4fd9b8ec7595b556ad0b853f1cba6ecdfb92b17af4b255763596b",
+                "reference_sha256": "ae45f88f2dc4fd9b8ec7595b556ad0b853f1cba6ecdfb92b17af4b255763596b"
+              },
+              "holdout": {
+                "cases": [
+                  {
+                    "actual": "2015-03-14T01:59:26.535",
+                    "expected": "2015-03-14T01:59:26.535",
+                    "input": [
+                      2015,
+                      3,
+                      14,
+                      1,
+                      59,
+                      26,
+                      535897
+                    ],
+                    "ok": true
+                  },
+                  {
+                    "actual": "2022-09-01T20:00:00.000",
+                    "expected": "2022-09-01T20:00:00.000",
+                    "input": [
+                      2022,
+                      9,
+                      1,
+                      20,
+                      0,
+                      0,
+                      999
+                    ],
+                    "ok": true
+                  },
+                  {
+                    "actual": "2024-08-01T00:00:00.001",
+                    "expected": "2024-08-01T00:00:00.001",
+                    "input": [
+                      2024,
+                      8,
+                      1,
+                      0,
+                      0,
+                      0,
+                      1000
+                    ],
+                    "ok": true
+                  },
+                  {
+                    "actual": "2024-01-01T01:01:01.789",
+                    "expected": "2024-01-01T01:01:01.789",
+                    "input": [
+                      2024,
+                      1,
+                      1,
+                      1,
+                      1,
+                      1,
+                      789012
+                    ],
+                    "ok": true
+                  },
+                  {
+                    "actual": "2025-06-30T12:00:00",
+                    "expected": "2025-06-30T12:00:00",
+                    "input": [
+                      2025,
+                      6,
+                      30,
+                      12,
+                      0,
+                      0,
+                      0
+                    ],
+                    "ok": true
+                  }
+                ],
+                "passed": 5
+              },
+              "public": {
+                "cases": [
+                  {
+                    "actual": "2025-01-01T00:00:00",
+                    "expected": "2025-01-01T00:00:00",
+                    "input": [
+                      2025,
+                      1,
+                      1,
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "ok": true
+                  },
+                  {
+                    "actual": "2025-03-12T13:20:55.123",
+                    "expected": "2025-03-12T13:20:55.123",
+                    "input": [
+                      2025,
+                      3,
+                      12,
+                      13,
+                      20,
+                      55,
+                      123456
+                    ],
+                    "ok": true
+                  },
+                  {
+                    "actual": "2024-02-29T06:30:04.000",
+                    "expected": "2024-02-29T06:30:04.000",
+                    "input": [
+                      2024,
+                      2,
+                      29,
+                      6,
+                      30,
+                      4,
+                      1
+                    ],
+                    "ok": true
+                  },
+                  {
+                    "actual": "2020-07-07T00:00:01.500",
+                    "expected": "2020-07-07T00:00:01.500",
+                    "input": [
+                      2020,
+                      7,
+                      7,
+                      0,
+                      0,
+                      1,
+                      500000
+                    ],
+                    "ok": true
+                  },
+                  {
+                    "actual": "2025-12-31T23:59:59.999",
+                    "expected": "2025-12-31T23:59:59.999",
+                    "input": [
+                      2025,
+                      12,
+                      31,
+                      23,
+                      59,
+                      59,
+                      999999
+                    ],
+                    "ok": true
+                  }
+                ],
+                "passed": 5
+              },
+              "status": "passed"
+            },
+            "source": "deepseek:recorded",
+            "task": "iso"
+          }
+        ],
+        "title": "时间戳精度"
+      }
+    }
+  ],
+  "head": "b4f7e51d1bf3e7354d75c3a13bcbb87261c51d394ed2293899dc9f4f3fff9626"
+}

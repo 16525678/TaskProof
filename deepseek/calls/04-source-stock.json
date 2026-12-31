@@ -1,0 +1,15 @@
+{
+  "at": "2026-12-24T00:48:14.503146+00:00",
+  "model": "deepseek-flash",
+  "http_status": 200,
+  "prompt": "a4e8d07a1999b1c7a57ae89a6abf16bc05aca796171165aeb45186a059a791df",
+  "body": "1821f39e9d5caaaf7e710b801bb37d335e33ae913f5cfac280085cd87e1c32e9",
+  "total_tokens": 131,
+  "answer": {
+    "text": "n < 10",
+    "reason": "stop",
+    "ms": 1500,
+    "input_tokens": 127,
+    "output_tokens": 4
+  }
+}

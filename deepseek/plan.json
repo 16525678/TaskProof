@@ -1,0 +1,134 @@
+{
+  "scope": "public fixtures only; original local trials excluded",
+  "version": 1,
+  "provider": "deepseek-flash",
+  "endpoint": "https://api.deepseek.com/chat/completions",
+  "limit": 245,
+  "temperature": "provider default",
+  "thinking": "disabled",
+  "seed": "not sent; 1,2,3 are repetition ordinals, not provider seeds",
+  "score": "strip outer whitespace; never repair a model output; no grammar supplied to provider",
+  "protocol": "fixed fixtures executed only; never upload holdouts or grade with an LLM",
+  "tools": {
+    "profiles": [
+      "compact",
+      "reverse",
+      "names"
+    ],
+    "fixtures": [
+      "bug",
+      "clean",
+      "cap"
+    ],
+    "max_decisions": 3,
+    "max_tokens": 24
+  },
+  "choices": {
+    "items": 54,
+    "max_tokens": 6
+  },
+  "condition": {
+    "tasks": [
+      "shipping",
+      "stock",
+      "coupon",
+      "page",
+      "delay",
+      "points"
+    ],
+    "profiles": [
+      "source",
+      "spec"
+    ],
+    "max_tokens": 24
+  },
+  "console": [
+    [
+      "shipping",
+      "bug",
+      "approve"
+    ],
+    [
+      "stock",
+      "bug",
+      "reject"
+    ],
+    [
+      "shipping",
+      "cap",
+      "approve"
+    ],
+    [
+      "page",
+      "clean",
+      "approve"
+    ]
+  ],
+  "factors": {
+    "cells": [
+      "spec",
+      "source",
+      "tests",
+      "both"
+    ],
+    "ids": [
+      "parcel",
+      "seat",
+      "lending",
+      "quality",
+      "kilowatt",
+      "bundle",
+      "pixel",
+      "queue"
+    ],
+    "max_tokens": 24
+  },
+  "functions": {
+    "fixtures": {
+      "manifest": "f153154b3c8531dad9d51b8a81fde902a334a4adb103cdf471c10eaf263f7399",
+      "specs": "e93a57e327eab0d21a0a97f3cffe5725b54acaeaf11661616733b0b52c485b0e",
+      "prelude": "80f19c30b5e105a3095a5061a544af2efe247481fb34b535670018e9a1e220c3",
+      "worker": "27af99db8f495053152f3111b2d72699634b74b5db7fabf4bcc5fad884ce00ca",
+      "grids": {
+        "sheet": "0755a7fe66f6a4ad2211792d033098442786abd0e1fc0662a6579b6c3c132763",
+        "index": "e8679c4782c5e878d420b58656cd1852845ca8712f9797bee349e71541788af3",
+        "letters": "a8dc3250e5fcddb87e585f09c66beb56d2b68ea465745657af90030525387ec4",
+        "pixels": "5ddc9e2bdd6e806ee3c75482a4a1209430338917979a3cf3e79062cae20981e4",
+        "iso": "35ea11a1096d137a6af4fa3f6441f3567fbf225d48d2b42fb3ea6f982d5f8664",
+        "clock": "7ce337725950c5d401c2b3228182a9804f1c2c64b3934503a10af0fff0d8b52a"
+      },
+      "source": "3.1.5"
+    },
+    "ids": [
+      "sheet",
+      "index",
+      "letters",
+      "pixels",
+      "iso",
+      "clock"
+    ],
+    "max_tokens": 40
+  },
+  "repeat": [
+    1,
+    2,
+    3
+  ],
+  "reuse_first_index": true,
+  "existing_record_sha256": "342e9842ef2a086538799f7a0d6e34e9305ad8a50474aa4c0a1810a3a86c804a",
+  "retries": {
+    "policies": [
+      "blind",
+      "feedback"
+    ],
+    "on": [
+      "public_failed",
+      "unchanged_error"
+    ],
+    "rotation": "cyclic",
+    "max_turns": 3,
+    "blind": "reuse same task's next independent v0.7 record",
+    "feedback": "new completion using only earlier public errors",
+    "stop": "pass, invalid, duplicate, hidden or grid failure, or budget"
+  }
+}

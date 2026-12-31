@@ -1,0 +1,557 @@
+{
+  "version": "0.9.0",
+  "model": "deepseek-flash",
+  "archived_calls": 226,
+  "new_api_calls": 0,
+  "protocol_sha256": "7287925cc7601bc9888a78c90584e24d0506356833b9afc4fb446bb278f953bd",
+  "archive_sha256": "25a0e6ceec2aeef955aa3ecbcf26ea863230c020ef394951430b802fa1d182a0",
+  "threshold_ceiling": 999999,
+  "cohorts": {
+    "first": {
+      "n": 110,
+      "tasks": 14,
+      "distinct": 16,
+      "equivalent": 108,
+      "different": 1,
+      "unparsed": 1,
+      "single": {
+        "accepted": 105,
+        "correct": 105,
+        "false_accept": 0,
+        "false_reject": 3
+      },
+      "public": {
+        "accepted": 108,
+        "correct": 108,
+        "false_accept": 0,
+        "false_reject": 0
+      },
+      "holdout": {
+        "accepted": 108,
+        "correct": 108,
+        "false_accept": 0,
+        "false_reject": 0
+      },
+      "zero": {
+        "accepted": 108,
+        "correct": 108,
+        "false_accept": 0,
+        "false_reject": 0
+      },
+      "upper": {
+        "accepted": 108,
+        "correct": 108,
+        "false_accept": 0,
+        "false_reject": 0
+      },
+      "ends": {
+        "accepted": 108,
+        "correct": 108,
+        "false_accept": 0,
+        "false_reject": 0
+      }
+    },
+    "retry": {
+      "n": 10,
+      "tasks": 2,
+      "distinct": 4,
+      "equivalent": 9,
+      "different": 1,
+      "unparsed": 0,
+      "single": {
+        "accepted": 7,
+        "correct": 7,
+        "false_accept": 0,
+        "false_reject": 2
+      },
+      "public": {
+        "accepted": 9,
+        "correct": 9,
+        "false_accept": 0,
+        "false_reject": 0
+      },
+      "holdout": {
+        "accepted": 9,
+        "correct": 9,
+        "false_accept": 0,
+        "false_reject": 0
+      },
+      "zero": {
+        "accepted": 9,
+        "correct": 9,
+        "false_accept": 0,
+        "false_reject": 0
+      },
+      "upper": {
+        "accepted": 9,
+        "correct": 9,
+        "false_accept": 0,
+        "false_reject": 0
+      },
+      "ends": {
+        "accepted": 9,
+        "correct": 9,
+        "false_accept": 0,
+        "false_reject": 0
+      }
+    },
+    "menu": {
+      "n": 56,
+      "tasks": 6,
+      "distinct": 8,
+      "equivalent": 51,
+      "different": 5,
+      "unparsed": 0,
+      "single": {
+        "accepted": 51,
+        "correct": 51,
+        "false_accept": 0,
+        "false_reject": 0
+      },
+      "public": {
+        "accepted": 54,
+        "correct": 51,
+        "false_accept": 3,
+        "false_reject": 0
+      },
+      "holdout": {
+        "accepted": 51,
+        "correct": 51,
+        "false_accept": 0,
+        "false_reject": 0
+      },
+      "zero": {
+        "accepted": 51,
+        "correct": 51,
+        "false_accept": 0,
+        "false_reject": 0
+      },
+      "upper": {
+        "accepted": 54,
+        "correct": 51,
+        "false_accept": 3,
+        "false_reject": 0
+      },
+      "ends": {
+        "accepted": 51,
+        "correct": 51,
+        "false_accept": 0,
+        "false_reject": 0
+      }
+    },
+    "grid": {
+      "n": 2688,
+      "tasks": 14,
+      "distinct": 2688,
+      "equivalent": 40,
+      "different": 2648,
+      "unparsed": 0,
+      "single": {
+        "accepted": 28,
+        "correct": 28,
+        "false_accept": 0,
+        "false_reject": 12
+      },
+      "public": {
+        "accepted": 128,
+        "correct": 40,
+        "false_accept": 88,
+        "false_reject": 0
+      },
+      "holdout": {
+        "accepted": 64,
+        "correct": 40,
+        "false_accept": 24,
+        "false_reject": 0
+      },
+      "zero": {
+        "accepted": 120,
+        "correct": 40,
+        "false_accept": 80,
+        "false_reject": 0
+      },
+      "upper": {
+        "accepted": 48,
+        "correct": 40,
+        "false_accept": 8,
+        "false_reject": 0
+      },
+      "ends": {
+        "accepted": 40,
+        "correct": 40,
+        "false_accept": 0,
+        "false_reject": 0
+      }
+    },
+    "old6": {
+      "n": 1152,
+      "tasks": 6,
+      "distinct": 1152,
+      "equivalent": 16,
+      "different": 1136,
+      "unparsed": 0,
+      "single": {
+        "accepted": 12,
+        "correct": 12,
+        "false_accept": 0,
+        "false_reject": 4
+      },
+      "public": {
+        "accepted": 64,
+        "correct": 16,
+        "false_accept": 48,
+        "false_reject": 0
+      },
+      "holdout": {
+        "accepted": 40,
+        "correct": 16,
+        "false_accept": 24,
+        "false_reject": 0
+      },
+      "zero": {
+        "accepted": 56,
+        "correct": 16,
+        "false_accept": 40,
+        "false_reject": 0
+      },
+      "upper": {
+        "accepted": 24,
+        "correct": 16,
+        "false_accept": 8,
+        "false_reject": 0
+      },
+      "ends": {
+        "accepted": 16,
+        "correct": 16,
+        "false_accept": 0,
+        "false_reject": 0
+      }
+    },
+    "factor8": {
+      "n": 1536,
+      "tasks": 8,
+      "distinct": 1536,
+      "equivalent": 24,
+      "different": 1512,
+      "unparsed": 0,
+      "single": {
+        "accepted": 16,
+        "correct": 16,
+        "false_accept": 0,
+        "false_reject": 8
+      },
+      "public": {
+        "accepted": 64,
+        "correct": 24,
+        "false_accept": 40,
+        "false_reject": 0
+      },
+      "holdout": {
+        "accepted": 24,
+        "correct": 24,
+        "false_accept": 0,
+        "false_reject": 0
+      },
+      "zero": {
+        "accepted": 64,
+        "correct": 24,
+        "false_accept": 40,
+        "false_reject": 0
+      },
+      "upper": {
+        "accepted": 24,
+        "correct": 24,
+        "false_accept": 0,
+        "false_reject": 0
+      },
+      "ends": {
+        "accepted": 24,
+        "correct": 24,
+        "false_accept": 0,
+        "false_reject": 0
+      }
+    }
+  },
+  "eligible": [
+    "04-source-page",
+    "04-spec-page",
+    "05-page-clean"
+  ],
+  "retry_budget": {
+    "blind": {
+      "all": {
+        "requests": 8,
+        "tokens": 1067
+      },
+      "avoidable": {
+        "requests": 3,
+        "tokens": 340
+      },
+      "jobs": [
+        "08-blind-04-source-page",
+        "08-blind-04-spec-page",
+        "08-blind-05-page-clean"
+      ]
+    },
+    "feedback": {
+      "all": {
+        "requests": 8,
+        "tokens": 1544
+      },
+      "avoidable": {
+        "requests": 3,
+        "tokens": 498
+      },
+      "jobs": [
+        "08-feedback-04-source-page",
+        "08-feedback-04-spec-page",
+        "08-feedback-05-page-clean"
+      ]
+    }
+  },
+  "grid_digest": "6716139d3f463834e10ab5a62d86fb2cf31fc017fff97347325f284cece7edcb",
+  "rows_digest": "c613b6a4cdf8b31266424380ff470f656feb397809fd92a16fa96c3646afba47",
+  "missed_by_holdout": [
+    {
+      "task": "shipping",
+      "expression": "9999 < n <= 50001",
+      "witness": {
+        "n": 50002,
+        "expected": 0,
+        "actual": 800
+      },
+      "caught_by": 1000000
+    },
+    {
+      "task": "shipping",
+      "expression": "9999 < n < 999999",
+      "witness": {
+        "n": 999999,
+        "expected": 0,
+        "actual": 800
+      },
+      "caught_by": 1000000
+    },
+    {
+      "task": "shipping",
+      "expression": "9999 < n <= 999999",
+      "witness": {
+        "n": 1000000,
+        "expected": 0,
+        "actual": 800
+      },
+      "caught_by": 1000000
+    },
+    {
+      "task": "shipping",
+      "expression": "10000 <= n <= 50001",
+      "witness": {
+        "n": 50002,
+        "expected": 0,
+        "actual": 800
+      },
+      "caught_by": 1000000
+    },
+    {
+      "task": "shipping",
+      "expression": "10000 <= n < 999999",
+      "witness": {
+        "n": 999999,
+        "expected": 0,
+        "actual": 800
+      },
+      "caught_by": 1000000
+    },
+    {
+      "task": "shipping",
+      "expression": "10000 <= n <= 999999",
+      "witness": {
+        "n": 1000000,
+        "expected": 0,
+        "actual": 800
+      },
+      "caught_by": 1000000
+    },
+    {
+      "task": "coupon",
+      "expression": "20000 < n <= 90001",
+      "witness": {
+        "n": 90002,
+        "expected": 1500,
+        "actual": 0
+      },
+      "caught_by": 1000000
+    },
+    {
+      "task": "coupon",
+      "expression": "20000 < n < 999999",
+      "witness": {
+        "n": 999999,
+        "expected": 1500,
+        "actual": 0
+      },
+      "caught_by": 1000000
+    },
+    {
+      "task": "coupon",
+      "expression": "20000 < n <= 999999",
+      "witness": {
+        "n": 1000000,
+        "expected": 1500,
+        "actual": 0
+      },
+      "caught_by": 1000000
+    },
+    {
+      "task": "coupon",
+      "expression": "20001 <= n <= 90001",
+      "witness": {
+        "n": 90002,
+        "expected": 1500,
+        "actual": 0
+      },
+      "caught_by": 1000000
+    },
+    {
+      "task": "coupon",
+      "expression": "20001 <= n < 999999",
+      "witness": {
+        "n": 999999,
+        "expected": 1500,
+        "actual": 0
+      },
+      "caught_by": 1000000
+    },
+    {
+      "task": "coupon",
+      "expression": "20001 <= n <= 999999",
+      "witness": {
+        "n": 1000000,
+        "expected": 1500,
+        "actual": 0
+      },
+      "caught_by": 1000000
+    },
+    {
+      "task": "delay",
+      "expression": "30 < n <= 121",
+      "witness": {
+        "n": 122,
+        "expected": 1,
+        "actual": 0
+      },
+      "caught_by": 1000000
+    },
+    {
+      "task": "delay",
+      "expression": "30 < n < 999999",
+      "witness": {
+        "n": 999999,
+        "expected": 1,
+        "actual": 0
+      },
+      "caught_by": 1000000
+    },
+    {
+      "task": "delay",
+      "expression": "30 < n <= 999999",
+      "witness": {
+        "n": 1000000,
+        "expected": 1,
+        "actual": 0
+      },
+      "caught_by": 1000000
+    },
+    {
+      "task": "delay",
+      "expression": "31 <= n <= 121",
+      "witness": {
+        "n": 122,
+        "expected": 1,
+        "actual": 0
+      },
+      "caught_by": 1000000
+    },
+    {
+      "task": "delay",
+      "expression": "31 <= n < 999999",
+      "witness": {
+        "n": 999999,
+        "expected": 1,
+        "actual": 0
+      },
+      "caught_by": 1000000
+    },
+    {
+      "task": "delay",
+      "expression": "31 <= n <= 999999",
+      "witness": {
+        "n": 1000000,
+        "expected": 1,
+        "actual": 0
+      },
+      "caught_by": 1000000
+    },
+    {
+      "task": "points",
+      "expression": "599 < n <= 3001",
+      "witness": {
+        "n": 3002,
+        "expected": 2,
+        "actual": 1
+      },
+      "caught_by": 1000000
+    },
+    {
+      "task": "points",
+      "expression": "599 < n < 999999",
+      "witness": {
+        "n": 999999,
+        "expected": 2,
+        "actual": 1
+      },
+      "caught_by": 1000000
+    },
+    {
+      "task": "points",
+      "expression": "599 < n <= 999999",
+      "witness": {
+        "n": 1000000,
+        "expected": 2,
+        "actual": 1
+      },
+      "caught_by": 1000000
+    },
+    {
+      "task": "points",
+      "expression": "600 <= n <= 3001",
+      "witness": {
+        "n": 3002,
+        "expected": 2,
+        "actual": 1
+      },
+      "caught_by": 1000000
+    },
+    {
+      "task": "points",
+      "expression": "600 <= n < 999999",
+      "witness": {
+        "n": 999999,
+        "expected": 2,
+        "actual": 1
+      },
+      "caught_by": 1000000
+    },
+    {
+      "task": "points",
+      "expression": "600 <= n <= 999999",
+      "witness": {
+        "n": 1000000,
+        "expected": 2,
+        "actual": 1
+      },
+      "caught_by": 1000000
+    }
+  ],
+  "recommend_for_this_contract": true
+}

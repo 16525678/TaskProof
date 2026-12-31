@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TaskProof · 任务验证报告 · qwenbug</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#172c36;--muted:#536975;--line:#dae4e6;--teal:#076c60;--pale:#e5f6f0}
+body{margin:0;color:var(--ink);background:#f3f6f7;overflow-wrap:anywhere;
+ font:15px/1.55 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1160px;margin:auto;padding:26px 32px 42px}
+header,.bar,.pair,.summary,li,.hero{display:flex;align-items:center;gap:12px}
+header,.bar,.hero{justify-content:space-between;flex-wrap:wrap}
+header{padding-bottom:16px;border-bottom:1px solid var(--line);color:var(--muted);font-size:13px}
+header strong{font-size:19px;color:var(--ink);letter-spacing:-.5px;margin-right:12px}
+header strong:before{content:"✓";display:inline-block;color:white;background:var(--teal);border-radius:7px;
+ width:26px;text-align:center;line-height:26px;margin-right:8px;font-size:16px}
+.hero{margin:22px 0;gap:6px 14px}
+h1,h2,h3,p,pre,ol{margin:0}
+h1{font-size:clamp(22px,3vw,30px);line-height:1.35;letter-spacing:-.5px}
+h2{font-size:17px}
+.hero p{width:100%;white-space:pre-wrap;color:var(--muted)}
+.mode,.bar span,.summary span,h3,.model p{font-size:13px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:18px;align-items:start}
+section,details{background:white;border:1px solid var(--line);border-radius:15px;padding:20px 22px}
+section+section,details{margin-top:18px}
+.bar{margin-bottom:15px;gap:6px}
+.pair{gap:8px;flex-wrap:wrap}
+.pair strong,small,.step{font-size:12px;font-weight:650;
+ border-radius:6px;white-space:nowrap;padding:2px 6px}
+small,.step{color:var(--teal);background:var(--pale)}
+.pair strong{font-size:14px;padding:4px 10px}
+.good{color:#006452;background:#ddf4e9}
+.bad{color:#a92a22;background:#ffebe7}
+.wait{color:#894f06;background:#fff1d1}
+.scores,.logs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:10px}
+.summary{background:#f4f7f8;border-radius:9px;gap:6px 10px;flex-wrap:wrap;padding:11px 13px}
+.summary b{font-size:17px;background:transparent}
+.summary span:last-child{margin-left:auto}
+.alert,.model{border-radius:9px;margin-bottom:12px;padding:10px 13px;font-size:14px}
+.alert{font-weight:650}
+.model{background:#edf8f6}
+.model p{margin-top:4px}
+.scope{margin-bottom:18px;padding:11px 15px;border-left:3px solid var(--teal);
+ color:#334f56;background:#e6f3f1;font-size:14px}
+table{margin-top:10px;width:100%;text-align:left;border-collapse:collapse}
+th,td{padding:10px 9px;border-bottom:1px solid var(--line);font-weight:550}
+thead th{font-size:13px;color:var(--muted);font-weight:500}
+tbody tr:last-child>*{border-bottom:none}
+.boundary{background:#edf8f6}
+.mismatch{background:#fff5f1}
+th small{background:none;padding:0}
+pre,code,.step{font-family:"SFMono-Regular",Consolas,monospace}
+pre{font-size:13px;line-height:1.6;white-space:pre-wrap;overflow-wrap:anywhere;tab-size:4}
+.patch{background:#162d36;color:#eef7f5;padding:14px 16px;border-radius:9px}
+.meta{color:#a7c3ce}
+.added{color:#8bf1ca;background:#1b463f}
+.removed{color:#ffb3a8;background:#46343a}
+ol{list-style:none;padding:0}
+li{position:relative;align-items:start;padding-bottom:17px}
+li:not(:last-child):before{content:"";position:absolute;left:13px;top:24px;bottom:0;border-left:1px solid #c9dcd9}
+li:last-child{padding-bottom:0}
+.step{min-width:27px;text-align:center;line-height:20px}
+li p,.empty{color:var(--muted);font-size:14px;white-space:pre-wrap;margin-top:3px}
+li div{min-width:0}
+li .options{font-size:12px}
+summary{cursor:pointer;font-size:14px;font-weight:600}
+h3{margin:14px 0 4px}
+@media(max-width:860px){
+ main{padding:18px 14px}.grid,.logs{grid-template-columns:minmax(0,1fr)}
+ section,details{padding:16px}
+}
+@media(max-width:510px){
+ th,td{padding:8px 3px;font-size:14px}small{display:block;width:fit-content}
+ .summary{padding:9px;gap:6px}
+}
+@page{size:A4;margin:13mm}
+@media print{
+ body{font-size:10pt;background:white}main{padding:0}
+ .grid{display:block}.hero{margin:12px 0}aside,details,section+section{margin-top:10px}
+ section,details{padding:12px 15px;border-radius:6px}li{padding-bottom:8px}
+ h1{font-size:18pt}h2{font-size:12pt}.bar{break-after:avoid;margin-bottom:8px}
+ pre,li p{font-size:9pt}.patch{background:#fff;color:#172c36;padding:0}
+ .added,.good{color:#005d46;background:none}.removed,.bad{color:#a92a22;background:none}
+ .meta{color:#435c67}section,li,tr,h3+pre{break-inside:avoid}
+ details::details-content{display:block;content-visibility:visible}
+}
+</style>
+</head>
+<body><main>
+<header><div><strong>TaskProof</strong>任务验证报告</div><div>任务编号　<code>qwenbug</code>　·　修订 4</div></header>
+<div class="hero">
+<div class="pair"><h1>订单满 100 元免邮</h1><strong class="wait">等待审批</strong></div>
+<b class="mode">样例：满额边界 <code>bug</code>　·　本地模型 · GGUF</b>
+<p>订单金额以整数分计，满 10000 分（含）免运费，否则收取 800 分运费。</p>
+</div>
+<p class="scope">模型只能从当步允许的工具中选择，不能审批补丁或判定任务成功。保留用例不提供给模型。
+本报告只验证这组运费样例，不能证明通用修复能力。</p>
+<div class="grid"><div>
+<section>
+<div class="bar"><h2>公开测试</h2><span>金额与运费单位：分</span></div>
+<div class="scores"><div class="summary"><span>修改前</span><b class="bad">4 / 5 通过</b><span>退出码 1</span></div><div class="summary"><span>修改后</span><b>暂无结果</b><span>退出码 —</span></div></div>
+<table aria-label="公开测试运费明细"><thead><tr><th>订单金额</th><th>预期运费</th><th>修改前</th><th>修改后</th></tr></thead><tbody><tr><th scope="row">0 </th><td>800</td><td>800 <small class="good">通过</small></td><td aria-label="无结果">—</td></tr><tr><th scope="row">9999 </th><td>800</td><td>800 <small class="good">通过</small></td><td aria-label="无结果">—</td></tr><tr class="mismatch"><th scope="row">10000 <small>临界值</small></th><td>0</td><td>800 <small class="bad">失败</small></td><td aria-label="无结果">—</td></tr><tr><th scope="row">10001 </th><td>0</td><td>0 <small class="good">通过</small></td><td aria-label="无结果">—</td></tr><tr><th scope="row">50000 </th><td>0</td><td>0 <small class="good">通过</small></td><td aria-label="无结果">—</td></tr></tbody></table>
+</section>
+<section><div class="bar"><h2>保留测试</h2><span>由宿主独立运行 · 单位：分</span></div><p class="empty">暂无保留测试结果。仅凭公开测试不能判定任务成功。</p></section>
+<section><div class="bar"><h2>补丁差异</h2><span>候选 <code>clean</code>　·　待审批</span></div><pre class="patch"><code><span class="meta">--- a/shipping.py</span>
+<span class="meta">+++ b/shipping.py</span>
+<span class="meta">@@ -1,4 +1,4 @@</span>
+<span class="context"> def shipping_fee(amount_cents: int) -&gt; int:</span>
+<span class="removed">-    if amount_cents &gt; 10000:</span>
+<span class="added">+    if amount_cents &gt;= 10000:</span>
+<span class="context">         return 0</span>
+<span class="context">     return 800</span></code></pre></section>
+</div>
+<aside>
+<section><div class="bar"><h2>受限工具选择</h2><span>3 次决策</span></div><div class="model"><b>qwen2.5-0.5b-instruct-q4_k_m.gguf</b><p>引擎：llama-cpp-python 0.3.19 · compact</p><p>SHA-256：<code>74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db</code></p></div><ol><li><span class="step">1</span><div><b><code>inspect_source</code></b><p>8418 ms　·　输入 / 输出 token：137 / 1</p><p class="options">当时可选：<code>inspect_source · run_tests · finish</code></p></div></li><li><span class="step">2</span><div><b><code>run_tests</code></b><p>7200 ms　·　输入 / 输出 token：163 / 1</p><p class="options">当时可选：<code>run_tests · finish</code></p></div></li><li><span class="step">3</span><div><b><code>propose_boundary_fix</code></b><p>13987 ms　·　输入 / 输出 token：263 / 1</p><p class="options">当时可选：<code>propose_boundary_fix · propose_cap_fix · finish</code></p></div></li></ol></section>
+<section><div class="bar"><h2>执行时间线</h2><span>4 条记录</span></div>
+<ol><li><span class="step">1</span><div><b>创建任务</b><p>新建任务，源程序不变；保留用例只交给验收器。</p></div></li><li><span class="step">2</span><div><b>检查源码</b><p>查看内置 shipping_fee 的实际实现。</p></div></li><li><span class="step">3</span><div><b>公开测试</b><p>原件公开测试：4/5 通过，退出码 1</p></div></li><li><span class="step">4</span><div><b>提出边界修复</b><p>提议变更免邮条件，等待审批。</p></div></li></ol></section></aside>
+</div>
+<details><summary>原始测试输出</summary><div class="logs"><div><h3>公开测试 · 修改前 · stdout</h3><pre>[{&quot;input&quot;: 0, &quot;expected&quot;: 800, &quot;actual&quot;: 800, &quot;ok&quot;: true}, {&quot;input&quot;: 9999, &quot;expected&quot;: 800, &quot;actual&quot;: 800, &quot;ok&quot;: true}, {&quot;input&quot;: 10000, &quot;expected&quot;: 0, &quot;actual&quot;: 800, &quot;ok&quot;: false}, {&quot;input&quot;: 10001, &quot;expected&quot;: 0, &quot;actual&quot;: 0, &quot;ok&quot;: true}, {&quot;input&quot;: 50000, &quot;expected&quot;: 0, &quot;actual&quot;: 0, &quot;ok&quot;: true}]
+</pre><h3>公开测试 · 修改前 · stderr</h3><pre>shipping_fee(10000): expected 0, got 800
+</pre></div></div></details>
+</main></body></html>

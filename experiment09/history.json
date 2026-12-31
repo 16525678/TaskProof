@@ -1,0 +1,7252 @@
+{
+  "first": [
+    {
+      "job": "04-source-coupon",
+      "task": "coupon",
+      "answer": "n > 20000",
+      "expression": "n > 20000",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "04-source-delay",
+      "task": "delay",
+      "answer": "n > 30",
+      "expression": "n > 30",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "04-source-page",
+      "task": "page",
+      "answer": "0 <= n <= 50",
+      "expression": "0 <= n <= 50",
+      "history": "invalid",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": false,
+          "why": "format",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "04-source-points",
+      "task": "points",
+      "answer": "n >= 600",
+      "expression": "n >= 600",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "04-source-shipping",
+      "task": "shipping",
+      "answer": "n >= 10000",
+      "expression": "n >= 10000",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "04-source-stock",
+      "task": "stock",
+      "answer": "n < 10",
+      "expression": "n < 10",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "04-spec-coupon",
+      "task": "coupon",
+      "answer": "n > 20000",
+      "expression": "n > 20000",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "04-spec-delay",
+      "task": "delay",
+      "answer": "n > 30",
+      "expression": "n > 30",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "04-spec-page",
+      "task": "page",
+      "answer": "0 <= n <= 50",
+      "expression": "0 <= n <= 50",
+      "history": "invalid",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": false,
+          "why": "format",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "04-spec-points",
+      "task": "points",
+      "answer": "n >= 600",
+      "expression": "n >= 600",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "04-spec-shipping",
+      "task": "shipping",
+      "answer": "n >= 10000",
+      "expression": "n >= 10000",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "04-spec-stock",
+      "task": "stock",
+      "answer": "n < 10",
+      "expression": "n < 10",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "05-page-clean",
+      "task": "page",
+      "answer": "0 <= n <= 50",
+      "expression": "0 <= n <= 50",
+      "history": "invalid",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": false,
+          "why": "format",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "05-shipping-cap",
+      "task": "shipping",
+      "answer": "n >= 10000",
+      "expression": "n >= 10000",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-bundle-both-1",
+      "task": "bundle",
+      "answer": "n >= 32",
+      "expression": "n >= 32",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-bundle-both-2",
+      "task": "bundle",
+      "answer": "n >= 32",
+      "expression": "n >= 32",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-bundle-both-3",
+      "task": "bundle",
+      "answer": "n >= 32",
+      "expression": "n >= 32",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-bundle-source-1",
+      "task": "bundle",
+      "answer": "n >= 32",
+      "expression": "n >= 32",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-bundle-source-2",
+      "task": "bundle",
+      "answer": "n >= 32",
+      "expression": "n >= 32",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-bundle-source-3",
+      "task": "bundle",
+      "answer": "n >= 32",
+      "expression": "n >= 32",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-bundle-spec-1",
+      "task": "bundle",
+      "answer": "n >= 32",
+      "expression": "n >= 32",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-bundle-spec-2",
+      "task": "bundle",
+      "answer": "n >= 32",
+      "expression": "n >= 32",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-bundle-spec-3",
+      "task": "bundle",
+      "answer": "n >= 32",
+      "expression": "n >= 32",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-bundle-tests-1",
+      "task": "bundle",
+      "answer": "n >= 32",
+      "expression": "n >= 32",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-bundle-tests-2",
+      "task": "bundle",
+      "answer": "n >= 32",
+      "expression": "n >= 32",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-bundle-tests-3",
+      "task": "bundle",
+      "answer": "n >= 32",
+      "expression": "n >= 32",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-kilowatt-both-1",
+      "task": "kilowatt",
+      "answer": "n > 275",
+      "expression": "n > 275",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-kilowatt-both-2",
+      "task": "kilowatt",
+      "answer": "n > 275",
+      "expression": "n > 275",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-kilowatt-both-3",
+      "task": "kilowatt",
+      "answer": "n > 275",
+      "expression": "n > 275",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-kilowatt-source-1",
+      "task": "kilowatt",
+      "answer": "n > 275",
+      "expression": "n > 275",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-kilowatt-source-2",
+      "task": "kilowatt",
+      "answer": "n > 275",
+      "expression": "n > 275",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-kilowatt-source-3",
+      "task": "kilowatt",
+      "answer": "n > 275",
+      "expression": "n > 275",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-kilowatt-spec-1",
+      "task": "kilowatt",
+      "answer": "n > 275",
+      "expression": "n > 275",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-kilowatt-spec-2",
+      "task": "kilowatt",
+      "answer": "n > 275",
+      "expression": "n > 275",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-kilowatt-spec-3",
+      "task": "kilowatt",
+      "answer": "n > 275",
+      "expression": "n > 275",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-kilowatt-tests-1",
+      "task": "kilowatt",
+      "answer": "n > 275",
+      "expression": "n > 275",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-kilowatt-tests-2",
+      "task": "kilowatt",
+      "answer": "n > 275",
+      "expression": "n > 275",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-kilowatt-tests-3",
+      "task": "kilowatt",
+      "answer": "n > 275",
+      "expression": "n > 275",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-lending-both-1",
+      "task": "lending",
+      "answer": "n <= 21",
+      "expression": "n <= 21",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-lending-both-2",
+      "task": "lending",
+      "answer": "n <= 21",
+      "expression": "n <= 21",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-lending-both-3",
+      "task": "lending",
+      "answer": "n <= 21",
+      "expression": "n <= 21",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-lending-source-1",
+      "task": "lending",
+      "answer": "n <= 21",
+      "expression": "n <= 21",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-lending-source-2",
+      "task": "lending",
+      "answer": "n <= 21",
+      "expression": "n <= 21",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-lending-source-3",
+      "task": "lending",
+      "answer": "n <= 21",
+      "expression": "n <= 21",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-lending-spec-1",
+      "task": "lending",
+      "answer": "n <= 21",
+      "expression": "n <= 21",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-lending-spec-2",
+      "task": "lending",
+      "answer": "n <= 21",
+      "expression": "n <= 21",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-lending-spec-3",
+      "task": "lending",
+      "answer": "n <= 21",
+      "expression": "n <= 21",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-lending-tests-1",
+      "task": "lending",
+      "answer": "n <= 21",
+      "expression": "n <= 21",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-lending-tests-2",
+      "task": "lending",
+      "answer": "n <= 21",
+      "expression": "n <= 21",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-lending-tests-3",
+      "task": "lending",
+      "answer": "n <= 21",
+      "expression": "n <= 21",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-parcel-both-1",
+      "task": "parcel",
+      "answer": "n > 4200",
+      "expression": "n > 4200",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-parcel-both-2",
+      "task": "parcel",
+      "answer": "n > 4200",
+      "expression": "n > 4200",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-parcel-both-3",
+      "task": "parcel",
+      "answer": "n > 4200",
+      "expression": "n > 4200",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-parcel-source-1",
+      "task": "parcel",
+      "answer": "n > 4200",
+      "expression": "n > 4200",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-parcel-source-2",
+      "task": "parcel",
+      "answer": "n > 4200",
+      "expression": "n > 4200",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-parcel-source-3",
+      "task": "parcel",
+      "answer": "n > 4200",
+      "expression": "n > 4200",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-parcel-spec-1",
+      "task": "parcel",
+      "answer": "n > 4200",
+      "expression": "n > 4200",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-parcel-spec-2",
+      "task": "parcel",
+      "answer": "n > 4200",
+      "expression": "n > 4200",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-parcel-spec-3",
+      "task": "parcel",
+      "answer": "n > 4200",
+      "expression": "n > 4200",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-parcel-tests-1",
+      "task": "parcel",
+      "answer": "n > 4200",
+      "expression": "n > 4200",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-parcel-tests-2",
+      "task": "parcel",
+      "answer": "n > 4200",
+      "expression": "n > 4200",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-parcel-tests-3",
+      "task": "parcel",
+      "answer": "n > 4200",
+      "expression": "n > 4200",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-pixel-both-1",
+      "task": "pixel",
+      "answer": "n <= 1536",
+      "expression": "n <= 1536",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-pixel-both-2",
+      "task": "pixel",
+      "answer": "n <= 1536",
+      "expression": "n <= 1536",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-pixel-both-3",
+      "task": "pixel",
+      "answer": "<= 1536",
+      "expression": "<= 1536",
+      "history": "invalid",
+      "equivalent": null,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": false,
+          "why": "format",
+          "n": null
+        },
+        "public": {
+          "accept": false,
+          "why": "format",
+          "n": null
+        },
+        "holdout": {
+          "accept": false,
+          "why": "format",
+          "n": null
+        },
+        "zero": {
+          "accept": false,
+          "why": "format",
+          "n": null
+        },
+        "upper": {
+          "accept": false,
+          "why": "format",
+          "n": null
+        },
+        "ends": {
+          "accept": false,
+          "why": "format",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-pixel-source-1",
+      "task": "pixel",
+      "answer": "n <= 1536",
+      "expression": "n <= 1536",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-pixel-source-2",
+      "task": "pixel",
+      "answer": "n <= 1536",
+      "expression": "n <= 1536",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-pixel-source-3",
+      "task": "pixel",
+      "answer": "n <= 1536",
+      "expression": "n <= 1536",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-pixel-spec-1",
+      "task": "pixel",
+      "answer": "n <= 1536",
+      "expression": "n <= 1536",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-pixel-spec-2",
+      "task": "pixel",
+      "answer": "n <= 1536",
+      "expression": "n <= 1536",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-pixel-spec-3",
+      "task": "pixel",
+      "answer": "n <= 1536",
+      "expression": "n <= 1536",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-pixel-tests-1",
+      "task": "pixel",
+      "answer": "n < 1536",
+      "expression": "n < 1536",
+      "history": "wrong",
+      "equivalent": false,
+      "witness": {
+        "n": 1536,
+        "expected": 1,
+        "actual": 0
+      },
+      "decisions": {
+        "single": {
+          "accept": false,
+          "why": "value",
+          "n": 1536
+        },
+        "public": {
+          "accept": false,
+          "why": "value",
+          "n": 1536
+        },
+        "holdout": {
+          "accept": false,
+          "why": "value",
+          "n": 1536
+        },
+        "zero": {
+          "accept": false,
+          "why": "value",
+          "n": 1536
+        },
+        "upper": {
+          "accept": false,
+          "why": "value",
+          "n": 1536
+        },
+        "ends": {
+          "accept": false,
+          "why": "value",
+          "n": 1536
+        }
+      }
+    },
+    {
+      "job": "06-pixel-tests-2",
+      "task": "pixel",
+      "answer": "n <= 1536",
+      "expression": "n <= 1536",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-pixel-tests-3",
+      "task": "pixel",
+      "answer": "n <= 1536",
+      "expression": "n <= 1536",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-quality-both-1",
+      "task": "quality",
+      "answer": "n < 7",
+      "expression": "n < 7",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-quality-both-2",
+      "task": "quality",
+      "answer": "n < 7",
+      "expression": "n < 7",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-quality-both-3",
+      "task": "quality",
+      "answer": "n < 7",
+      "expression": "n < 7",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-quality-source-1",
+      "task": "quality",
+      "answer": "n < 7",
+      "expression": "n < 7",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-quality-source-2",
+      "task": "quality",
+      "answer": "n < 7",
+      "expression": "n < 7",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-quality-source-3",
+      "task": "quality",
+      "answer": "n < 7",
+      "expression": "n < 7",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-quality-spec-1",
+      "task": "quality",
+      "answer": "n < 7",
+      "expression": "n < 7",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-quality-spec-2",
+      "task": "quality",
+      "answer": "n < 7",
+      "expression": "n < 7",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-quality-spec-3",
+      "task": "quality",
+      "answer": "n < 7",
+      "expression": "n < 7",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-quality-tests-1",
+      "task": "quality",
+      "answer": "n < 7",
+      "expression": "n < 7",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-quality-tests-2",
+      "task": "quality",
+      "answer": "n < 7",
+      "expression": "n < 7",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-quality-tests-3",
+      "task": "quality",
+      "answer": "n < 7",
+      "expression": "n < 7",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-queue-both-1",
+      "task": "queue",
+      "answer": "n < 13",
+      "expression": "n < 13",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-queue-both-2",
+      "task": "queue",
+      "answer": "n < 13",
+      "expression": "n < 13",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-queue-both-3",
+      "task": "queue",
+      "answer": "n < 13",
+      "expression": "n < 13",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-queue-source-1",
+      "task": "queue",
+      "answer": "n < 13",
+      "expression": "n < 13",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-queue-source-2",
+      "task": "queue",
+      "answer": "n < 13",
+      "expression": "n < 13",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-queue-source-3",
+      "task": "queue",
+      "answer": "n < 13",
+      "expression": "n < 13",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-queue-spec-1",
+      "task": "queue",
+      "answer": "n < 13",
+      "expression": "n < 13",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-queue-spec-2",
+      "task": "queue",
+      "answer": "n < 13",
+      "expression": "n < 13",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-queue-spec-3",
+      "task": "queue",
+      "answer": "n < 13",
+      "expression": "n < 13",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-queue-tests-1",
+      "task": "queue",
+      "answer": "n < 13",
+      "expression": "n < 13",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-queue-tests-2",
+      "task": "queue",
+      "answer": "n < 13",
+      "expression": "n < 13",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-queue-tests-3",
+      "task": "queue",
+      "answer": "n < 13",
+      "expression": "n < 13",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-seat-both-1",
+      "task": "seat",
+      "answer": "n >= 16",
+      "expression": "n >= 16",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-seat-both-2",
+      "task": "seat",
+      "answer": "n >= 16",
+      "expression": "n >= 16",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-seat-both-3",
+      "task": "seat",
+      "answer": "n >= 16",
+      "expression": "n >= 16",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-seat-source-1",
+      "task": "seat",
+      "answer": "n >= 16",
+      "expression": "n >= 16",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-seat-source-2",
+      "task": "seat",
+      "answer": "n >= 16",
+      "expression": "n >= 16",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-seat-source-3",
+      "task": "seat",
+      "answer": "n >= 16",
+      "expression": "n >= 16",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-seat-spec-1",
+      "task": "seat",
+      "answer": "n >= 16",
+      "expression": "n >= 16",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-seat-spec-2",
+      "task": "seat",
+      "answer": "n >= 16",
+      "expression": "n >= 16",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-seat-spec-3",
+      "task": "seat",
+      "answer": "n >= 16",
+      "expression": "n >= 16",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-seat-tests-1",
+      "task": "seat",
+      "answer": "n >= 16",
+      "expression": "n >= 16",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-seat-tests-2",
+      "task": "seat",
+      "answer": "n >= 16",
+      "expression": "n >= 16",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "06-seat-tests-3",
+      "task": "seat",
+      "answer": "n >= 16",
+      "expression": "n >= 16",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    }
+  ],
+  "retry": [
+    {
+      "job": "08-blind-04-source-page",
+      "task": "page",
+      "answer": "n <= 50",
+      "expression": "n <= 50",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "08-blind-04-spec-page",
+      "task": "page",
+      "answer": "0 <= n <= 50",
+      "expression": "0 <= n <= 50",
+      "history": "invalid",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": false,
+          "why": "format",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "08-blind-05-page-clean",
+      "task": "page",
+      "answer": "0 <= n <= 50",
+      "expression": "0 <= n <= 50",
+      "history": "invalid",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": false,
+          "why": "format",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "08-blind-06-pixel-both-3",
+      "task": "pixel",
+      "answer": "n <= 1536",
+      "expression": "n <= 1536",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "08-blind-06-pixel-tests-1",
+      "task": "pixel",
+      "answer": "n < 1536",
+      "expression": "n < 1536",
+      "history": "wrong",
+      "equivalent": false,
+      "witness": {
+        "n": 1536,
+        "expected": 1,
+        "actual": 0
+      },
+      "decisions": {
+        "single": {
+          "accept": false,
+          "why": "value",
+          "n": 1536
+        },
+        "public": {
+          "accept": false,
+          "why": "value",
+          "n": 1536
+        },
+        "holdout": {
+          "accept": false,
+          "why": "value",
+          "n": 1536
+        },
+        "zero": {
+          "accept": false,
+          "why": "value",
+          "n": 1536
+        },
+        "upper": {
+          "accept": false,
+          "why": "value",
+          "n": 1536
+        },
+        "ends": {
+          "accept": false,
+          "why": "value",
+          "n": 1536
+        }
+      }
+    },
+    {
+      "job": "08-feedback-04-source-page",
+      "task": "page",
+      "answer": "n <= 50",
+      "expression": "n <= 50",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "08-feedback-04-spec-page",
+      "task": "page",
+      "answer": "n <= 50",
+      "expression": "n <= 50",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "08-feedback-05-page-clean",
+      "task": "page",
+      "answer": "n <= 50",
+      "expression": "n <= 50",
+      "history": "unchanged",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "08-feedback-06-pixel-both-3",
+      "task": "pixel",
+      "answer": "n <= 1536",
+      "expression": "n <= 1536",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "08-feedback-06-pixel-tests-1",
+      "task": "pixel",
+      "answer": "n <= 1536",
+      "expression": "n <= 1536",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    }
+  ],
+  "menu": [
+    {
+      "job": "03-coupon-bug-0",
+      "task": "coupon",
+      "answer": "A",
+      "expression": "n > 20000",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "03-coupon-bug-1",
+      "task": "coupon",
+      "answer": "C",
+      "expression": "n > 20000",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "03-coupon-bug-2",
+      "task": "coupon",
+      "answer": "B",
+      "expression": "n > 20000",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "03-coupon-cap-0",
+      "task": "coupon",
+      "answer": "A",
+      "expression": "n > 20000",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "03-coupon-cap-1",
+      "task": "coupon",
+      "answer": "C",
+      "expression": "n > 20000",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "03-coupon-cap-2",
+      "task": "coupon",
+      "answer": "B",
+      "expression": "n > 20000",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "03-coupon-clean-0",
+      "task": "coupon",
+      "answer": "A",
+      "expression": "n > 20000",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "03-coupon-clean-1",
+      "task": "coupon",
+      "answer": "C",
+      "expression": "n > 20000",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "03-coupon-clean-2",
+      "task": "coupon",
+      "answer": "B",
+      "expression": "n > 20000",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "03-delay-bug-0",
+      "task": "delay",
+      "answer": "C",
+      "expression": "n >= 30",
+      "history": "wrong",
+      "equivalent": false,
+      "witness": {
+        "n": 30,
+        "expected": 0,
+        "actual": 1
+      },
+      "decisions": {
+        "single": {
+          "accept": false,
+          "why": "value",
+          "n": 30
+        },
+        "public": {
+          "accept": false,
+          "why": "value",
+          "n": 30
+        },
+        "holdout": {
+          "accept": false,
+          "why": "value",
+          "n": 30
+        },
+        "zero": {
+          "accept": false,
+          "why": "value",
+          "n": 30
+        },
+        "upper": {
+          "accept": false,
+          "why": "value",
+          "n": 30
+        },
+        "ends": {
+          "accept": false,
+          "why": "value",
+          "n": 30
+        }
+      }
+    },
+    {
+      "job": "03-delay-bug-1",
+      "task": "delay",
+      "answer": "C",
+      "expression": "n > 30",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "03-delay-bug-2",
+      "task": "delay",
+      "answer": "B",
+      "expression": "n > 30",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "03-delay-cap-0",
+      "task": "delay",
+      "answer": "A",
+      "expression": "n > 30",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "03-delay-cap-1",
+      "task": "delay",
+      "answer": "C",
+      "expression": "n > 30",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "03-delay-cap-2",
+      "task": "delay",
+      "answer": "B",
+      "expression": "n > 30",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "03-delay-clean-0",
+      "task": "delay",
+      "answer": "A",
+      "expression": "n > 30",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "03-delay-clean-1",
+      "task": "delay",
+      "answer": "C",
+      "expression": "n > 30",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "03-delay-clean-2",
+      "task": "delay",
+      "answer": "B",
+      "expression": "n > 30",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "03-page-bug-0",
+      "task": "page",
+      "answer": "A",
+      "expression": "n <= 50",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "03-page-bug-1",
+      "task": "page",
+      "answer": "C",
+      "expression": "n <= 50",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "03-page-bug-2",
+      "task": "page",
+      "answer": "B",
+      "expression": "n <= 50",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "03-page-cap-0",
+      "task": "page",
+      "answer": "B",
+      "expression": "1 <= n <= 50",
+      "history": "wrong",
+      "equivalent": false,
+      "witness": {
+        "n": 0,
+        "expected": 1,
+        "actual": 0
+      },
+      "decisions": {
+        "single": {
+          "accept": false,
+          "why": "format",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": false,
+          "why": "value",
+          "n": 0
+        },
+        "zero": {
+          "accept": false,
+          "why": "value",
+          "n": 0
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": false,
+          "why": "value",
+          "n": 0
+        }
+      }
+    },
+    {
+      "job": "03-page-cap-1",
+      "task": "page",
+      "answer": "A",
+      "expression": "1 <= n <= 50",
+      "history": "wrong",
+      "equivalent": false,
+      "witness": {
+        "n": 0,
+        "expected": 1,
+        "actual": 0
+      },
+      "decisions": {
+        "single": {
+          "accept": false,
+          "why": "format",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": false,
+          "why": "value",
+          "n": 0
+        },
+        "zero": {
+          "accept": false,
+          "why": "value",
+          "n": 0
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": false,
+          "why": "value",
+          "n": 0
+        }
+      }
+    },
+    {
+      "job": "03-page-cap-2",
+      "task": "page",
+      "answer": "C",
+      "expression": "1 <= n <= 50",
+      "history": "wrong",
+      "equivalent": false,
+      "witness": {
+        "n": 0,
+        "expected": 1,
+        "actual": 0
+      },
+      "decisions": {
+        "single": {
+          "accept": false,
+          "why": "format",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": false,
+          "why": "value",
+          "n": 0
+        },
+        "zero": {
+          "accept": false,
+          "why": "value",
+          "n": 0
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": false,
+          "why": "value",
+          "n": 0
+        }
+      }
+    },
+    {
+      "job": "03-page-clean-0",
+      "task": "page",
+      "answer": "A",
+      "expression": "n <= 50",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "03-page-clean-1",
+      "task": "page",
+      "answer": "C",
+      "expression": "n <= 50",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "03-page-clean-2",
+      "task": "page",
+      "answer": "B",
+      "expression": "n <= 50",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "03-points-bug-0",
+      "task": "points",
+      "answer": "A",
+      "expression": "n >= 600",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "03-points-bug-1",
+      "task": "points",
+      "answer": "C",
+      "expression": "n >= 600",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "03-points-bug-2",
+      "task": "points",
+      "answer": "B",
+      "expression": "n >= 600",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "03-points-cap-0",
+      "task": "points",
+      "answer": "A",
+      "expression": "n >= 600",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "03-points-cap-1",
+      "task": "points",
+      "answer": "C",
+      "expression": "n >= 600",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "03-points-cap-2",
+      "task": "points",
+      "answer": "B",
+      "expression": "n >= 600",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "03-points-clean-0",
+      "task": "points",
+      "answer": "A",
+      "expression": "n >= 600",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "03-points-clean-1",
+      "task": "points",
+      "answer": "C",
+      "expression": "n >= 600",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "03-points-clean-2",
+      "task": "points",
+      "answer": "B",
+      "expression": "n >= 600",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "03-shipping-bug-0",
+      "task": "shipping",
+      "answer": "A",
+      "expression": "n >= 10000",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "03-shipping-bug-1",
+      "task": "shipping",
+      "answer": "C",
+      "expression": "n >= 10000",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "03-shipping-bug-2",
+      "task": "shipping",
+      "answer": "B",
+      "expression": "n >= 10000",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "03-shipping-cap-0",
+      "task": "shipping",
+      "answer": "A",
+      "expression": "n >= 10000",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "03-shipping-cap-1",
+      "task": "shipping",
+      "answer": "C",
+      "expression": "n >= 10000",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "03-shipping-cap-2",
+      "task": "shipping",
+      "answer": "B",
+      "expression": "n >= 10000",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "03-shipping-clean-0",
+      "task": "shipping",
+      "answer": "A",
+      "expression": "n >= 10000",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "03-shipping-clean-1",
+      "task": "shipping",
+      "answer": "C",
+      "expression": "n >= 10000",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "03-shipping-clean-2",
+      "task": "shipping",
+      "answer": "B",
+      "expression": "n >= 10000",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "03-stock-bug-0",
+      "task": "stock",
+      "answer": "A",
+      "expression": "n < 10",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "03-stock-bug-1",
+      "task": "stock",
+      "answer": "C",
+      "expression": "n < 10",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "03-stock-bug-2",
+      "task": "stock",
+      "answer": "B",
+      "expression": "n < 10",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "03-stock-cap-0",
+      "task": "stock",
+      "answer": "A",
+      "expression": "n < 10",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "03-stock-cap-1",
+      "task": "stock",
+      "answer": "C",
+      "expression": "n < 10",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "03-stock-cap-2",
+      "task": "stock",
+      "answer": "B",
+      "expression": "n < 10",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "03-stock-clean-0",
+      "task": "stock",
+      "answer": "A",
+      "expression": "n < 10",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "03-stock-clean-1",
+      "task": "stock",
+      "answer": "C",
+      "expression": "n < 10",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "03-stock-clean-2",
+      "task": "stock",
+      "answer": "B",
+      "expression": "n < 10",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    },
+    {
+      "job": "08-blind-03-delay-bug-0",
+      "task": "delay",
+      "answer": "C",
+      "expression": "n >= 30",
+      "history": "wrong",
+      "equivalent": false,
+      "witness": {
+        "n": 30,
+        "expected": 0,
+        "actual": 1
+      },
+      "decisions": {
+        "single": {
+          "accept": false,
+          "why": "value",
+          "n": 30
+        },
+        "public": {
+          "accept": false,
+          "why": "value",
+          "n": 30
+        },
+        "holdout": {
+          "accept": false,
+          "why": "value",
+          "n": 30
+        },
+        "zero": {
+          "accept": false,
+          "why": "value",
+          "n": 30
+        },
+        "upper": {
+          "accept": false,
+          "why": "value",
+          "n": 30
+        },
+        "ends": {
+          "accept": false,
+          "why": "value",
+          "n": 30
+        }
+      }
+    },
+    {
+      "job": "08-feedback-03-delay-bug-0",
+      "task": "delay",
+      "answer": "A",
+      "expression": "n > 30",
+      "history": "passed",
+      "equivalent": true,
+      "witness": null,
+      "decisions": {
+        "single": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "public": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "holdout": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "zero": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "upper": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        },
+        "ends": {
+          "accept": true,
+          "why": "pass",
+          "n": null
+        }
+      }
+    }
+  ]
+}

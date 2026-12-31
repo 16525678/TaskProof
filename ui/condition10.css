@@ -1,0 +1,17 @@
+/* Server-backed condition queue. All new UI is optional on historic receipts. */
+.intake10{display:grid;grid-template-columns:auto minmax(190px,1fr) minmax(140px,.56fr) auto;align-items:center;gap:16px 26px;margin-bottom:18px;padding:16px 22px;background:linear-gradient(119deg,var(--aura),transparent 60%),var(--paper);position:relative;z-index:1}
+.intake10>*{min-width:0}.origin10{display:grid;gap:5px}.origin10>div{display:flex;gap:10px;align-items:center}.origin10 strong{font-size:15px}
+.spark10{width:10px;height:10px;display:inline-block;transform:rotate(45deg);border-radius:2px;background:linear-gradient(130deg,var(--cool),var(--accent));box-shadow:0 0 12px var(--accent)}
+.pick10{display:grid;gap:6px;font-size:12px;color:var(--secondary);font-weight:500}.pick10 select{width:100%;min-width:0;text-overflow:ellipsis}
+#recordRaw{font:600 14px/1.7 var(--mono);overflow-wrap:anywhere;color:var(--accent)}
+#recordNew{color:var(--accent);background:var(--tint);border-color:var(--strong)}
+#recordNew[aria-busy=true]{cursor:wait}.recordIssue:not([hidden]),.witness10{display:flex;gap:8px 16px;align-items:center;flex-wrap:wrap;padding:10px 14px;border-radius:12px;color:var(--bad);background:var(--badbg);font-size:13px;grid-column:1/-1}
+.suggest10{padding:5px 11px;min-height:32px;height:auto;font-size:12px;margin-left:auto}
+.path10{display:flex;gap:6px 12px;align-items:center;flex-wrap:wrap;margin:0 0 18px;font-size:13px;color:var(--secondary);overflow-wrap:anywhere}
+.path10 code{font:600 13px var(--mono);color:var(--accent);background:var(--tint);padding:5px 8px;border-radius:7px;white-space:pre-wrap}
+.gate10{display:grid;gap:10px;background:var(--well);padding:16px;border:1px solid var(--line);border-radius:14px;margin:18px 0;font-size:13px}
+.gate10 :is(.section-head,.hint,h3){margin:0}.pts10{display:flex;gap:8px;flex-wrap:wrap}
+.pts10 span{border-radius:7px;font:600 13px var(--mono);padding:6px 8px}.ok10{background:var(--okbg);color:var(--ok)}.err10{background:var(--badbg);color:var(--bad)}
+#detail{scroll-margin-top:112px}.presets{flex-wrap:wrap}.presets button{white-space:nowrap}
+@media(max-width:920px){.intake10{grid-template-columns:minmax(150px,.7fr) minmax(180px,1fr);gap:16px;padding:16px}.intake10 #recordNew{justify-self:end}}
+@media(max-width:570px){.intake10{grid-template-columns:1fr;gap:11px}.origin10{display:flex;gap:5px 12px;align-items:center;flex-wrap:wrap}.intake10 #recordNew{width:100%}.pick10:has(code){display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}.path10 code{font-size:12px}.gate10{padding:12px}.suggest10{margin-left:0}.gate10 .section-head{flex-wrap:wrap;gap:6px}}

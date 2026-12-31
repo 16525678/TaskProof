@@ -1,0 +1,123 @@
+{
+  "stage": "v0.8 follow-up",
+  "prior": "ee5a2efcda1b08524c162bdb93c4ef575847005518595bdd684f0a5b284ac021",
+  "provider": "deepseek-flash",
+  "n": 8,
+  "criterion": "public failure or invalid output only; no feedback from hidden grading or human rejection",
+  "budget": "one new response per arm per item; alternating arm order; no subsequent calls",
+  "selection": "conditional on published failures; do not report as first-attempt success",
+  "inputs": [
+    {
+      "id": "03-delay-bug-0",
+      "reason": "public",
+      "feedback": "公开复测失败，以下各行是输入、期望、实际：[[30,0,1]]。重选一个选项，只返回字母。",
+      "limit": 6,
+      "order": [
+        "blind",
+        "feedback"
+      ],
+      "messages": {
+        "blind": "e78af3010a2cc56103181d3d0302dfff557cfcefc1a9acee04d78fffe144ead6",
+        "feedback": "1a694d373a7a204b800a095e6a27d7c594b7365be858fffa80d471b142a0de39"
+      }
+    },
+    {
+      "id": "04-source-page",
+      "reason": "format",
+      "feedback": "只输出形如 n 比较符 整数 的单个比较条件，比较符两边各有一个空格。不接受连比、代码围栏或省略 n。",
+      "limit": 24,
+      "order": [
+        "feedback",
+        "blind"
+      ],
+      "messages": {
+        "blind": "00809892a4c7febf12f652a4f282604a8289643465569acd702be25ee129ee8e",
+        "feedback": "a0298bb0cdddd81d93a2aee18a49d8d4cc6a3506ec610922264692e9589ae298"
+      }
+    },
+    {
+      "id": "04-spec-page",
+      "reason": "format",
+      "feedback": "只输出形如 n 比较符 整数 的单个比较条件，比较符两边各有一个空格。不接受连比、代码围栏或省略 n。",
+      "limit": 24,
+      "order": [
+        "blind",
+        "feedback"
+      ],
+      "messages": {
+        "blind": "33dfefff177d5ccb658fa3ff71f1ec6686a2152facd5dd2630a6f7ddd764df2d",
+        "feedback": "e9c7d5b9a2ac24ccf8bec454fa447ac9bb1940024d21c116d8b3d23e57ef861f"
+      }
+    },
+    {
+      "id": "05-page-clean",
+      "reason": "format",
+      "feedback": "只输出形如 n 比较符 整数 的单个比较条件，比较符两边各有一个空格。不接受连比、代码围栏或省略 n。",
+      "limit": 24,
+      "order": [
+        "feedback",
+        "blind"
+      ],
+      "messages": {
+        "blind": "05fa60b059e9cbc6932c3775d36593faec3b7b850a27f27b0a7e460528296978",
+        "feedback": "4db980452e02a34f55f0c09e4beda114b6dc4aacfb950488de24060d03a9b673"
+      }
+    },
+    {
+      "id": "06-pixel-tests-1",
+      "reason": "public",
+      "feedback": "只输出形如 n 比较符 整数 的单个比较条件，比较符两边各有一个空格。不接受连比、代码围栏或省略 n。\n公开复测失败，以下各行是输入、期望、实际：[[1536,1,0]]",
+      "limit": 24,
+      "order": [
+        "blind",
+        "feedback"
+      ],
+      "messages": {
+        "blind": "2b192c6e5c8f2f912be38a44da3cd23a0b521b590cae3660d4d5d533907596bd",
+        "feedback": "a13a77592766abf79c13a64a55d3e3f10e43086a5585634dbe5334fcb8ba4e15"
+      }
+    },
+    {
+      "id": "06-pixel-both-3",
+      "reason": "format",
+      "feedback": "只输出形如 n 比较符 整数 的单个比较条件，比较符两边各有一个空格。不接受连比、代码围栏或省略 n。",
+      "limit": 24,
+      "order": [
+        "feedback",
+        "blind"
+      ],
+      "messages": {
+        "blind": "7b7caa1cbe38e0d6d114a09c68105cf591ac16ebfc123c9bb5c677f5c9860f3d",
+        "feedback": "82e2ff9c684c6b6e487c601ea438dfd66fc8fc6b5a6779e62e39dadf431bbe2e"
+      }
+    },
+    {
+      "id": "07-sheet-2",
+      "reason": "format",
+      "feedback": "格式检查失败。只返回一个符合指定格式的表达式；不允许解释、多行、标点分隔或代码框。一个双引号括起来的字符串，其中只有 0 到 4 个英文单引号。",
+      "limit": 40,
+      "order": [
+        "blind",
+        "feedback"
+      ],
+      "messages": {
+        "blind": "71d68766a063fb5c6a2503b7382e7a52ca4777c006ca237eb7be412147c7fb28",
+        "feedback": "dc062f643fcf46f4c7d1d06ec6d15bff57c318aae3464e8b684618f3bb63e5e6"
+      }
+    },
+    {
+      "id": "07-sheet-3",
+      "reason": "format",
+      "feedback": "格式检查失败。只返回一个符合指定格式的表达式；不允许解释、多行、标点分隔或代码框。一个双引号括起来的字符串，其中只有 0 到 4 个英文单引号。",
+      "limit": 40,
+      "order": [
+        "feedback",
+        "blind"
+      ],
+      "messages": {
+        "blind": "71d68766a063fb5c6a2503b7382e7a52ca4777c006ca237eb7be412147c7fb28",
+        "feedback": "f8ff40e0e34866db900f1b00002672d2afd6c6bc8642f928d9c8e861ad410f5b"
+      }
+    }
+  ]
+}

@@ -1,0 +1,482 @@
+{
+  "format": "TaskProof/studio-1",
+  "events": [
+    {
+      "at": "2026-12-24T00:57:17.133696+00:00",
+      "job": "5715f6cf05d14ac8b46048401a239351",
+      "kind": "start",
+      "payload": {
+        "arm": "deepseek-flash",
+        "first": 3,
+        "mode": "recorded",
+        "policy": "feedback",
+        "task": "clock"
+      },
+      "prior": null,
+      "rev": 1,
+      "sha256": "1295c51e9ba549b5d987013aea68f500f3110f088421d888b9167486627ce30a",
+      "state": {
+        "before": {
+          "cases": [
+            {
+              "actual": 0.0,
+              "expected": 0.0,
+              "input": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "ok": true
+            },
+            {
+              "actual": 0.5,
+              "expected": 0.5,
+              "input": [
+                12,
+                0,
+                0,
+                0
+              ],
+              "ok": true
+            },
+            {
+              "actual": 0.005798611111111111,
+              "expected": 1.736111111111111e-05,
+              "input": [
+                0,
+                0,
+                1,
+                500000
+              ],
+              "ok": false
+            },
+            {
+              "actual": 0.06539351851851852,
+              "expected": 0.06250289351851852,
+              "input": [
+                1,
+                30,
+                0,
+                250000
+              ],
+              "ok": false
+            },
+            {
+              "actual": 1.0080902777777778,
+              "expected": 0.9999965277777777,
+              "input": [
+                23,
+                59,
+                59,
+                700000
+              ],
+              "ok": false
+            }
+          ],
+          "passed": 2
+        },
+        "broken": "value.microsecond / 10**3",
+        "config": {
+          "arm": "deepseek-flash",
+          "first": 3,
+          "mode": "recorded",
+          "policy": "feedback",
+          "task": "clock"
+        },
+        "goal": "将一天内的时间写成天数的小数。加总秒数时，先将 microsecond 换成秒。",
+        "source_code": "def time_to_days(value):\n    \"\"\"Convert a time value to fractions of day\"\"\"\n    return (\n        (value.hour * 3600)\n        + (value.minute * 60)\n        + value.second\n        + value.microsecond / 10**3\n        ) / SECS_PER_DAY\n",
+        "status": "ready",
+        "steps": [],
+        "title": "时间转日比例"
+      }
+    },
+    {
+      "at": "2026-12-24T00:57:18.311744+00:00",
+      "job": "5715f6cf05d14ac8b46048401a239351",
+      "kind": "draft",
+      "payload": {
+        "answer": {
+          "input_tokens": 209,
+          "ms": 1265,
+          "output_tokens": 9,
+          "reason": "stop",
+          "text": "value.microsecond / 10**6"
+        },
+        "meta": {
+          "at": "2026-12-24T00:51:05.640621+00:00",
+          "body": "c9c9f9594aa1b0eb039c0381a435ca3b1ce33afcc83186d9b1799cb92613c4a4",
+          "http_status": 200,
+          "model": "deepseek-flash",
+          "total_tokens": 218
+        },
+        "prompt": "0ba464f3dfb4a73119e66ede20c4ff10788056c7fdfaed0acb0ba92634c68cc0",
+        "source": "deepseek:recorded"
+      },
+      "prior": "1295c51e9ba549b5d987013aea68f500f3110f088421d888b9167486627ce30a",
+      "rev": 2,
+      "sha256": "14b816bb0b15c38c940d041410af8821c4b1818e061f32609d02edb890968045",
+      "state": {
+        "before": {
+          "cases": [
+            {
+              "actual": 0.0,
+              "expected": 0.0,
+              "input": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "ok": true
+            },
+            {
+              "actual": 0.5,
+              "expected": 0.5,
+              "input": [
+                12,
+                0,
+                0,
+                0
+              ],
+              "ok": true
+            },
+            {
+              "actual": 0.005798611111111111,
+              "expected": 1.736111111111111e-05,
+              "input": [
+                0,
+                0,
+                1,
+                500000
+              ],
+              "ok": false
+            },
+            {
+              "actual": 0.06539351851851852,
+              "expected": 0.06250289351851852,
+              "input": [
+                1,
+                30,
+                0,
+                250000
+              ],
+              "ok": false
+            },
+            {
+              "actual": 1.0080902777777778,
+              "expected": 0.9999965277777777,
+              "input": [
+                23,
+                59,
+                59,
+                700000
+              ],
+              "ok": false
+            }
+          ],
+          "passed": 2
+        },
+        "broken": "value.microsecond / 10**3",
+        "config": {
+          "arm": "deepseek-flash",
+          "first": 3,
+          "mode": "recorded",
+          "policy": "feedback",
+          "task": "clock"
+        },
+        "goal": "将一天内的时间写成天数的小数。加总秒数时，先将 microsecond 换成秒。",
+        "source_code": "def time_to_days(value):\n    \"\"\"Convert a time value to fractions of day\"\"\"\n    return (\n        (value.hour * 3600)\n        + (value.minute * 60)\n        + value.second\n        + value.microsecond / 10**3\n        ) / SECS_PER_DAY\n",
+        "status": "awaiting_approval",
+        "steps": [
+          {
+            "answer": {
+              "input_tokens": 209,
+              "ms": 1265,
+              "output_tokens": 9,
+              "reason": "stop",
+              "text": "value.microsecond / 10**6"
+            },
+            "decision": null,
+            "feedback": [],
+            "meta": {
+              "at": "2026-12-24T00:51:05.640621+00:00",
+              "body": "c9c9f9594aa1b0eb039c0381a435ca3b1ce33afcc83186d9b1799cb92613c4a4",
+              "http_status": 200,
+              "model": "deepseek-flash",
+              "total_tokens": 218
+            },
+            "prompt": "0ba464f3dfb4a73119e66ede20c4ff10788056c7fdfaed0acb0ba92634c68cc0",
+            "proposal": {
+              "before_sha256": "a9c4d4d43f3e0071e631c140dfe53f3919aa886f0f15a602160ba410d984afbd",
+              "candidate_sha256": "51e6010700a5530e2d2ec8781830b76f8b1d2eea23620796afaed236eb7e2553",
+              "diff": "--- a/subject.py\n+++ b/subject.py\n@@ -4,5 +4,5 @@\n         (value.hour * 3600)\n         + (value.minute * 60)\n         + value.second\n-        + value.microsecond / 10**3\n+        + value.microsecond / 10**6\n         ) / SECS_PER_DAY\n",
+              "patch_sha256": "acf0b03f1432a7de76ab2c5f36f5498e5044923c5e7953a49c8926a22fd62a24",
+              "replacement": "value.microsecond / 10**6",
+              "task": "clock"
+            },
+            "repeat": 3,
+            "result": {
+              "grid": null,
+              "holdout": null,
+              "public": null,
+              "status": "awaiting_approval"
+            },
+            "source": "deepseek:recorded",
+            "task": "clock"
+          }
+        ],
+        "title": "时间转日比例"
+      }
+    },
+    {
+      "at": "2026-12-24T00:57:22.227021+00:00",
+      "job": "5715f6cf05d14ac8b46048401a239351",
+      "kind": "decision",
+      "payload": {
+        "approve": true,
+        "patch_sha256": "acf0b03f1432a7de76ab2c5f36f5498e5044923c5e7953a49c8926a22fd62a24"
+      },
+      "prior": "14b816bb0b15c38c940d041410af8821c4b1818e061f32609d02edb890968045",
+      "rev": 3,
+      "sha256": "e7ea8039f42c1456f41d1e48537eb4fd7376a2caa341eb2051a38d67cfb67100",
+      "state": {
+        "before": {
+          "cases": [
+            {
+              "actual": 0.0,
+              "expected": 0.0,
+              "input": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "ok": true
+            },
+            {
+              "actual": 0.5,
+              "expected": 0.5,
+              "input": [
+                12,
+                0,
+                0,
+                0
+              ],
+              "ok": true
+            },
+            {
+              "actual": 0.005798611111111111,
+              "expected": 1.736111111111111e-05,
+              "input": [
+                0,
+                0,
+                1,
+                500000
+              ],
+              "ok": false
+            },
+            {
+              "actual": 0.06539351851851852,
+              "expected": 0.06250289351851852,
+              "input": [
+                1,
+                30,
+                0,
+                250000
+              ],
+              "ok": false
+            },
+            {
+              "actual": 1.0080902777777778,
+              "expected": 0.9999965277777777,
+              "input": [
+                23,
+                59,
+                59,
+                700000
+              ],
+              "ok": false
+            }
+          ],
+          "passed": 2
+        },
+        "broken": "value.microsecond / 10**3",
+        "config": {
+          "arm": "deepseek-flash",
+          "first": 3,
+          "mode": "recorded",
+          "policy": "feedback",
+          "task": "clock"
+        },
+        "goal": "将一天内的时间写成天数的小数。加总秒数时，先将 microsecond 换成秒。",
+        "source_code": "def time_to_days(value):\n    \"\"\"Convert a time value to fractions of day\"\"\"\n    return (\n        (value.hour * 3600)\n        + (value.minute * 60)\n        + value.second\n        + value.microsecond / 10**3\n        ) / SECS_PER_DAY\n",
+        "status": "passed",
+        "steps": [
+          {
+            "answer": {
+              "input_tokens": 209,
+              "ms": 1265,
+              "output_tokens": 9,
+              "reason": "stop",
+              "text": "value.microsecond / 10**6"
+            },
+            "decision": "approve",
+            "feedback": [],
+            "meta": {
+              "at": "2026-12-24T00:51:05.640621+00:00",
+              "body": "c9c9f9594aa1b0eb039c0381a435ca3b1ce33afcc83186d9b1799cb92613c4a4",
+              "http_status": 200,
+              "model": "deepseek-flash",
+              "total_tokens": 218
+            },
+            "prompt": "0ba464f3dfb4a73119e66ede20c4ff10788056c7fdfaed0acb0ba92634c68cc0",
+            "proposal": {
+              "before_sha256": "a9c4d4d43f3e0071e631c140dfe53f3919aa886f0f15a602160ba410d984afbd",
+              "candidate_sha256": "51e6010700a5530e2d2ec8781830b76f8b1d2eea23620796afaed236eb7e2553",
+              "diff": "--- a/subject.py\n+++ b/subject.py\n@@ -4,5 +4,5 @@\n         (value.hour * 3600)\n         + (value.minute * 60)\n         + value.second\n-        + value.microsecond / 10**3\n+        + value.microsecond / 10**6\n         ) / SECS_PER_DAY\n",
+              "patch_sha256": "acf0b03f1432a7de76ab2c5f36f5498e5044923c5e7953a49c8926a22fd62a24",
+              "replacement": "value.microsecond / 10**6",
+              "task": "clock"
+            },
+            "repeat": 3,
+            "result": {
+              "grid": {
+                "counterexample": null,
+                "failed": 0,
+                "n": 480,
+                "output_sha256": "668b8c02370578ab6458cb34bd16c237b12145df99dfc5426360c6ed4c5632b7",
+                "reference_sha256": "668b8c02370578ab6458cb34bd16c237b12145df99dfc5426360c6ed4c5632b7"
+              },
+              "holdout": {
+                "cases": [
+                  {
+                    "actual": 0.5000000000115741,
+                    "expected": 0.5000000000115741,
+                    "input": [
+                      12,
+                      0,
+                      0,
+                      1
+                    ],
+                    "ok": true
+                  },
+                  {
+                    "actual": 0.2816782801041667,
+                    "expected": 0.2816782801041667,
+                    "input": [
+                      6,
+                      45,
+                      37,
+                      3401
+                    ],
+                    "ok": true
+                  },
+                  {
+                    "actual": 0.12712191357638888,
+                    "expected": 0.12712191357638888,
+                    "input": [
+                      3,
+                      3,
+                      3,
+                      333333
+                    ],
+                    "ok": true
+                  },
+                  {
+                    "actual": 0.999999999988426,
+                    "expected": 0.999999999988426,
+                    "input": [
+                      23,
+                      59,
+                      59,
+                      999999
+                    ],
+                    "ok": true
+                  },
+                  {
+                    "actual": 0.5182301041666666,
+                    "expected": 0.5182301041666666,
+                    "input": [
+                      12,
+                      26,
+                      15,
+                      81000
+                    ],
+                    "ok": true
+                  }
+                ],
+                "passed": 5
+              },
+              "public": {
+                "cases": [
+                  {
+                    "actual": 0.0,
+                    "expected": 0.0,
+                    "input": [
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "ok": true
+                  },
+                  {
+                    "actual": 0.5,
+                    "expected": 0.5,
+                    "input": [
+                      12,
+                      0,
+                      0,
+                      0
+                    ],
+                    "ok": true
+                  },
+                  {
+                    "actual": 1.736111111111111e-05,
+                    "expected": 1.736111111111111e-05,
+                    "input": [
+                      0,
+                      0,
+                      1,
+                      500000
+                    ],
+                    "ok": true
+                  },
+                  {
+                    "actual": 0.06250289351851852,
+                    "expected": 0.06250289351851852,
+                    "input": [
+                      1,
+                      30,
+                      0,
+                      250000
+                    ],
+                    "ok": true
+                  },
+                  {
+                    "actual": 0.9999965277777777,
+                    "expected": 0.9999965277777777,
+                    "input": [
+                      23,
+                      59,
+                      59,
+                      700000
+                    ],
+                    "ok": true
+                  }
+                ],
+                "passed": 5
+              },
+              "status": "passed"
+            },
+            "source": "deepseek:recorded",
+            "task": "clock"
+          }
+        ],
+        "title": "时间转日比例"
+      }
+    }
+  ],
+  "head": "e7ea8039f42c1456f41d1e48537eb4fd7376a2caa341eb2051a38d67cfb67100"
+}

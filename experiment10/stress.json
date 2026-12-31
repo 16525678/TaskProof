@@ -1,0 +1,1658 @@
+[
+  {
+    "reference": "n < 19",
+    "expression": "n < 19",
+    "witness": null,
+    "four_only": true,
+    "accepted": true
+  },
+  {
+    "reference": "n < 19",
+    "expression": "n <= 18",
+    "witness": null,
+    "four_only": true,
+    "accepted": true
+  },
+  {
+    "reference": "n < 19",
+    "expression": "n < 18",
+    "witness": {
+      "n": 18,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n < 19",
+    "expression": "n < 20",
+    "witness": {
+      "n": 19,
+      "expected": 3,
+      "actual": 7
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n < 19",
+    "expression": "1 <= n < 19",
+    "witness": {
+      "n": 0,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n < 19",
+    "expression": "2 != n < 19",
+    "witness": {
+      "n": 2,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": true,
+    "accepted": false
+  },
+  {
+    "reference": "n < 19",
+    "expression": "n != 19",
+    "witness": {
+      "n": 20,
+      "expected": 3,
+      "actual": 7
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 19",
+    "expression": "n >= 19",
+    "witness": null,
+    "four_only": true,
+    "accepted": true
+  },
+  {
+    "reference": "n >= 19",
+    "expression": "n > 18",
+    "witness": null,
+    "four_only": true,
+    "accepted": true
+  },
+  {
+    "reference": "n >= 19",
+    "expression": "n >= 18",
+    "witness": {
+      "n": 18,
+      "expected": 3,
+      "actual": 7
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 19",
+    "expression": "n >= 20",
+    "witness": {
+      "n": 19,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 19",
+    "expression": "19 <= n <= 999999",
+    "witness": {
+      "n": 1000000,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 19",
+    "expression": "19 <= n != 24",
+    "witness": {
+      "n": 24,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": true,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 19",
+    "expression": "n == 19",
+    "witness": {
+      "n": 20,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n < 43",
+    "expression": "n < 43",
+    "witness": null,
+    "four_only": true,
+    "accepted": true
+  },
+  {
+    "reference": "n < 43",
+    "expression": "n <= 42",
+    "witness": null,
+    "four_only": true,
+    "accepted": true
+  },
+  {
+    "reference": "n < 43",
+    "expression": "n < 42",
+    "witness": {
+      "n": 42,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n < 43",
+    "expression": "n < 44",
+    "witness": {
+      "n": 43,
+      "expected": 3,
+      "actual": 7
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n < 43",
+    "expression": "1 <= n < 43",
+    "witness": {
+      "n": 0,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n < 43",
+    "expression": "2 != n < 43",
+    "witness": {
+      "n": 2,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": true,
+    "accepted": false
+  },
+  {
+    "reference": "n < 43",
+    "expression": "n != 43",
+    "witness": {
+      "n": 44,
+      "expected": 3,
+      "actual": 7
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 43",
+    "expression": "n >= 43",
+    "witness": null,
+    "four_only": true,
+    "accepted": true
+  },
+  {
+    "reference": "n >= 43",
+    "expression": "n > 42",
+    "witness": null,
+    "four_only": true,
+    "accepted": true
+  },
+  {
+    "reference": "n >= 43",
+    "expression": "n >= 42",
+    "witness": {
+      "n": 42,
+      "expected": 3,
+      "actual": 7
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 43",
+    "expression": "n >= 44",
+    "witness": {
+      "n": 43,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 43",
+    "expression": "43 <= n <= 999999",
+    "witness": {
+      "n": 1000000,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 43",
+    "expression": "43 <= n != 48",
+    "witness": {
+      "n": 48,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": true,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 43",
+    "expression": "n == 43",
+    "witness": {
+      "n": 44,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n < 117",
+    "expression": "n < 117",
+    "witness": null,
+    "four_only": true,
+    "accepted": true
+  },
+  {
+    "reference": "n < 117",
+    "expression": "n <= 116",
+    "witness": null,
+    "four_only": true,
+    "accepted": true
+  },
+  {
+    "reference": "n < 117",
+    "expression": "n < 116",
+    "witness": {
+      "n": 116,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n < 117",
+    "expression": "n < 118",
+    "witness": {
+      "n": 117,
+      "expected": 3,
+      "actual": 7
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n < 117",
+    "expression": "1 <= n < 117",
+    "witness": {
+      "n": 0,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n < 117",
+    "expression": "2 != n < 117",
+    "witness": {
+      "n": 2,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": true,
+    "accepted": false
+  },
+  {
+    "reference": "n < 117",
+    "expression": "n != 117",
+    "witness": {
+      "n": 118,
+      "expected": 3,
+      "actual": 7
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 117",
+    "expression": "n >= 117",
+    "witness": null,
+    "four_only": true,
+    "accepted": true
+  },
+  {
+    "reference": "n >= 117",
+    "expression": "n > 116",
+    "witness": null,
+    "four_only": true,
+    "accepted": true
+  },
+  {
+    "reference": "n >= 117",
+    "expression": "n >= 116",
+    "witness": {
+      "n": 116,
+      "expected": 3,
+      "actual": 7
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 117",
+    "expression": "n >= 118",
+    "witness": {
+      "n": 117,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 117",
+    "expression": "117 <= n <= 999999",
+    "witness": {
+      "n": 1000000,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 117",
+    "expression": "117 <= n != 122",
+    "witness": {
+      "n": 122,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": true,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 117",
+    "expression": "n == 117",
+    "witness": {
+      "n": 118,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n < 256",
+    "expression": "n < 256",
+    "witness": null,
+    "four_only": true,
+    "accepted": true
+  },
+  {
+    "reference": "n < 256",
+    "expression": "n <= 255",
+    "witness": null,
+    "four_only": true,
+    "accepted": true
+  },
+  {
+    "reference": "n < 256",
+    "expression": "n < 255",
+    "witness": {
+      "n": 255,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n < 256",
+    "expression": "n < 257",
+    "witness": {
+      "n": 256,
+      "expected": 3,
+      "actual": 7
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n < 256",
+    "expression": "1 <= n < 256",
+    "witness": {
+      "n": 0,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n < 256",
+    "expression": "2 != n < 256",
+    "witness": {
+      "n": 2,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": true,
+    "accepted": false
+  },
+  {
+    "reference": "n < 256",
+    "expression": "n != 256",
+    "witness": {
+      "n": 257,
+      "expected": 3,
+      "actual": 7
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 256",
+    "expression": "n >= 256",
+    "witness": null,
+    "four_only": true,
+    "accepted": true
+  },
+  {
+    "reference": "n >= 256",
+    "expression": "n > 255",
+    "witness": null,
+    "four_only": true,
+    "accepted": true
+  },
+  {
+    "reference": "n >= 256",
+    "expression": "n >= 255",
+    "witness": {
+      "n": 255,
+      "expected": 3,
+      "actual": 7
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 256",
+    "expression": "n >= 257",
+    "witness": {
+      "n": 256,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 256",
+    "expression": "256 <= n <= 999999",
+    "witness": {
+      "n": 1000000,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 256",
+    "expression": "256 <= n != 261",
+    "witness": {
+      "n": 261,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": true,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 256",
+    "expression": "n == 256",
+    "witness": {
+      "n": 257,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n < 1031",
+    "expression": "n < 1031",
+    "witness": null,
+    "four_only": true,
+    "accepted": true
+  },
+  {
+    "reference": "n < 1031",
+    "expression": "n <= 1030",
+    "witness": null,
+    "four_only": true,
+    "accepted": true
+  },
+  {
+    "reference": "n < 1031",
+    "expression": "n < 1030",
+    "witness": {
+      "n": 1030,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n < 1031",
+    "expression": "n < 1032",
+    "witness": {
+      "n": 1031,
+      "expected": 3,
+      "actual": 7
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n < 1031",
+    "expression": "1 <= n < 1031",
+    "witness": {
+      "n": 0,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n < 1031",
+    "expression": "2 != n < 1031",
+    "witness": {
+      "n": 2,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": true,
+    "accepted": false
+  },
+  {
+    "reference": "n < 1031",
+    "expression": "n != 1031",
+    "witness": {
+      "n": 1032,
+      "expected": 3,
+      "actual": 7
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 1031",
+    "expression": "n >= 1031",
+    "witness": null,
+    "four_only": true,
+    "accepted": true
+  },
+  {
+    "reference": "n >= 1031",
+    "expression": "n > 1030",
+    "witness": null,
+    "four_only": true,
+    "accepted": true
+  },
+  {
+    "reference": "n >= 1031",
+    "expression": "n >= 1030",
+    "witness": {
+      "n": 1030,
+      "expected": 3,
+      "actual": 7
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 1031",
+    "expression": "n >= 1032",
+    "witness": {
+      "n": 1031,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 1031",
+    "expression": "1031 <= n <= 999999",
+    "witness": {
+      "n": 1000000,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 1031",
+    "expression": "1031 <= n != 1036",
+    "witness": {
+      "n": 1036,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": true,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 1031",
+    "expression": "n == 1031",
+    "witness": {
+      "n": 1032,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n < 2049",
+    "expression": "n < 2049",
+    "witness": null,
+    "four_only": true,
+    "accepted": true
+  },
+  {
+    "reference": "n < 2049",
+    "expression": "n <= 2048",
+    "witness": null,
+    "four_only": true,
+    "accepted": true
+  },
+  {
+    "reference": "n < 2049",
+    "expression": "n < 2048",
+    "witness": {
+      "n": 2048,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n < 2049",
+    "expression": "n < 2050",
+    "witness": {
+      "n": 2049,
+      "expected": 3,
+      "actual": 7
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n < 2049",
+    "expression": "1 <= n < 2049",
+    "witness": {
+      "n": 0,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n < 2049",
+    "expression": "2 != n < 2049",
+    "witness": {
+      "n": 2,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": true,
+    "accepted": false
+  },
+  {
+    "reference": "n < 2049",
+    "expression": "n != 2049",
+    "witness": {
+      "n": 2050,
+      "expected": 3,
+      "actual": 7
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 2049",
+    "expression": "n >= 2049",
+    "witness": null,
+    "four_only": true,
+    "accepted": true
+  },
+  {
+    "reference": "n >= 2049",
+    "expression": "n > 2048",
+    "witness": null,
+    "four_only": true,
+    "accepted": true
+  },
+  {
+    "reference": "n >= 2049",
+    "expression": "n >= 2048",
+    "witness": {
+      "n": 2048,
+      "expected": 3,
+      "actual": 7
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 2049",
+    "expression": "n >= 2050",
+    "witness": {
+      "n": 2049,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 2049",
+    "expression": "2049 <= n <= 999999",
+    "witness": {
+      "n": 1000000,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 2049",
+    "expression": "2049 <= n != 2054",
+    "witness": {
+      "n": 2054,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": true,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 2049",
+    "expression": "n == 2049",
+    "witness": {
+      "n": 2050,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n < 32768",
+    "expression": "n < 32768",
+    "witness": null,
+    "four_only": true,
+    "accepted": true
+  },
+  {
+    "reference": "n < 32768",
+    "expression": "n <= 32767",
+    "witness": null,
+    "four_only": true,
+    "accepted": true
+  },
+  {
+    "reference": "n < 32768",
+    "expression": "n < 32767",
+    "witness": {
+      "n": 32767,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n < 32768",
+    "expression": "n < 32769",
+    "witness": {
+      "n": 32768,
+      "expected": 3,
+      "actual": 7
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n < 32768",
+    "expression": "1 <= n < 32768",
+    "witness": {
+      "n": 0,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n < 32768",
+    "expression": "2 != n < 32768",
+    "witness": {
+      "n": 2,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": true,
+    "accepted": false
+  },
+  {
+    "reference": "n < 32768",
+    "expression": "n != 32768",
+    "witness": {
+      "n": 32769,
+      "expected": 3,
+      "actual": 7
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 32768",
+    "expression": "n >= 32768",
+    "witness": null,
+    "four_only": true,
+    "accepted": true
+  },
+  {
+    "reference": "n >= 32768",
+    "expression": "n > 32767",
+    "witness": null,
+    "four_only": true,
+    "accepted": true
+  },
+  {
+    "reference": "n >= 32768",
+    "expression": "n >= 32767",
+    "witness": {
+      "n": 32767,
+      "expected": 3,
+      "actual": 7
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 32768",
+    "expression": "n >= 32769",
+    "witness": {
+      "n": 32768,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 32768",
+    "expression": "32768 <= n <= 999999",
+    "witness": {
+      "n": 1000000,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 32768",
+    "expression": "32768 <= n != 32773",
+    "witness": {
+      "n": 32773,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": true,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 32768",
+    "expression": "n == 32768",
+    "witness": {
+      "n": 32769,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n < 66001",
+    "expression": "n < 66001",
+    "witness": null,
+    "four_only": true,
+    "accepted": true
+  },
+  {
+    "reference": "n < 66001",
+    "expression": "n <= 66000",
+    "witness": null,
+    "four_only": true,
+    "accepted": true
+  },
+  {
+    "reference": "n < 66001",
+    "expression": "n < 66000",
+    "witness": {
+      "n": 66000,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n < 66001",
+    "expression": "n < 66002",
+    "witness": {
+      "n": 66001,
+      "expected": 3,
+      "actual": 7
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n < 66001",
+    "expression": "1 <= n < 66001",
+    "witness": {
+      "n": 0,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n < 66001",
+    "expression": "2 != n < 66001",
+    "witness": {
+      "n": 2,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": true,
+    "accepted": false
+  },
+  {
+    "reference": "n < 66001",
+    "expression": "n != 66001",
+    "witness": {
+      "n": 66002,
+      "expected": 3,
+      "actual": 7
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 66001",
+    "expression": "n >= 66001",
+    "witness": null,
+    "four_only": true,
+    "accepted": true
+  },
+  {
+    "reference": "n >= 66001",
+    "expression": "n > 66000",
+    "witness": null,
+    "four_only": true,
+    "accepted": true
+  },
+  {
+    "reference": "n >= 66001",
+    "expression": "n >= 66000",
+    "witness": {
+      "n": 66000,
+      "expected": 3,
+      "actual": 7
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 66001",
+    "expression": "n >= 66002",
+    "witness": {
+      "n": 66001,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 66001",
+    "expression": "66001 <= n <= 999999",
+    "witness": {
+      "n": 1000000,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 66001",
+    "expression": "66001 <= n != 66006",
+    "witness": {
+      "n": 66006,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": true,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 66001",
+    "expression": "n == 66001",
+    "witness": {
+      "n": 66002,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n < 125001",
+    "expression": "n < 125001",
+    "witness": null,
+    "four_only": true,
+    "accepted": true
+  },
+  {
+    "reference": "n < 125001",
+    "expression": "n <= 125000",
+    "witness": null,
+    "four_only": true,
+    "accepted": true
+  },
+  {
+    "reference": "n < 125001",
+    "expression": "n < 125000",
+    "witness": {
+      "n": 125000,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n < 125001",
+    "expression": "n < 125002",
+    "witness": {
+      "n": 125001,
+      "expected": 3,
+      "actual": 7
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n < 125001",
+    "expression": "1 <= n < 125001",
+    "witness": {
+      "n": 0,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n < 125001",
+    "expression": "2 != n < 125001",
+    "witness": {
+      "n": 2,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": true,
+    "accepted": false
+  },
+  {
+    "reference": "n < 125001",
+    "expression": "n != 125001",
+    "witness": {
+      "n": 125002,
+      "expected": 3,
+      "actual": 7
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 125001",
+    "expression": "n >= 125001",
+    "witness": null,
+    "four_only": true,
+    "accepted": true
+  },
+  {
+    "reference": "n >= 125001",
+    "expression": "n > 125000",
+    "witness": null,
+    "four_only": true,
+    "accepted": true
+  },
+  {
+    "reference": "n >= 125001",
+    "expression": "n >= 125000",
+    "witness": {
+      "n": 125000,
+      "expected": 3,
+      "actual": 7
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 125001",
+    "expression": "n >= 125002",
+    "witness": {
+      "n": 125001,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 125001",
+    "expression": "125001 <= n <= 999999",
+    "witness": {
+      "n": 1000000,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 125001",
+    "expression": "125001 <= n != 125006",
+    "witness": {
+      "n": 125006,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": true,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 125001",
+    "expression": "n == 125001",
+    "witness": {
+      "n": 125002,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n < 499903",
+    "expression": "n < 499903",
+    "witness": null,
+    "four_only": true,
+    "accepted": true
+  },
+  {
+    "reference": "n < 499903",
+    "expression": "n <= 499902",
+    "witness": null,
+    "four_only": true,
+    "accepted": true
+  },
+  {
+    "reference": "n < 499903",
+    "expression": "n < 499902",
+    "witness": {
+      "n": 499902,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n < 499903",
+    "expression": "n < 499904",
+    "witness": {
+      "n": 499903,
+      "expected": 3,
+      "actual": 7
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n < 499903",
+    "expression": "1 <= n < 499903",
+    "witness": {
+      "n": 0,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n < 499903",
+    "expression": "2 != n < 499903",
+    "witness": {
+      "n": 2,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": true,
+    "accepted": false
+  },
+  {
+    "reference": "n < 499903",
+    "expression": "n != 499903",
+    "witness": {
+      "n": 499904,
+      "expected": 3,
+      "actual": 7
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 499903",
+    "expression": "n >= 499903",
+    "witness": null,
+    "four_only": true,
+    "accepted": true
+  },
+  {
+    "reference": "n >= 499903",
+    "expression": "n > 499902",
+    "witness": null,
+    "four_only": true,
+    "accepted": true
+  },
+  {
+    "reference": "n >= 499903",
+    "expression": "n >= 499902",
+    "witness": {
+      "n": 499902,
+      "expected": 3,
+      "actual": 7
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 499903",
+    "expression": "n >= 499904",
+    "witness": {
+      "n": 499903,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 499903",
+    "expression": "499903 <= n <= 999999",
+    "witness": {
+      "n": 1000000,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 499903",
+    "expression": "499903 <= n != 499908",
+    "witness": {
+      "n": 499908,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": true,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 499903",
+    "expression": "n == 499903",
+    "witness": {
+      "n": 499904,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n < 981633",
+    "expression": "n < 981633",
+    "witness": null,
+    "four_only": true,
+    "accepted": true
+  },
+  {
+    "reference": "n < 981633",
+    "expression": "n <= 981632",
+    "witness": null,
+    "four_only": true,
+    "accepted": true
+  },
+  {
+    "reference": "n < 981633",
+    "expression": "n < 981632",
+    "witness": {
+      "n": 981632,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n < 981633",
+    "expression": "n < 981634",
+    "witness": {
+      "n": 981633,
+      "expected": 3,
+      "actual": 7
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n < 981633",
+    "expression": "1 <= n < 981633",
+    "witness": {
+      "n": 0,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n < 981633",
+    "expression": "2 != n < 981633",
+    "witness": {
+      "n": 2,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": true,
+    "accepted": false
+  },
+  {
+    "reference": "n < 981633",
+    "expression": "n != 981633",
+    "witness": {
+      "n": 981634,
+      "expected": 3,
+      "actual": 7
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 981633",
+    "expression": "n >= 981633",
+    "witness": null,
+    "four_only": true,
+    "accepted": true
+  },
+  {
+    "reference": "n >= 981633",
+    "expression": "n > 981632",
+    "witness": null,
+    "four_only": true,
+    "accepted": true
+  },
+  {
+    "reference": "n >= 981633",
+    "expression": "n >= 981632",
+    "witness": {
+      "n": 981632,
+      "expected": 3,
+      "actual": 7
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 981633",
+    "expression": "n >= 981634",
+    "witness": {
+      "n": 981633,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 981633",
+    "expression": "981633 <= n <= 999999",
+    "witness": {
+      "n": 1000000,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 981633",
+    "expression": "981633 <= n != 981638",
+    "witness": {
+      "n": 981638,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": true,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 981633",
+    "expression": "n == 981633",
+    "witness": {
+      "n": 981634,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n < 999990",
+    "expression": "n < 999990",
+    "witness": null,
+    "four_only": true,
+    "accepted": true
+  },
+  {
+    "reference": "n < 999990",
+    "expression": "n <= 999989",
+    "witness": null,
+    "four_only": true,
+    "accepted": true
+  },
+  {
+    "reference": "n < 999990",
+    "expression": "n < 999989",
+    "witness": {
+      "n": 999989,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n < 999990",
+    "expression": "n < 999991",
+    "witness": {
+      "n": 999990,
+      "expected": 3,
+      "actual": 7
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n < 999990",
+    "expression": "1 <= n < 999990",
+    "witness": {
+      "n": 0,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n < 999990",
+    "expression": "2 != n < 999990",
+    "witness": {
+      "n": 2,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": true,
+    "accepted": false
+  },
+  {
+    "reference": "n < 999990",
+    "expression": "n != 999990",
+    "witness": {
+      "n": 999991,
+      "expected": 3,
+      "actual": 7
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 999990",
+    "expression": "n >= 999990",
+    "witness": null,
+    "four_only": true,
+    "accepted": true
+  },
+  {
+    "reference": "n >= 999990",
+    "expression": "n > 999989",
+    "witness": null,
+    "four_only": true,
+    "accepted": true
+  },
+  {
+    "reference": "n >= 999990",
+    "expression": "n >= 999989",
+    "witness": {
+      "n": 999989,
+      "expected": 3,
+      "actual": 7
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 999990",
+    "expression": "n >= 999991",
+    "witness": {
+      "n": 999990,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 999990",
+    "expression": "999990 <= n <= 999999",
+    "witness": {
+      "n": 1000000,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 999990",
+    "expression": "999990 <= n != 999995",
+    "witness": {
+      "n": 999995,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": true,
+    "accepted": false
+  },
+  {
+    "reference": "n >= 999990",
+    "expression": "n == 999990",
+    "witness": {
+      "n": 999991,
+      "expected": 7,
+      "actual": 3
+    },
+    "four_only": false,
+    "accepted": false
+  }
+]

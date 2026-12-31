@@ -1,0 +1,23 @@
+{
+  "provider": "deepseek-flash",
+  "plan": "4f440aa6a69a3b04e9e1faa722fdb3d44559868e26acdbf43516083bc1fe319b",
+  "n": 8,
+  "passed": {
+    "blind": 4,
+    "feedback": 8
+  },
+  "joint": {
+    "00": 0,
+    "01": 4,
+    "10": 0,
+    "11": 4
+  },
+  "usage": {
+    "generations": 16,
+    "input_tokens": 2549,
+    "output_tokens": 62,
+    "ms": 19342
+  },
+  "calls_sha256": "b7974b13c20d7a79f4dd18fd6c21d8d64fd7300452483c558fc201bbb0e7f349",
+  "rows_sha256": "7d2c63b115142f59c772be53a7dc30ffc5a247f69b8f75230ca32934372c6d43"
+}

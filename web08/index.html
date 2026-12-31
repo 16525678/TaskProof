@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>修复工作台 · TaskProof</title>
+<link rel="stylesheet" href="/studio.css">
+<script src="/studio.js" defer></script>
+</head>
+<body class="studio">
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" class="symbols">
+ <defs>
+   <linearGradient id="brand-grad" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#a6e6ff"/><stop offset=".49" stop-color="#9d96ff"/><stop offset="1" stop-color="#7054ee"/></linearGradient>
+ </defs>
+ <symbol id="mark" viewBox="0 0 40 40">
+   <path d="m20 2-18 9 18 9 18-9Z" fill="url(#brand-grad)"/>
+   <path d="m2 17 18 9 18-9v6l-18 9-18-9Z" fill="#877bff"/>
+   <path d="m2 27 18 9 18-9-18 12Z" fill="#5e6def"/>
+   <path d="m14 11 4 2.5L26.5 9" fill="none" stroke="#211850" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+ </symbol>
+ <symbol id="i-dash" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M3 9h18M9 9v12"/></symbol>
+ <symbol id="i-meter" viewBox="0 0 24 24"><path d="M4 20v-7M10 20V4M16 20v-9M22 20V7"/></symbol>
+ <symbol id="i-checks" viewBox="0 0 24 24"><path d="m3 6 2 2 4-4M12 6h9M3 16l2 2 4-4m3 2h9"/></symbol>
+ <symbol id="i-link" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+ <symbol id="i-right" viewBox="0 0 24 24"><path d="M3.5 12h16m-7-7 7 7-7 7"/></symbol>
+ <symbol id="i-left" viewBox="0 0 24 24"><path d="M20.5 12h-16m7-7-7 7 7 7"/></symbol>
+ <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+ <symbol id="i-play" viewBox="0 0 24 24"><path d="M6 4a1 1 0 0 1 1.5-.8l13 8a1 1 0 0 1 0 1.6l-13 8A1 1 0 0 1 6 20Z" fill="currentColor" stroke="none"/></symbol>
+ <symbol id="i-replay" viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 1.5 6M3 4v7h7"/><path d="M11 8v8l6-4Z" fill="currentColor" stroke="none"/></symbol>
+ <symbol id="i-clock" viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 1.7 6M3 4v7h6M12 7v5l3.5 2.5"/></symbol>
+ <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M21 10a9 9 0 0 0-16-4L3 9m0-6v6h6M3 14a9 9 0 0 0 16 4l2-3m0 6v-6h-6"/></symbol>
+ <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M14 2 4 14h7l-1 8 10-12h-7Z"/></symbol>
+ <symbol id="i-code" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 3l-4 18"/></symbol>
+ <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9Zm0 0v6h6M8 13h8m-8 4h5"/></symbol>
+ <symbol id="i-stack" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7Zm10 10-10 5-10-5m20 5-10 5-10-5"/></symbol>
+ <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M5 16a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2"/></symbol>
+ <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 1.5v2M12 20.5v2M1.5 12h2m17 0h2M4.6 4.6 6 6m12 12 1.4 1.4m0-14.8L18 6M6 18l-1.4 1.4"/></symbol>
+ <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/></symbol>
+ <symbol id="i-filter" viewBox="0 0 24 24"><path d="M3 7h4m4 0h10M3 17h10m4 0h4"/><circle cx="9" cy="7" r="2.4"/><circle cx="15" cy="17" r="2.4"/></symbol>
+ <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></symbol>
+ <symbol id="i-save" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></symbol>
+ <symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+ <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+ <symbol id="i-seal" viewBox="0 0 24 24"><path d="m12 2 8 3v6q0 7-8 11-8-4-8-11V5Z"/><path d="m8.5 11 2.4 2.4 4.7-4.8"/></symbol>
+ <symbol id="i-server" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 6.5h.1M7 17.5h.1M11 6.5h.1M11 17.5h.1"/></symbol>
+ <symbol id="i-fork" viewBox="0 0 24 24"><path d="M6 8v8M18 8q0 5-6 5t-6 3"/><circle cx="6" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="5" r="2.5"/></symbol>
+ <symbol id="i-coin" viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="8.5" ry="3.5"/><path d="M3.5 6v6c0 5 17 5 17 0V6M3.5 12v6c0 5 17 5 17 0v-6"/></symbol>
+ <symbol id="i-expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6M9 21H3v-6m18 0v6h-6"/></symbol>
+ <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 16v-5m0-3v-.2"/></symbol>
+ <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 6q0-2 2-2h5l2 3h7q2 0 2 2v9q0 2-2 2H5q-2 0-2-2Z"/><path d="M3 10h18"/></symbol>
+ <symbol id="i-terminal" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="18" rx="3"/><path d="m6 9 3 3-3 3m6 0h5"/></symbol>
+ <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+</svg>
+<div class="waves" aria-hidden="true">
+ <svg viewBox="0 0 1600 610" fill="none" preserveAspectRatio="none">
+  <defs>
+   <linearGradient id="silk" x1="0" y1=".38" x2="1" y2=".03">
+    <stop stop-color="#9b68ff" stop-opacity=".06"/><stop offset=".32" stop-color="#8242ff" stop-opacity=".14"/>
+    <stop offset=".59" stop-color="#7467fa" stop-opacity=".48"/><stop offset=".77" stop-color="#4a8dff" stop-opacity=".28"/>
+    <stop offset="1" stop-color="#3dd3f8" stop-opacity=".7"/>
+   </linearGradient>
+   <linearGradient id="ice" x1="0" y1="0" x2="1" y2=".03">
+    <stop stop-color="#5858e1" stop-opacity=".18"/><stop offset=".53" stop-color="#a994ff" stop-opacity=".06"/>
+    <stop offset=".73" stop-color="#61abff" stop-opacity=".72"/><stop offset="1" stop-color="#45ffef" stop-opacity=".52"/>
+   </linearGradient>
+   <linearGradient id="flare" x1=".6" y1=".75" x2=".96" y2=".1">
+    <stop stop-color="#8c4dff" stop-opacity="0"/><stop offset=".55" stop-color="#656ff7" stop-opacity=".3"/>
+    <stop offset=".78" stop-color="#519dfa" stop-opacity=".52"/><stop offset="1" stop-color="#91edff" stop-opacity=".09"/>
+   </linearGradient>
+   <filter id="haze" x="-15%" y="-50%" width="130%" height="200%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="29"/></filter>
+  </defs>
+  <path d="M-50 506C212 341 497 508 790 302S1187 -34 1435 20Q1566 37 1680 -150V103C1488 323 1270 128 995 339S212 500 -100 601Z" fill="url(#silk)" filter="url(#haze)" opacity=".67"/>
+  <path d="M0 470C364 263 510 543 876 285C1129 107 1343 191 1670 -68V38C1417 363 1210 179 888 397C549 627 227 294 0 537Z" fill="url(#flare)" opacity=".8"/>
+  <path d="M0 522C320 281 645 558 945 348C1255 132 1510 285 1693 -122L1686 91C1463 407 1281 219 959 418C600 653 335 293 0 585Z" fill="url(#silk)" opacity=".51"/>
+  <path d="M-10 531C300 303 636 593 949 351C1230 134 1531 274 1690 -120" stroke="url(#ice)" opacity=".65" stroke-width="1.4"/>
+  <path d="M-50 493C342 269 576 600 836 367S1349 235 1652 48L1652 170C1378 410 1118 224 871 419S200 314 -50 561Z" fill="url(#silk)" opacity=".36"/>
+  <path d="M-50 440C260 294 509 568 881 278C1100 107 1368 174 1658 -68" stroke="url(#ice)" opacity=".42" stroke-width="1.5"/>
+  <path d="M567 473C841 357 923 532 1298 352S1577 152 1660 154" stroke="url(#ice)" stroke-width="57" opacity=".45" filter="url(#haze)"/>
+ </svg>
+</div>
+<a href="#main" class="skip">跳到工作区</a>
+<header class="barhead">
+ <div class="wrap navline">
+  <a class="brand" href="/studio"><svg class="logo" aria-hidden="true"><use href="#mark"/></svg> TaskProof</a>
+  <nav aria-label="工作区" class="navgroup">
+   <a href="/studio" aria-current="page"><svg class="i" aria-hidden="true"><use href="#i-dash"/></svg>修复工作台</a>
+   <button id="research" type="button" aria-haspopup="dialog"><svg class="i" aria-hidden="true"><use href="#i-meter"/></svg>实验记录</button>
+   <a href="/"><svg class="i" aria-hidden="true"><use href="#i-checks"/></svg>条件审批</a>
+  </nav>
+  <div class="navtools">
+   <span class="status" title="唯一模型：deepseek-flash。是否实时调用由提案来源决定。"><span class="led" aria-hidden="true"></span>DeepSeek Flash</span>
+   <span class="separator"></span>
+   <button id="refresh" type="button" class="icon-btn" aria-label="刷新记录" data-tip="刷新记录"><svg class="i" aria-hidden="true"><use href="#i-refresh"/></svg></button>
+   <button id="glassToggle" class="icon-btn" type="button" aria-label="液态玻璃" aria-pressed="false" data-tip="液态玻璃"><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2C9 6 4.8 10.2 4.8 14.7a7.2 7.2 0 1 0 14.4 0C19.2 10.2 15 6 12 2Z"/><path d="M8.2 14.5a4.1 4.1 0 0 0 3.9 4.1"/><path class="glint" d="M18.8 2.6v4.8m-2.4-2.4h4.8"/></svg></button>
+   <button type="button" id="theme" class="icon-btn" aria-label="切换为浅色" data-tip="切换为浅色"><svg class="i sun" aria-hidden="true"><use href="#i-sun"/></svg><svg class="i moon" aria-hidden="true"><use href="#i-moon"/></svg></button>
+  </div>
+ </div>
+</header>
+<main class="wrap" id="main">
+ <div class="heading">
+   <div class="row"><h1>修复工作台</h1><span class="build">v1.0</span></div>
+   <span class="guardrail"><svg class="i" aria-hidden="true"><use href="#i-seal"/></svg> 只在临时副本上复测</span>
+ </div>
+ <p id="banner" role="status" aria-live="polite" hidden></p>
+ <div class="layout">
+  <aside>
+   <form id="create" class="panel setup">
+    <div class="spread section-title"><h2><svg class="i" aria-hidden="true"><use href="#i-filter"/></svg>会话配置</h2><span id="configMode" class="pill">免计费</span></div>
+    <div data-field="mode">
+     <span class="field-label" id="sourceLabel">提案来源</span>
+     <div class="seg" id="originTabs" role="group" aria-labelledby="sourceLabel">
+      <button type="button" data-value="recorded" aria-pressed="true"><svg class="i" aria-hidden="true"><use href="#i-replay"/></svg>回放</button>
+      <button type="button" data-value="online" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="#i-bolt"/></svg>实时 API</button>
+     </div>
+     <select id="mode" tabindex="-1" aria-hidden="true" class="proxy"><option value="recorded">DeepSeek 回放</option><option value="online">实时 API</option></select>
+     <p class="hint" id="sourceHelp"></p>
+    </div>
+    <div><label class="field-label" for="task">函数任务</label><div class="select"><select id="task" required></select><svg class="i" aria-hidden="true"><use href="#i-down"/></svg></div></div>
+    <div id="repeatBox" data-field="seed">
+     <span class="field-label" id="seedLabel">首轮记录</span>
+     <div class="seg trio" role="group" aria-labelledby="seedLabel">
+      <button type="button" data-value="1" aria-pressed="true">第 1 次</button><button type="button" data-value="2" aria-pressed="false">第 2 次</button><button type="button" data-value="3" aria-pressed="false">第 3 次</button>
+     </div>
+     <select id="seed" tabindex="-1" aria-hidden="true" class="proxy"><option value="1">第 1 次</option><option value="2">第 2 次</option><option value="3">第 3 次</option></select>
+    </div>
+    <div data-field="policy">
+     <div class="spread field-label"><span id="policyLabel">重试方式</span><span class="micro">最多 3 轮</span></div>
+     <div class="seg" role="group" aria-labelledby="policyLabel">
+      <button type="button" data-value="feedback" aria-pressed="true">带反例</button><button type="button" data-value="blind" aria-pressed="false">不反馈</button>
+     </div>
+     <select id="policy" tabindex="-1" aria-hidden="true" class="proxy"><option value="feedback">带反例</option><option value="blind">不反馈</option></select>
+    </div>
+    <button type="submit" id="new" class="primary" disabled>创建会话 <svg class="i" aria-hidden="true"><use href="#i-right"/></svg></button>
+   </form>
+   <section class="panel recent" aria-labelledby="past">
+    <div class="spread section-title"><h2 id="past"><svg class="i" aria-hidden="true"><use href="#i-clock"/></svg>最近会话</h2><span id="total"></span></div>
+    <div id="history"></div>
+   </section>
+  </aside>
+  <div class="workspace">
+   <section class="panel intro" id="intro">
+    <div class="spotlight">
+     <div class="task-title">
+       <div class="eyebrow"><span class="dash"></span>任务预览 <span class="ghost">/</span> <span id="sceneNo">02 · 06</span></div>
+       <h2 id="previewHeading">列名转序号</h2>
+       <p id="previewGoal">列名不区分大小写。将输入转换为适合全大写字典的文本，再逆序换算列号。</p>
+       <div class="envline"><span><svg class="i" aria-hidden="true"><use href="#i-code"/></svg>Python</span><span>openpyxl 3.1.5</span></div>
+     </div>
+     <div class="visual"><svg class="layers" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 310" fill="none" aria-hidden="true">
+  <defs>
+    <pattern id="floor" width="68" height="34" patternUnits="userSpaceOnUse" x="10" y="4">
+      <path d="M0 17 34 0 68 17 34 34Z" stroke="#adceff" stroke-opacity=".39" stroke-width=".75"/>
+      <circle cx="34" cy="0" r="1.5" fill="#a29dff"/>
+    </pattern>
+<linearGradient id="sheet" x1=".17" y1=".05" x2=".84" y2=".93">
+      <stop stop-color="#c3fcff" stop-opacity=".93"/><stop offset=".23" stop-color="#84e2ff" stop-opacity=".82"/>
+      <stop offset=".51" stop-color="#4d89fe" stop-opacity=".74"/><stop offset=".75" stop-color="#7663ff" stop-opacity=".77"/>
+      <stop offset="1" stop-color="#cdafff" stop-opacity=".94"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop stop-color="#e1fbff"/><stop offset=".03" stop-color="#7aeeff"/><stop offset=".12" stop-color="#4779ea"/>
+      <stop offset=".29" stop-color="#4545c6"/><stop offset=".44" stop-color="#9282ff"/><stop offset=".486" stop-color="#78adff"/>
+      <stop offset=".505" stop-color="#fdffff"/><stop offset=".529" stop-color="#b7caff"/><stop offset=".602" stop-color="#8370fa"/>
+      <stop offset=".87" stop-color="#6d4ce7"/><stop offset=".959" stop-color="#749cff"/><stop offset="1" stop-color="#d6fcff"/>
+    </linearGradient>
+    <linearGradient id="glass" x1=".08" x2=".96" y1=".17" y2=".9">
+      <stop stop-color="#84edff" stop-opacity=".72"/><stop offset=".29" stop-color="#426bce" stop-opacity=".51"/>
+      <stop offset=".6" stop-color="#313aaf" stop-opacity=".58"/><stop offset=".87" stop-color="#9781ff" stop-opacity=".78"/>
+      <stop offset="1" stop-color="#d6d6ff" stop-opacity=".86"/>
+    </linearGradient>
+    <linearGradient id="stroke" x2=".93" y2=".74">
+      <stop stop-color="#a1dcff"/><stop offset=".17" stop-color="#f9ffff"/><stop offset=".41" stop-color="#7eafff"/>
+      <stop offset=".62" stop-color="#d4c9ff"/><stop offset=".84" stop-color="white"/><stop offset="1" stop-color="#a784ff"/>
+    </linearGradient>
+    <linearGradient id="shine9" x1=".08" y1=".45" x2=".84" y2=".9">
+      <stop stop-color="#defbff" stop-opacity=".72"/><stop offset=".37" stop-color="#defbff" stop-opacity=".18"/>
+      <stop offset=".41" stop-color="#ddeaff" stop-opacity=".02"/><stop offset=".78" stop-color="#ffffff" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="iris9" cx=".5" cy=".5" r=".52">
+      <stop offset=".60" stop-color="#f4ffff" stop-opacity="0"/><stop offset=".85" stop-color="#c9f3ff" stop-opacity=".07"/>
+      <stop offset=".939" stop-color="#defdff" stop-opacity=".66"/><stop offset="1" stop-color="#edefec" stop-opacity=".23"/>
+    </radialGradient>
+    <linearGradient id="fold9" x1=".13" y1=".12" x2=".83" y2="1">
+      <stop stop-color="#afa5ff" stop-opacity=".26"/><stop offset=".4" stop-color="#3e56d8" stop-opacity=".24"/>
+      <stop offset=".7" stop-color="#5d80ef" stop-opacity=".17"/><stop offset="1" stop-color="#bffafa" stop-opacity=".5"/>
+    </linearGradient>
+    <radialGradient id="falloff"><stop stop-color="white"/><stop offset=".6" stop-color="#aaa"/><stop offset="1"/></radialGradient>
+    <radialGradient id="aura"><stop stop-color="#426aff" stop-opacity=".65"/><stop offset="1" stop-color="#525eff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glint"><stop stop-color="#ffffff"/><stop offset=".12" stop-color="#a5daff" stop-opacity=".88"/><stop offset="1" stop-color="#7c96ff" stop-opacity="0"/></radialGradient>
+    <mask id="fade"><rect width="560" height="310" fill="url(#falloff)"/></mask>
+    <path id="face" d="M-121-8-16-61Q0-69 16-61L121-8Q137 0 121 8L16 61Q0 69-16 61L-121 8Q-137 0-121-8Z"/>
+    <path id="rim" d="M-129 0v14q0 4 8 8l105 53q16 8 32 0l105-53q8-4 8-8V0L0 54Z"/>
+    <clipPath id="faceClip"><use href="#face"/></clipPath>
+    <g id="bezel">
+      <use href="#rim" fill="url(#edge)" fill-opacity=".82" stroke="url(#stroke)" stroke-width="1.2"/>
+      <path d="M-128 10q1 4 9 8l103 52q16 8 32 0l103-52q8-4 9-8" stroke="#b1e6ff" opacity=".8"/>
+      <path d="M-126 6-15 62Q0 69 15 62L126 6" stroke="url(#stroke)" stroke-width="2.4"/>
+      <path d="M-122 18-102 28M-94 32-58 50M-53 53-42 58M12 76 43 60M111 25 125 18" stroke="white" opacity=".75" stroke-linecap="round"/>
+    </g>
+    <g id="deck">
+      <use href="#bezel"/>
+      <use href="#face" fill="url(#glass)" stroke="url(#stroke)" stroke-width="1.5"/>
+      <use href="#face" transform="scale(.93)" stroke="#b0a9ff" stroke-opacity=".72"/>
+      <path d="m-99 2 96 48L99-1" stroke="#acb5ff" stroke-opacity=".54"/>
+      <path d="M-88 29-75 36m8 4 4 2m6 3 4 2m6 3 4 2" stroke="#a6caff" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <g id="spark">
+      <circle r="13" fill="url(#glint)"/><path d="M-8 0H8M0-5V5" stroke="#dfefff" stroke-width="1.2"/><circle r="2.4" fill="#fff"/>
+    </g>
+    <g id="pin"><circle r="6" fill="#30266a" stroke="#827bf6"/><circle r="2.5" fill="#b9baff"/></g>
+  </defs>
+  <ellipse cx="276" cy="164" rx="265" ry="155" fill="url(#aura)" opacity=".63"/>
+  <rect width="560" height="310" fill="url(#floor)" mask="url(#fade)" opacity=".44"/>
+  <g stroke="url(#stroke)" stroke-width="1.15" opacity=".76">
+    <path d="m54 159 43-22 41 20 54-27m-79 75 43-22 39 20m158-32 87 43 54-27M386 190l59-29v-19l51-26M357 104l63-32 33 17"/>
+    <path stroke-dasharray="3 5" d="m110 79 71 35 55-28m114 128 76 38M214 217l-83 42m208-146L224 55"/>
+    <path d="M166 95v122m228-122v122M280 157v122" stroke="#b6b6ff" stroke-dasharray="2 4" opacity=".68"/>
+  </g>
+  <use href="#pin" x="54" y="159"/><use href="#pin" x="113" y="205"/><use href="#pin" x="440" y="214"/><use href="#pin" x="496" y="116"/><use href="#pin" x="453" y="89"/>
+  <use href="#spark" x="156" y="183"/><use href="#spark" x="445" y="161"/>
+  <g transform="translate(280 192)">
+    <ellipse cy="10" rx="174" ry="95" fill="url(#aura)"/>
+    <g class="plate lower"><use href="#deck"/><use href="#spark" x="76" y="31"/><use href="#spark" x="-105" y="16"/></g>
+  </g>
+  <g transform="translate(280 143)">
+    <ellipse cy="16" rx="162" ry="80" fill="url(#aura)"/>
+    <g class="plate middle"><use href="#deck"/><use href="#spark" x="19" y="60"/><use href="#spark" x="-72" y="33"/></g>
+  </g>
+  <g transform="translate(280 94)">
+    <ellipse cy="21" rx="158" ry="81" fill="url(#aura)"/>
+    <g class="plate upper">
+      <use href="#bezel"/>
+      <use href="#face" fill="url(#sheet)" stroke="url(#stroke)" stroke-width="2"/>
+      <g clip-path="url(#faceClip)">
+        <path d="M-160 0C-62-98 28-4 149-79V88H-155Z" fill="url(#fold9)"/>
+        <path d="M-134-5Q-49 72 50 2T141 47V90H-153Z" fill="url(#fold9)"/>
+        <path class="shimmer" d="M-196 89-39-100H48L-62 72ZM0 91 113-95H206L34 90Z" fill="url(#shine9)"/>
+        <ellipse rx="148" ry="81" fill="url(#iris9)"/>
+      </g>
+      <use href="#face" transform="scale(.958)" stroke="url(#stroke)" stroke-opacity=".94" stroke-width="1.6"/>
+      <use href="#face" transform="scale(.925)" stroke="#ecfeff" stroke-opacity=".57"/>
+      <use href="#face" transform="scale(.72)" stroke="#e1ebff" stroke-opacity=".24"/>
+      <path d="m-43-4 31 16 52-27" stroke="#2646a7" stroke-opacity=".6" stroke-linecap="round" stroke-linejoin="round" stroke-width="15" transform="translate(0 6)"/>
+      <path d="m-43-4 31 16 52-27" stroke="#fcfeff" stroke-linecap="round" stroke-linejoin="round" stroke-width="15"/>
+      <use href="#spark" x="105" y="16"/><use href="#spark" x="-115" y="-11"/><use href="#spark" y="65"/><use href="#spark" x="49" y="-44"/>
+    </g>
+  </g>
+  <g class="glyphs" transform="translate(112 100)">
+    <rect x="-23" y="-17" width="46" height="34" rx="10" fill="#172344" fill-opacity=".8" stroke="url(#stroke)"/>
+    <path d="m-7-5-6 5 6 5m14-10 6 5-6 5M2-8l-4 16" stroke="#c0baff" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+  </g>
+  <g class="glyphs" transform="translate(451 183)">
+    <rect x="-23" y="-17" width="46" height="34" rx="10" fill="#172344" fill-opacity=".8" stroke="url(#stroke)"/>
+    <path d="M-14 0h9" stroke="#ff9ba8" stroke-linecap="round" stroke-width="2.5"/>
+    <path d="M4 0h10M9-5V5" stroke="#7ef2ce" stroke-linecap="round" stroke-width="2.5"/>
+  </g>
+</svg></div>
+    </div>
+    <div class="specimen">
+     <div class="spread"><h3>故障现场</h3><span class="hint" id="previewPass"></span></div>
+     <div id="previewCode"></div>
+     <div id="specChecks"></div>
+    </div>
+    <ol class="path">
+     <li><span><svg class="i" aria-hidden="true"><use href="#i-file"/></svg></span><div><b>读取提案</b><small id="pathHint">复用真实回答</small></div></li>
+     <li><span><svg class="i" aria-hidden="true"><use href="#i-fork"/></svg></span><div><b>人工审批</b><small>逐行对比差异</small></div></li>
+     <li><span><svg class="i" aria-hidden="true"><use href="#i-seal"/></svg></span><div><b>独立验收</b><small>执行三组测试</small></div></li>
+    </ol>
+   </section>
+   <section class="panel detail" id="detail" hidden tabindex="-1" aria-labelledby="title">
+     <div class="spread topmeta">
+      <div class="eyebrow"><span id="origin"></span></div>
+      <a id="download" class="smallbtn" download><svg class="i" aria-hidden="true"><use href="#i-save"/></svg>导出 JSON</a>
+     </div>
+     <div class="row titlebox"><h2 id="title"></h2><span class="tag" id="badge" aria-live="polite"></span></div>
+     <p id="goal"></p>
+     <div id="progress" class="progress" aria-label="三轮预算"></div>
+     <p id="identity" class="hint"></p>
+     <details id="baseline">
+      <summary id="beforeTitle">故障源码与公开检查</summary>
+      <div id="code"></div>
+      <div id="before"></div>
+     </details>
+     <div id="rounds"></div>
+     <div class="action">
+       <p id="advice"></p>
+       <div class="actions">
+        <button type="button" id="reject" class="danger"><svg class="i" aria-hidden="true"><use href="#i-close"/></svg>拒绝并结束</button>
+        <button type="button" id="approve" class="primary"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>批准并复测</button>
+        <button type="button" id="next" class="primary">读取首轮提案</button>
+       </div>
+     </div>
+     <button type="button" id="resetView" class="as-link"><svg class="i" aria-hidden="true"><use href="#i-left"/></svg>返回任务预览</button>
+   </section>
+   <p class="scope-note">测试对象为 6 个开源函数的人工故障副本。保留样例不发送给模型。</p>
+  </div>
+ </div>
+</main>
+<dialog id="results" aria-labelledby="overview">
+ <div class="spread d-head"><h2 id="overview">实验记录</h2><button type="button" id="close" class="icon-btn" aria-label="关闭"><svg class="i" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+ <div id="studies"></div>
+</dialog>
+<div id="toast" role="status" hidden></div>
+</body>
+</html>

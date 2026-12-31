@@ -1,0 +1,873 @@
+{
+  "phase": "exploratory",
+  "origin_sha256": "32e21f238689cbde1d67e2503df05c909cc5118e1d94cf09708f603d4b05179f",
+  "protocol_sha256": "990dfd2bd1da82ae5b1cacb4d62072d25587b463fc9f6df703f38288e58b542f",
+  "public_hidden_points": 140,
+  "endpoint_points": 86,
+  "four_point_total": 56,
+  "ablation_witnesses": 56,
+  "representatives": 1820,
+  "cases": {
+    "shipping": {
+      "probes": [
+        0,
+        9999,
+        10000,
+        1000000
+      ],
+      "labels": [
+        false,
+        false,
+        true,
+        true
+      ],
+      "ablation": [
+        {
+          "omitted": 0,
+          "expression": "n != 9999",
+          "first_error": {
+            "n": 0,
+            "expected": 800,
+            "actual": 0
+          }
+        },
+        {
+          "omitted": 9999,
+          "expression": "n >= 9999",
+          "first_error": {
+            "n": 9999,
+            "expected": 800,
+            "actual": 0
+          }
+        },
+        {
+          "omitted": 10000,
+          "expression": "n > 10000",
+          "first_error": {
+            "n": 10000,
+            "expected": 0,
+            "actual": 800
+          }
+        },
+        {
+          "omitted": 1000000,
+          "expression": "n == 10000",
+          "first_error": {
+            "n": 10001,
+            "expected": 0,
+            "actual": 800
+          }
+        }
+      ],
+      "syntax": {
+        "representatives": 130,
+        "represented_forms": 4000006000000,
+        "accepted_forms": 2,
+        "false_accept": 0,
+        "false_reject": 0
+      }
+    },
+    "stock": {
+      "probes": [
+        0,
+        9,
+        10,
+        1000000
+      ],
+      "labels": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "ablation": [
+        {
+          "omitted": 0,
+          "expression": "n == 9",
+          "first_error": {
+            "n": 0,
+            "expected": 1,
+            "actual": 0
+          }
+        },
+        {
+          "omitted": 9,
+          "expression": "n < 9",
+          "first_error": {
+            "n": 9,
+            "expected": 1,
+            "actual": 0
+          }
+        },
+        {
+          "omitted": 10,
+          "expression": "n <= 10",
+          "first_error": {
+            "n": 10,
+            "expected": 0,
+            "actual": 1
+          }
+        },
+        {
+          "omitted": 1000000,
+          "expression": "n != 10",
+          "first_error": {
+            "n": 11,
+            "expected": 0,
+            "actual": 1
+          }
+        }
+      ],
+      "syntax": {
+        "representatives": 130,
+        "represented_forms": 4000006000000,
+        "accepted_forms": 4,
+        "false_accept": 0,
+        "false_reject": 0
+      }
+    },
+    "coupon": {
+      "probes": [
+        0,
+        20000,
+        20001,
+        1000000
+      ],
+      "labels": [
+        false,
+        false,
+        true,
+        true
+      ],
+      "ablation": [
+        {
+          "omitted": 0,
+          "expression": "n != 20000",
+          "first_error": {
+            "n": 0,
+            "expected": 0,
+            "actual": 1500
+          }
+        },
+        {
+          "omitted": 20000,
+          "expression": "n >= 20000",
+          "first_error": {
+            "n": 20000,
+            "expected": 0,
+            "actual": 1500
+          }
+        },
+        {
+          "omitted": 20001,
+          "expression": "n > 20001",
+          "first_error": {
+            "n": 20001,
+            "expected": 1500,
+            "actual": 0
+          }
+        },
+        {
+          "omitted": 1000000,
+          "expression": "n == 20001",
+          "first_error": {
+            "n": 20002,
+            "expected": 1500,
+            "actual": 0
+          }
+        }
+      ],
+      "syntax": {
+        "representatives": 130,
+        "represented_forms": 4000006000000,
+        "accepted_forms": 2,
+        "false_accept": 0,
+        "false_reject": 0
+      }
+    },
+    "page": {
+      "probes": [
+        0,
+        50,
+        51,
+        1000000
+      ],
+      "labels": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "ablation": [
+        {
+          "omitted": 0,
+          "expression": "n == 50",
+          "first_error": {
+            "n": 0,
+            "expected": 1,
+            "actual": 0
+          }
+        },
+        {
+          "omitted": 50,
+          "expression": "n < 50",
+          "first_error": {
+            "n": 50,
+            "expected": 1,
+            "actual": 0
+          }
+        },
+        {
+          "omitted": 51,
+          "expression": "n <= 51",
+          "first_error": {
+            "n": 51,
+            "expected": 0,
+            "actual": 1
+          }
+        },
+        {
+          "omitted": 1000000,
+          "expression": "n != 51",
+          "first_error": {
+            "n": 52,
+            "expected": 0,
+            "actual": 1
+          }
+        }
+      ],
+      "syntax": {
+        "representatives": 130,
+        "represented_forms": 4000006000000,
+        "accepted_forms": 4,
+        "false_accept": 0,
+        "false_reject": 0
+      }
+    },
+    "delay": {
+      "probes": [
+        0,
+        30,
+        31,
+        1000000
+      ],
+      "labels": [
+        false,
+        false,
+        true,
+        true
+      ],
+      "ablation": [
+        {
+          "omitted": 0,
+          "expression": "n != 30",
+          "first_error": {
+            "n": 0,
+            "expected": 0,
+            "actual": 1
+          }
+        },
+        {
+          "omitted": 30,
+          "expression": "n >= 30",
+          "first_error": {
+            "n": 30,
+            "expected": 0,
+            "actual": 1
+          }
+        },
+        {
+          "omitted": 31,
+          "expression": "n > 31",
+          "first_error": {
+            "n": 31,
+            "expected": 1,
+            "actual": 0
+          }
+        },
+        {
+          "omitted": 1000000,
+          "expression": "n == 31",
+          "first_error": {
+            "n": 32,
+            "expected": 1,
+            "actual": 0
+          }
+        }
+      ],
+      "syntax": {
+        "representatives": 130,
+        "represented_forms": 4000006000000,
+        "accepted_forms": 2,
+        "false_accept": 0,
+        "false_reject": 0
+      }
+    },
+    "points": {
+      "probes": [
+        0,
+        599,
+        600,
+        1000000
+      ],
+      "labels": [
+        false,
+        false,
+        true,
+        true
+      ],
+      "ablation": [
+        {
+          "omitted": 0,
+          "expression": "n != 599",
+          "first_error": {
+            "n": 0,
+            "expected": 1,
+            "actual": 2
+          }
+        },
+        {
+          "omitted": 599,
+          "expression": "n >= 599",
+          "first_error": {
+            "n": 599,
+            "expected": 1,
+            "actual": 2
+          }
+        },
+        {
+          "omitted": 600,
+          "expression": "n > 600",
+          "first_error": {
+            "n": 600,
+            "expected": 2,
+            "actual": 1
+          }
+        },
+        {
+          "omitted": 1000000,
+          "expression": "n == 600",
+          "first_error": {
+            "n": 601,
+            "expected": 2,
+            "actual": 1
+          }
+        }
+      ],
+      "syntax": {
+        "representatives": 130,
+        "represented_forms": 4000006000000,
+        "accepted_forms": 2,
+        "false_accept": 0,
+        "false_reject": 0
+      }
+    },
+    "parcel": {
+      "probes": [
+        0,
+        4200,
+        4201,
+        1000000
+      ],
+      "labels": [
+        false,
+        false,
+        true,
+        true
+      ],
+      "ablation": [
+        {
+          "omitted": 0,
+          "expression": "n != 4200",
+          "first_error": {
+            "n": 0,
+            "expected": 0,
+            "actual": 320
+          }
+        },
+        {
+          "omitted": 4200,
+          "expression": "n >= 4200",
+          "first_error": {
+            "n": 4200,
+            "expected": 0,
+            "actual": 320
+          }
+        },
+        {
+          "omitted": 4201,
+          "expression": "n > 4201",
+          "first_error": {
+            "n": 4201,
+            "expected": 320,
+            "actual": 0
+          }
+        },
+        {
+          "omitted": 1000000,
+          "expression": "n == 4201",
+          "first_error": {
+            "n": 4202,
+            "expected": 320,
+            "actual": 0
+          }
+        }
+      ],
+      "syntax": {
+        "representatives": 130,
+        "represented_forms": 4000006000000,
+        "accepted_forms": 2,
+        "false_accept": 0,
+        "false_reject": 0
+      }
+    },
+    "seat": {
+      "probes": [
+        0,
+        15,
+        16,
+        1000000
+      ],
+      "labels": [
+        false,
+        false,
+        true,
+        true
+      ],
+      "ablation": [
+        {
+          "omitted": 0,
+          "expression": "n != 15",
+          "first_error": {
+            "n": 0,
+            "expected": 1,
+            "actual": 2
+          }
+        },
+        {
+          "omitted": 15,
+          "expression": "n >= 15",
+          "first_error": {
+            "n": 15,
+            "expected": 1,
+            "actual": 2
+          }
+        },
+        {
+          "omitted": 16,
+          "expression": "n > 16",
+          "first_error": {
+            "n": 16,
+            "expected": 2,
+            "actual": 1
+          }
+        },
+        {
+          "omitted": 1000000,
+          "expression": "n == 16",
+          "first_error": {
+            "n": 17,
+            "expected": 2,
+            "actual": 1
+          }
+        }
+      ],
+      "syntax": {
+        "representatives": 130,
+        "represented_forms": 4000006000000,
+        "accepted_forms": 2,
+        "false_accept": 0,
+        "false_reject": 0
+      }
+    },
+    "lending": {
+      "probes": [
+        0,
+        21,
+        22,
+        1000000
+      ],
+      "labels": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "ablation": [
+        {
+          "omitted": 0,
+          "expression": "n == 21",
+          "first_error": {
+            "n": 0,
+            "expected": 0,
+            "actual": 1
+          }
+        },
+        {
+          "omitted": 21,
+          "expression": "n < 21",
+          "first_error": {
+            "n": 21,
+            "expected": 0,
+            "actual": 1
+          }
+        },
+        {
+          "omitted": 22,
+          "expression": "n <= 22",
+          "first_error": {
+            "n": 22,
+            "expected": 1,
+            "actual": 0
+          }
+        },
+        {
+          "omitted": 1000000,
+          "expression": "n != 22",
+          "first_error": {
+            "n": 23,
+            "expected": 1,
+            "actual": 0
+          }
+        }
+      ],
+      "syntax": {
+        "representatives": 130,
+        "represented_forms": 4000006000000,
+        "accepted_forms": 4,
+        "false_accept": 0,
+        "false_reject": 0
+      }
+    },
+    "quality": {
+      "probes": [
+        0,
+        6,
+        7,
+        1000000
+      ],
+      "labels": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "ablation": [
+        {
+          "omitted": 0,
+          "expression": "n == 6",
+          "first_error": {
+            "n": 0,
+            "expected": 1,
+            "actual": 0
+          }
+        },
+        {
+          "omitted": 6,
+          "expression": "n < 6",
+          "first_error": {
+            "n": 6,
+            "expected": 1,
+            "actual": 0
+          }
+        },
+        {
+          "omitted": 7,
+          "expression": "n <= 7",
+          "first_error": {
+            "n": 7,
+            "expected": 0,
+            "actual": 1
+          }
+        },
+        {
+          "omitted": 1000000,
+          "expression": "n != 7",
+          "first_error": {
+            "n": 8,
+            "expected": 0,
+            "actual": 1
+          }
+        }
+      ],
+      "syntax": {
+        "representatives": 130,
+        "represented_forms": 4000006000000,
+        "accepted_forms": 4,
+        "false_accept": 0,
+        "false_reject": 0
+      }
+    },
+    "kilowatt": {
+      "probes": [
+        0,
+        275,
+        276,
+        1000000
+      ],
+      "labels": [
+        false,
+        false,
+        true,
+        true
+      ],
+      "ablation": [
+        {
+          "omitted": 0,
+          "expression": "n != 275",
+          "first_error": {
+            "n": 0,
+            "expected": 2,
+            "actual": 3
+          }
+        },
+        {
+          "omitted": 275,
+          "expression": "n >= 275",
+          "first_error": {
+            "n": 275,
+            "expected": 2,
+            "actual": 3
+          }
+        },
+        {
+          "omitted": 276,
+          "expression": "n > 276",
+          "first_error": {
+            "n": 276,
+            "expected": 3,
+            "actual": 2
+          }
+        },
+        {
+          "omitted": 1000000,
+          "expression": "n == 276",
+          "first_error": {
+            "n": 277,
+            "expected": 3,
+            "actual": 2
+          }
+        }
+      ],
+      "syntax": {
+        "representatives": 130,
+        "represented_forms": 4000006000000,
+        "accepted_forms": 2,
+        "false_accept": 0,
+        "false_reject": 0
+      }
+    },
+    "bundle": {
+      "probes": [
+        0,
+        31,
+        32,
+        1000000
+      ],
+      "labels": [
+        false,
+        false,
+        true,
+        true
+      ],
+      "ablation": [
+        {
+          "omitted": 0,
+          "expression": "n != 31",
+          "first_error": {
+            "n": 0,
+            "expected": 4,
+            "actual": 9
+          }
+        },
+        {
+          "omitted": 31,
+          "expression": "n >= 31",
+          "first_error": {
+            "n": 31,
+            "expected": 4,
+            "actual": 9
+          }
+        },
+        {
+          "omitted": 32,
+          "expression": "n > 32",
+          "first_error": {
+            "n": 32,
+            "expected": 9,
+            "actual": 4
+          }
+        },
+        {
+          "omitted": 1000000,
+          "expression": "n == 32",
+          "first_error": {
+            "n": 33,
+            "expected": 9,
+            "actual": 4
+          }
+        }
+      ],
+      "syntax": {
+        "representatives": 130,
+        "represented_forms": 4000006000000,
+        "accepted_forms": 2,
+        "false_accept": 0,
+        "false_reject": 0
+      }
+    },
+    "pixel": {
+      "probes": [
+        0,
+        1536,
+        1537,
+        1000000
+      ],
+      "labels": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "ablation": [
+        {
+          "omitted": 0,
+          "expression": "n == 1536",
+          "first_error": {
+            "n": 0,
+            "expected": 1,
+            "actual": 0
+          }
+        },
+        {
+          "omitted": 1536,
+          "expression": "n < 1536",
+          "first_error": {
+            "n": 1536,
+            "expected": 1,
+            "actual": 0
+          }
+        },
+        {
+          "omitted": 1537,
+          "expression": "n <= 1537",
+          "first_error": {
+            "n": 1537,
+            "expected": 0,
+            "actual": 1
+          }
+        },
+        {
+          "omitted": 1000000,
+          "expression": "n != 1537",
+          "first_error": {
+            "n": 1538,
+            "expected": 0,
+            "actual": 1
+          }
+        }
+      ],
+      "syntax": {
+        "representatives": 130,
+        "represented_forms": 4000006000000,
+        "accepted_forms": 4,
+        "false_accept": 0,
+        "false_reject": 0
+      }
+    },
+    "queue": {
+      "probes": [
+        0,
+        12,
+        13,
+        1000000
+      ],
+      "labels": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "ablation": [
+        {
+          "omitted": 0,
+          "expression": "n == 12",
+          "first_error": {
+            "n": 0,
+            "expected": 2,
+            "actual": 5
+          }
+        },
+        {
+          "omitted": 12,
+          "expression": "n < 12",
+          "first_error": {
+            "n": 12,
+            "expected": 2,
+            "actual": 5
+          }
+        },
+        {
+          "omitted": 13,
+          "expression": "n <= 13",
+          "first_error": {
+            "n": 13,
+            "expected": 5,
+            "actual": 2
+          }
+        },
+        {
+          "omitted": 1000000,
+          "expression": "n != 13",
+          "first_error": {
+            "n": 14,
+            "expected": 5,
+            "actual": 2
+          }
+        }
+      ],
+      "syntax": {
+        "representatives": 130,
+        "represented_forms": 4000006000000,
+        "accepted_forms": 4,
+        "false_accept": 0,
+        "false_reject": 0
+      }
+    }
+  },
+  "cohorts": {
+    "first": {
+      "n": 110,
+      "accepted": 108,
+      "unparsed": 1,
+      "false_accept": 0,
+      "false_reject": 0,
+      "disagreement_with_ends": 0
+    },
+    "retry": {
+      "n": 10,
+      "accepted": 9,
+      "unparsed": 0,
+      "false_accept": 0,
+      "false_reject": 0,
+      "disagreement_with_ends": 0
+    },
+    "menu": {
+      "n": 56,
+      "accepted": 51,
+      "unparsed": 0,
+      "false_accept": 0,
+      "false_reject": 0,
+      "disagreement_with_ends": 0
+    },
+    "grid": {
+      "n": 2688,
+      "accepted": 40,
+      "unparsed": 0,
+      "false_accept": 0,
+      "false_reject": 0,
+      "disagreement_with_ends": 0
+    }
+  },
+  "new_api_calls": 0
+}

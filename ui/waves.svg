@@ -1,0 +1,27 @@
+<div class="waves" aria-hidden="true">
+ <svg viewBox="0 0 1600 610" fill="none" preserveAspectRatio="none">
+  <defs>
+   <linearGradient id="silk" x1="0" y1=".38" x2="1" y2=".03">
+    <stop stop-color="#9b68ff" stop-opacity=".06"/><stop offset=".32" stop-color="#8242ff" stop-opacity=".14"/>
+    <stop offset=".59" stop-color="#7467fa" stop-opacity=".48"/><stop offset=".77" stop-color="#4a8dff" stop-opacity=".28"/>
+    <stop offset="1" stop-color="#3dd3f8" stop-opacity=".7"/>
+   </linearGradient>
+   <linearGradient id="ice" x1="0" y1="0" x2="1" y2=".03">
+    <stop stop-color="#5858e1" stop-opacity=".18"/><stop offset=".53" stop-color="#a994ff" stop-opacity=".06"/>
+    <stop offset=".73" stop-color="#61abff" stop-opacity=".72"/><stop offset="1" stop-color="#45ffef" stop-opacity=".52"/>
+   </linearGradient>
+   <linearGradient id="flare" x1=".6" y1=".75" x2=".96" y2=".1">
+    <stop stop-color="#8c4dff" stop-opacity="0"/><stop offset=".55" stop-color="#656ff7" stop-opacity=".3"/>
+    <stop offset=".78" stop-color="#519dfa" stop-opacity=".52"/><stop offset="1" stop-color="#91edff" stop-opacity=".09"/>
+   </linearGradient>
+   <filter id="haze" x="-15%" y="-50%" width="130%" height="200%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="29"/></filter>
+  </defs>
+  <path d="M-50 506C212 341 497 508 790 302S1187 -34 1435 20Q1566 37 1680 -150V103C1488 323 1270 128 995 339S212 500 -100 601Z" fill="url(#silk)" filter="url(#haze)" opacity=".67"/>
+  <path d="M0 470C364 263 510 543 876 285C1129 107 1343 191 1670 -68V38C1417 363 1210 179 888 397C549 627 227 294 0 537Z" fill="url(#flare)" opacity=".8"/>
+  <path d="M0 522C320 281 645 558 945 348C1255 132 1510 285 1693 -122L1686 91C1463 407 1281 219 959 418C600 653 335 293 0 585Z" fill="url(#silk)" opacity=".51"/>
+  <path d="M-10 531C300 303 636 593 949 351C1230 134 1531 274 1690 -120" stroke="url(#ice)" opacity=".65" stroke-width="1.4"/>
+  <path d="M-50 493C342 269 576 600 836 367S1349 235 1652 48L1652 170C1378 410 1118 224 871 419S200 314 -50 561Z" fill="url(#silk)" opacity=".36"/>
+  <path d="M-50 440C260 294 509 568 881 278C1100 107 1368 174 1658 -68" stroke="url(#ice)" opacity=".42" stroke-width="1.5"/>
+  <path d="M567 473C841 357 923 532 1298 352S1577 152 1660 154" stroke="url(#ice)" stroke-width="57" opacity=".45" filter="url(#haze)"/>
+ </svg>
+</div>

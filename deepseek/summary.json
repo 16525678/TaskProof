@@ -1,0 +1,206 @@
+{
+  "model": "deepseek-flash",
+  "usage": {
+    "all": {
+      "generations": 209,
+      "input_tokens": 26074,
+      "output_tokens": 677,
+      "ms": 270392
+    },
+    "by_stage": {
+      "02": {
+        "generations": 27,
+        "input_tokens": 4965,
+        "output_tokens": 50,
+        "ms": 36216
+      },
+      "03": {
+        "generations": 54,
+        "input_tokens": 7320,
+        "output_tokens": 54,
+        "ms": 69470
+      },
+      "04": {
+        "generations": 12,
+        "input_tokens": 1180,
+        "output_tokens": 56,
+        "ms": 15468
+      },
+      "05": {
+        "generations": 2,
+        "input_tokens": 267,
+        "output_tokens": 11,
+        "ms": 2546
+      },
+      "06": {
+        "generations": 96,
+        "input_tokens": 8574,
+        "output_tokens": 407,
+        "ms": 123019
+      },
+      "07": {
+        "generations": 18,
+        "input_tokens": 3768,
+        "output_tokens": 99,
+        "ms": 23673
+      },
+      "08": {
+        "generations": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "ms": 0
+      }
+    },
+    "reused_demo": true,
+    "calls_sha256": "ef45f3ba2fadbb3eb67b5f0bffc83d4fe8bb01086d1396bac3a6dddf2d3c35f5"
+  },
+  "stages": {
+    "tools": {
+      "total": 9,
+      "passed": 9,
+      "status": {
+        "passed": 6,
+        "unchanged": 3
+      },
+      "groups": {
+        "compact": 3,
+        "names": 3,
+        "reverse": 3
+      }
+    },
+    "choice": {
+      "total": 54,
+      "passed": 50,
+      "status": {
+        "passed": 50,
+        "wrong": 4
+      },
+      "groups": {
+        "bug": 17,
+        "cap": 15,
+        "clean": 18
+      }
+    },
+    "condition": {
+      "total": 12,
+      "passed": 10,
+      "status": {
+        "passed": 10,
+        "invalid": 2
+      },
+      "groups": {
+        "source": 5,
+        "spec": 5
+      }
+    },
+    "console": {
+      "total": 4,
+      "passed": 2,
+      "status": {
+        "passed": 2,
+        "rejected": 1,
+        "invalid": 1
+      },
+      "groups": {
+        "bug": 1,
+        "cap": 1,
+        "clean": 0
+      }
+    },
+    "factors": {
+      "total": 96,
+      "passed": 94,
+      "status": {
+        "passed": 94,
+        "wrong": 1,
+        "invalid": 1
+      },
+      "groups": {
+        "both": 23,
+        "source": 24,
+        "spec": 24,
+        "tests": 23
+      }
+    },
+    "functions": {
+      "total": 18,
+      "passed": 16,
+      "status": {
+        "passed": 16,
+        "invalid": 2
+      },
+      "tasks": {
+        "sheet": 1,
+        "index": 3,
+        "letters": 3,
+        "pixels": 3,
+        "iso": 3,
+        "clock": 3
+      }
+    },
+    "retries": {
+      "pairs": 18,
+      "first_pass": 16,
+      "blind": {
+        "passed": 16,
+        "stops": {
+          "passed": 16,
+          "invalid": 2
+        },
+        "per_task": {
+          "sheet": 1,
+          "index": 3,
+          "letters": 3,
+          "pixels": 3,
+          "iso": 3,
+          "clock": 3
+        },
+        "turns": 18,
+        "fresh": 0,
+        "retried": 0,
+        "approved_turns": 16,
+        "ms": 0,
+        "input_tokens": 0,
+        "output_tokens": 0
+      },
+      "feedback": {
+        "passed": 16,
+        "stops": {
+          "passed": 16,
+          "invalid": 2
+        },
+        "per_task": {
+          "sheet": 1,
+          "index": 3,
+          "letters": 3,
+          "pixels": 3,
+          "iso": 3,
+          "clock": 3
+        },
+        "turns": 18,
+        "fresh": 0,
+        "retried": 0,
+        "approved_turns": 16,
+        "ms": 0,
+        "input_tokens": 0,
+        "output_tokens": 0
+      },
+      "joint": {
+        "00": 2,
+        "01": 0,
+        "10": 0,
+        "11": 16
+      }
+    }
+  },
+  "sha256": {
+    "plan.json": "3bb5bbb1d772a8402edeba0a2876c33e89e306856b2c9a823c3701bbac38f30d",
+    "tools.json": "1b928bf9af839ed85bac8bf9c735606445f99960eb10b11d5ea89038c380599a",
+    "choice.json": "0e5b64b4a4299fd4c2fe69cd96e563014993f9ea6cdc0ae041676fe4ed1351df",
+    "condition.json": "f0c8a5f83a151857f995ae3b565433e49bfe490595e8c48cb590295820538452",
+    "console.json": "c1b00d97bb362b7a107bf1254320d4ed53ea3d4dd557c267f15656c88f09caf4",
+    "factors.json": "f35af20a5f2f7e0dfbcfb2c1f22448b50cbad6ba542b772d018866979276833d",
+    "functions.json": "5d9ed9cabba6e7fea38ca5e3baeb6798134b7134fde69a7015bd132a06dc0f19",
+    "retries.json": "a9f3c415938c012fce1098489b0f5d70d7b96640bbf4586dabc500d24a9f2817"
+  }
+}

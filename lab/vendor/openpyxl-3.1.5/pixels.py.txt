@@ -1,0 +1,2 @@
+def points_to_pixels(value, dpi=96):
+    return int(math.ceil(value * dpi / 72))

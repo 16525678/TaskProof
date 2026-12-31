@@ -1,0 +1,42 @@
+<section class="chapter" id="bounds" aria-labelledby="boundsTitle">
+  <div class="chapter-title">
+   <div class="title-group"><span class="number">03</span><h2 id="boundsTitle">边界实验</h2></div>
+   <button class="smallbtn" id="exportBounds" type="button">{{save}}导出实验</button>
+  </div>
+  <div class="panel bounds-grid">
+   <div class="study">
+    <span class="eyebrow"><span class="led"></span>v0.9　/　离线复验</span>
+    <h3>换个验收器，结果会变吗？</h3>
+    <div class="big-result" id="bScore"></div>
+    <p id="bFinding"></p>
+    <div class="study-divider"></div>
+    <h4>多少错误条件被放过？</h4>
+    <p class="hint" id="bSynthetic"></p>
+    <div class="chart9" id="bChart"></div>
+    <p class="scope9" id="bScope"></p>
+   </div>
+   <div class="sandbox9">
+    <div class="spread"><h3>试一条条件</h3><button class="as-link" id="bOriginal" type="button">查看原回答 {{right}}</button></div>
+    <div id="bPicker" class="seg" role="group" aria-label="选择边界案例">
+      <button type="button">等价连比</button><button type="button">漏掉零</button>
+      <button type="button">多设上限</button><button type="button">差一像素</button>
+    </div>
+    <div class="bFields">
+      <label>规则<span class="select"><select id="bTask" aria-label="实验规则"></select>{{down}}</span></label>
+      <label>候选条件<input id="bExpr" type="text" spellcheck="false" autocomplete="off" maxlength="64" aria-describedby="bHint"></label>
+    </div>
+    <p id="bHint" class="hint"></p>
+    <div class="bRoutes" id="bRoutes"></div>
+    <p class="bTip">四个验收点 · 点选任意一个，看去掉它会漏过什么。</p>
+    <div class="bPoints" id="bPoints" role="group" aria-label="选择一个点查看去掉它会漏过的错误条件"></div>
+    <div class="bVerdict" role="status" aria-live="polite" id="bVerdict"></div>
+    <div class="spread bSource"><span id="bSource"></span><button id="bRestore" class="as-link" type="button">{{refresh}}重置</button></div>
+   </div>
+  </div>
+  <details class="bound-note">
+    <summary>为什么选这四个点？</summary>
+    <p>前提是输入为非负整数，业务规则只有一个切换点，比较常数不超过 999999。从公开样例中找出结果相反的两个相邻整数，再加上 0 和 1000000。点一下上面的任意测试点，就能看到去掉它会放过的错误条件。</p>
+    <p>候选只允许 <code>n 比较符 整数</code> 或 <code>整数 &lt;= n &lt;= 整数</code> 这样的升序连比。单比较可用 &lt;、&lt;=、&gt;、&gt;=、==、!=，连比两侧可用 &lt; 或 &lt;=。各项之间恰好一个空格。不会执行输入的代码，也不会替代人工审批。</p>
+    <p id="bDesign"></p>
+  </details>
+ </section>

@@ -1,0 +1,29 @@
+<section id="review10" aria-labelledby="reviewTitle">
+  <div class="r10Heading">
+    <div class="title-group"><span class="r10Mark">{{checks}}</span><h2 id="reviewTitle">验收复盘</h2></div>
+    <span class="r10Source">v1.0　/　离线执行记录</span>
+  </div>
+  <article class="panel r10Panel">
+    <div class="r10Stats">
+      <div><strong>首答验收 <b id="r10Score"></b></strong>
+        <p>同一批 110 条原答，纠正 3 条误拒。另有 2 条需重试。</p>
+      </div>
+      <div class="r10Meter"><div id="r10Bar" aria-hidden="true"></div><span>原有通过 105</span><span>恢复 3</span><span>未过 2</span></div>
+    </div>
+    <div class="r10Grid">
+      <div class="r10Rail" id="r10Choices" role="group" aria-label="查看验收案例"></div>
+      <div class="r10Body">
+        <div class="r10Row"><span id="r10Id"></span>
+          <button class="smallbtn" type="button" id="r10Open" aria-haspopup="dialog">查看原答 {{expand}}</button></div>
+        <div id="r10Details" aria-live="polite" aria-atomic="true">
+          <div class="r10Row"><h3 id="r10Name"></h3><span id="r10Verdict"></span></div>
+          <p class="r10Reason" id="r10Reason"></p>
+          <div class="r10Flow" id="r10Flow"></div>
+          <div id="r10Tests"></div>
+        </div>
+        <button class="smallbtn" type="button" id="r10Retry" hidden></button>
+      </div>
+    </div>
+  </article>
+  <p class="r10Foot">仅复验 DeepSeek Flash 历史回答，不改原评分。压力样例为手工构造；本次没有新增模型调用。</p>
+</section>

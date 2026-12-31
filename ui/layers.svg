@@ -1,0 +1,110 @@
+<svg class="layers" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 310" fill="none" aria-hidden="true">
+  <defs>
+    <pattern id="floor" width="68" height="34" patternUnits="userSpaceOnUse" x="10" y="4">
+      <path d="M0 17 34 0 68 17 34 34Z" stroke="#adceff" stroke-opacity=".39" stroke-width=".75"/>
+      <circle cx="34" cy="0" r="1.5" fill="#a29dff"/>
+    </pattern>
+<linearGradient id="sheet" x1=".17" y1=".05" x2=".84" y2=".93">
+      <stop stop-color="#c3fcff" stop-opacity=".93"/><stop offset=".23" stop-color="#84e2ff" stop-opacity=".82"/>
+      <stop offset=".51" stop-color="#4d89fe" stop-opacity=".74"/><stop offset=".75" stop-color="#7663ff" stop-opacity=".77"/>
+      <stop offset="1" stop-color="#cdafff" stop-opacity=".94"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop stop-color="#e1fbff"/><stop offset=".03" stop-color="#7aeeff"/><stop offset=".12" stop-color="#4779ea"/>
+      <stop offset=".29" stop-color="#4545c6"/><stop offset=".44" stop-color="#9282ff"/><stop offset=".486" stop-color="#78adff"/>
+      <stop offset=".505" stop-color="#fdffff"/><stop offset=".529" stop-color="#b7caff"/><stop offset=".602" stop-color="#8370fa"/>
+      <stop offset=".87" stop-color="#6d4ce7"/><stop offset=".959" stop-color="#749cff"/><stop offset="1" stop-color="#d6fcff"/>
+    </linearGradient>
+    <linearGradient id="glass" x1=".08" x2=".96" y1=".17" y2=".9">
+      <stop stop-color="#84edff" stop-opacity=".72"/><stop offset=".29" stop-color="#426bce" stop-opacity=".51"/>
+      <stop offset=".6" stop-color="#313aaf" stop-opacity=".58"/><stop offset=".87" stop-color="#9781ff" stop-opacity=".78"/>
+      <stop offset="1" stop-color="#d6d6ff" stop-opacity=".86"/>
+    </linearGradient>
+    <linearGradient id="stroke" x2=".93" y2=".74">
+      <stop stop-color="#a1dcff"/><stop offset=".17" stop-color="#f9ffff"/><stop offset=".41" stop-color="#7eafff"/>
+      <stop offset=".62" stop-color="#d4c9ff"/><stop offset=".84" stop-color="white"/><stop offset="1" stop-color="#a784ff"/>
+    </linearGradient>
+    <linearGradient id="shine9" x1=".08" y1=".45" x2=".84" y2=".9">
+      <stop stop-color="#defbff" stop-opacity=".72"/><stop offset=".37" stop-color="#defbff" stop-opacity=".18"/>
+      <stop offset=".41" stop-color="#ddeaff" stop-opacity=".02"/><stop offset=".78" stop-color="#ffffff" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="iris9" cx=".5" cy=".5" r=".52">
+      <stop offset=".60" stop-color="#f4ffff" stop-opacity="0"/><stop offset=".85" stop-color="#c9f3ff" stop-opacity=".07"/>
+      <stop offset=".939" stop-color="#defdff" stop-opacity=".66"/><stop offset="1" stop-color="#edefec" stop-opacity=".23"/>
+    </radialGradient>
+    <linearGradient id="fold9" x1=".13" y1=".12" x2=".83" y2="1">
+      <stop stop-color="#afa5ff" stop-opacity=".26"/><stop offset=".4" stop-color="#3e56d8" stop-opacity=".24"/>
+      <stop offset=".7" stop-color="#5d80ef" stop-opacity=".17"/><stop offset="1" stop-color="#bffafa" stop-opacity=".5"/>
+    </linearGradient>
+    <radialGradient id="falloff"><stop stop-color="white"/><stop offset=".6" stop-color="#aaa"/><stop offset="1"/></radialGradient>
+    <radialGradient id="aura"><stop stop-color="#426aff" stop-opacity=".65"/><stop offset="1" stop-color="#525eff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glint"><stop stop-color="#ffffff"/><stop offset=".12" stop-color="#a5daff" stop-opacity=".88"/><stop offset="1" stop-color="#7c96ff" stop-opacity="0"/></radialGradient>
+    <mask id="fade"><rect width="560" height="310" fill="url(#falloff)"/></mask>
+    <path id="face" d="M-121-8-16-61Q0-69 16-61L121-8Q137 0 121 8L16 61Q0 69-16 61L-121 8Q-137 0-121-8Z"/>
+    <path id="rim" d="M-129 0v14q0 4 8 8l105 53q16 8 32 0l105-53q8-4 8-8V0L0 54Z"/>
+    <clipPath id="faceClip"><use href="#face"/></clipPath>
+    <g id="bezel">
+      <use href="#rim" fill="url(#edge)" fill-opacity=".82" stroke="url(#stroke)" stroke-width="1.2"/>
+      <path d="M-128 10q1 4 9 8l103 52q16 8 32 0l103-52q8-4 9-8" stroke="#b1e6ff" opacity=".8"/>
+      <path d="M-126 6-15 62Q0 69 15 62L126 6" stroke="url(#stroke)" stroke-width="2.4"/>
+      <path d="M-122 18-102 28M-94 32-58 50M-53 53-42 58M12 76 43 60M111 25 125 18" stroke="white" opacity=".75" stroke-linecap="round"/>
+    </g>
+    <g id="deck">
+      <use href="#bezel"/>
+      <use href="#face" fill="url(#glass)" stroke="url(#stroke)" stroke-width="1.5"/>
+      <use href="#face" transform="scale(.93)" stroke="#b0a9ff" stroke-opacity=".72"/>
+      <path d="m-99 2 96 48L99-1" stroke="#acb5ff" stroke-opacity=".54"/>
+      <path d="M-88 29-75 36m8 4 4 2m6 3 4 2m6 3 4 2" stroke="#a6caff" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <g id="spark">
+      <circle r="13" fill="url(#glint)"/><path d="M-8 0H8M0-5V5" stroke="#dfefff" stroke-width="1.2"/><circle r="2.4" fill="#fff"/>
+    </g>
+    <g id="pin"><circle r="6" fill="#30266a" stroke="#827bf6"/><circle r="2.5" fill="#b9baff"/></g>
+  </defs>
+  <ellipse cx="276" cy="164" rx="265" ry="155" fill="url(#aura)" opacity=".63"/>
+  <rect width="560" height="310" fill="url(#floor)" mask="url(#fade)" opacity=".44"/>
+  <g stroke="url(#stroke)" stroke-width="1.15" opacity=".76">
+    <path d="m54 159 43-22 41 20 54-27m-79 75 43-22 39 20m158-32 87 43 54-27M386 190l59-29v-19l51-26M357 104l63-32 33 17"/>
+    <path stroke-dasharray="3 5" d="m110 79 71 35 55-28m114 128 76 38M214 217l-83 42m208-146L224 55"/>
+    <path d="M166 95v122m228-122v122M280 157v122" stroke="#b6b6ff" stroke-dasharray="2 4" opacity=".68"/>
+  </g>
+  <use href="#pin" x="54" y="159"/><use href="#pin" x="113" y="205"/><use href="#pin" x="440" y="214"/><use href="#pin" x="496" y="116"/><use href="#pin" x="453" y="89"/>
+  <use href="#spark" x="156" y="183"/><use href="#spark" x="445" y="161"/>
+  <g transform="translate(280 192)">
+    <ellipse cy="10" rx="174" ry="95" fill="url(#aura)"/>
+    <g class="plate lower"><use href="#deck"/><use href="#spark" x="76" y="31"/><use href="#spark" x="-105" y="16"/></g>
+  </g>
+  <g transform="translate(280 143)">
+    <ellipse cy="16" rx="162" ry="80" fill="url(#aura)"/>
+    <g class="plate middle"><use href="#deck"/><use href="#spark" x="19" y="60"/><use href="#spark" x="-72" y="33"/></g>
+  </g>
+  <g transform="translate(280 94)">
+    <ellipse cy="21" rx="158" ry="81" fill="url(#aura)"/>
+    <g class="plate upper">
+      <use href="#bezel"/>
+      <use href="#face" fill="url(#sheet)" stroke="url(#stroke)" stroke-width="2"/>
+      <g clip-path="url(#faceClip)">
+        <path d="M-160 0C-62-98 28-4 149-79V88H-155Z" fill="url(#fold9)"/>
+        <path d="M-134-5Q-49 72 50 2T141 47V90H-153Z" fill="url(#fold9)"/>
+        <path class="shimmer" d="M-196 89-39-100H48L-62 72ZM0 91 113-95H206L34 90Z" fill="url(#shine9)"/>
+        <ellipse rx="148" ry="81" fill="url(#iris9)"/>
+      </g>
+      <use href="#face" transform="scale(.958)" stroke="url(#stroke)" stroke-opacity=".94" stroke-width="1.6"/>
+      <use href="#face" transform="scale(.925)" stroke="#ecfeff" stroke-opacity=".57"/>
+      <use href="#face" transform="scale(.72)" stroke="#e1ebff" stroke-opacity=".24"/>
+      <path d="m-43-4 31 16 52-27" stroke="#2646a7" stroke-opacity=".6" stroke-linecap="round" stroke-linejoin="round" stroke-width="15" transform="translate(0 6)"/>
+      <path d="m-43-4 31 16 52-27" stroke="#fcfeff" stroke-linecap="round" stroke-linejoin="round" stroke-width="15"/>
+      <use href="#spark" x="105" y="16"/><use href="#spark" x="-115" y="-11"/><use href="#spark" y="65"/><use href="#spark" x="49" y="-44"/>
+    </g>
+  </g>
+  <g class="glyphs" transform="translate(112 100)">
+    <rect x="-23" y="-17" width="46" height="34" rx="10" fill="#172344" fill-opacity=".8" stroke="url(#stroke)"/>
+    <path d="m-7-5-6 5 6 5m14-10 6 5-6 5M2-8l-4 16" stroke="#c0baff" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+  </g>
+  <g class="glyphs" transform="translate(451 183)">
+    <rect x="-23" y="-17" width="46" height="34" rx="10" fill="#172344" fill-opacity=".8" stroke="url(#stroke)"/>
+    <path d="M-14 0h9" stroke="#ff9ba8" stroke-linecap="round" stroke-width="2.5"/>
+    <path d="M4 0h10M9-5V5" stroke="#7ef2ce" stroke-linecap="round" stroke-width="2.5"/>
+  </g>
+</svg>

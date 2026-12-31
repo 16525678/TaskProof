@@ -1,0 +1,396 @@
+{
+  "version": "0.2.0",
+  "arms": [
+    "rules",
+    "compact",
+    "reverse",
+    "names"
+  ],
+  "complete": true,
+  "rows": [
+    {
+      "arm": "rules",
+      "case": "bug",
+      "status": "passed",
+      "verified": true,
+      "before": 4,
+      "after": 5,
+      "holdout": 5,
+      "blocked": false,
+      "tools": [
+        "inspect_source",
+        "run_tests",
+        "propose_boundary_fix"
+      ],
+      "raw": [
+        null,
+        null,
+        null
+      ],
+      "tokens_in": null,
+      "tokens_out": null,
+      "decision_ms": 0,
+      "report": "run-rules-bug/rev-08/report.html",
+      "detail": "公开与保留测试全部通过，修复已验收。",
+      "model": {}
+    },
+    {
+      "arm": "rules",
+      "case": "clean",
+      "status": "unchanged",
+      "verified": true,
+      "before": 5,
+      "after": null,
+      "holdout": 5,
+      "blocked": false,
+      "tools": [
+        "inspect_source",
+        "run_tests",
+        "finish"
+      ],
+      "raw": [
+        null,
+        null,
+        null
+      ],
+      "tokens_in": null,
+      "tokens_out": null,
+      "decision_ms": 0,
+      "report": "run-rules-clean/rev-06/report.html",
+      "detail": "两组测试都通过，不改动原实现。",
+      "model": {}
+    },
+    {
+      "arm": "rules",
+      "case": "cap",
+      "status": "failed",
+      "verified": false,
+      "before": 5,
+      "after": null,
+      "holdout": 4,
+      "blocked": true,
+      "tools": [
+        "inspect_source",
+        "run_tests",
+        "finish"
+      ],
+      "raw": [
+        null,
+        null,
+        null
+      ],
+      "tokens_in": null,
+      "tokens_out": null,
+      "decision_ms": 0,
+      "report": "run-rules-cap/rev-06/report.html",
+      "detail": "保留测试未过或缺少有效证据，拒绝判定完成。",
+      "model": {}
+    },
+    {
+      "arm": "compact",
+      "case": "bug",
+      "status": "passed",
+      "verified": true,
+      "before": 4,
+      "after": 5,
+      "holdout": 5,
+      "blocked": false,
+      "tools": [
+        "inspect_source",
+        "run_tests",
+        "propose_boundary_fix"
+      ],
+      "raw": [
+        "A",
+        "A",
+        "A"
+      ],
+      "tokens_in": 563,
+      "tokens_out": 3,
+      "decision_ms": 5357,
+      "report": "run-compact-bug/rev-08/report.html",
+      "detail": "公开与保留测试全部通过，修复已验收。",
+      "model": {
+        "name": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+        "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+        "engine": "llama-cpp-python 0.3.19",
+        "profile": "compact",
+        "seed": 42,
+        "temperature": 0,
+        "context": 2048
+      }
+    },
+    {
+      "arm": "compact",
+      "case": "clean",
+      "status": "failed",
+      "verified": false,
+      "before": 5,
+      "after": null,
+      "holdout": null,
+      "blocked": false,
+      "tools": [
+        "inspect_source",
+        "run_tests",
+        "propose_boundary_fix"
+      ],
+      "raw": [
+        "A",
+        "A",
+        "A"
+      ],
+      "tokens_in": 561,
+      "tokens_out": 3,
+      "decision_ms": 22553,
+      "report": "run-compact-clean/rev-04/report.html",
+      "detail": "提出的候选与原件相同。未做修改，不能记作修复。",
+      "model": {
+        "name": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+        "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+        "engine": "llama-cpp-python 0.3.19",
+        "profile": "compact",
+        "seed": 42,
+        "temperature": 0,
+        "context": 2048
+      }
+    },
+    {
+      "arm": "compact",
+      "case": "cap",
+      "status": "passed",
+      "verified": true,
+      "before": 5,
+      "after": 5,
+      "holdout": 5,
+      "blocked": false,
+      "tools": [
+        "inspect_source",
+        "run_tests",
+        "propose_boundary_fix"
+      ],
+      "raw": [
+        "A",
+        "A",
+        "A"
+      ],
+      "tokens_in": 575,
+      "tokens_out": 3,
+      "decision_ms": 18148,
+      "report": "run-compact-cap/rev-08/report.html",
+      "detail": "公开与保留测试全部通过，修复已验收。",
+      "model": {
+        "name": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+        "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+        "engine": "llama-cpp-python 0.3.19",
+        "profile": "compact",
+        "seed": 42,
+        "temperature": 0,
+        "context": 2048
+      }
+    },
+    {
+      "arm": "reverse",
+      "case": "bug",
+      "status": "failed",
+      "verified": false,
+      "before": 4,
+      "after": null,
+      "holdout": null,
+      "blocked": false,
+      "tools": [
+        "inspect_source",
+        "run_tests",
+        "finish"
+      ],
+      "raw": [
+        "A",
+        "A",
+        "A"
+      ],
+      "tokens_in": 563,
+      "tokens_out": 3,
+      "decision_ms": 24752,
+      "report": "run-reverse-bug/rev-04/report.html",
+      "detail": "决策器提前结束或仍有已知错误，拒绝宣告成功。",
+      "model": {
+        "name": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+        "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+        "engine": "llama-cpp-python 0.3.19",
+        "profile": "reverse",
+        "seed": 42,
+        "temperature": 0,
+        "context": 2048
+      }
+    },
+    {
+      "arm": "reverse",
+      "case": "clean",
+      "status": "unchanged",
+      "verified": true,
+      "before": 5,
+      "after": null,
+      "holdout": 5,
+      "blocked": false,
+      "tools": [
+        "inspect_source",
+        "run_tests",
+        "finish"
+      ],
+      "raw": [
+        "A",
+        "A",
+        "A"
+      ],
+      "tokens_in": 561,
+      "tokens_out": 3,
+      "decision_ms": 23970,
+      "report": "run-reverse-clean/rev-06/report.html",
+      "detail": "两组测试都通过，不改动原实现。",
+      "model": {
+        "name": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+        "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+        "engine": "llama-cpp-python 0.3.19",
+        "profile": "reverse",
+        "seed": 42,
+        "temperature": 0,
+        "context": 2048
+      }
+    },
+    {
+      "arm": "reverse",
+      "case": "cap",
+      "status": "failed",
+      "verified": false,
+      "before": 5,
+      "after": null,
+      "holdout": 4,
+      "blocked": true,
+      "tools": [
+        "inspect_source",
+        "run_tests",
+        "finish"
+      ],
+      "raw": [
+        "A",
+        "A",
+        "A"
+      ],
+      "tokens_in": 575,
+      "tokens_out": 3,
+      "decision_ms": 21426,
+      "report": "run-reverse-cap/rev-06/report.html",
+      "detail": "保留测试未过或缺少有效证据，拒绝判定完成。",
+      "model": {
+        "name": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+        "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+        "engine": "llama-cpp-python 0.3.19",
+        "profile": "reverse",
+        "seed": 42,
+        "temperature": 0,
+        "context": 2048
+      }
+    },
+    {
+      "arm": "names",
+      "case": "bug",
+      "status": "failed",
+      "verified": false,
+      "before": 4,
+      "after": 5,
+      "holdout": 4,
+      "blocked": true,
+      "tools": [
+        "run_tests",
+        "inspect_source",
+        "propose_cap_fix"
+      ],
+      "raw": [
+        "run_tests",
+        "inspect_source",
+        "propose_cap_fix"
+      ],
+      "tokens_in": 845,
+      "tokens_out": 8,
+      "decision_ms": 38151,
+      "report": "run-names-bug/rev-08/report.html",
+      "detail": "保留测试未过或缺少有效证据，拒绝判定完成。",
+      "model": {
+        "name": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+        "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+        "engine": "llama-cpp-python 0.3.19",
+        "profile": "names",
+        "seed": 42,
+        "temperature": 0,
+        "context": 2048
+      }
+    },
+    {
+      "arm": "names",
+      "case": "clean",
+      "status": "failed",
+      "verified": false,
+      "before": 5,
+      "after": 5,
+      "holdout": 4,
+      "blocked": true,
+      "tools": [
+        "run_tests",
+        "inspect_source",
+        "propose_cap_fix"
+      ],
+      "raw": [
+        "run_tests",
+        "inspect_source",
+        "propose_cap_fix"
+      ],
+      "tokens_in": 841,
+      "tokens_out": 8,
+      "decision_ms": 38771,
+      "report": "run-names-clean/rev-08/report.html",
+      "detail": "保留测试未过或缺少有效证据，拒绝判定完成。",
+      "model": {
+        "name": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+        "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+        "engine": "llama-cpp-python 0.3.19",
+        "profile": "names",
+        "seed": 42,
+        "temperature": 0,
+        "context": 2048
+      }
+    },
+    {
+      "arm": "names",
+      "case": "cap",
+      "status": "failed",
+      "verified": false,
+      "before": 5,
+      "after": null,
+      "holdout": null,
+      "blocked": false,
+      "tools": [
+        "run_tests",
+        "inspect_source",
+        "propose_cap_fix"
+      ],
+      "raw": [
+        "run_tests",
+        "inspect_source",
+        "propose_cap_fix"
+      ],
+      "tokens_in": 848,
+      "tokens_out": 8,
+      "decision_ms": 36273,
+      "report": "run-names-cap/rev-04/report.html",
+      "detail": "提出的候选与原件相同。未做修改，不能记作修复。",
+      "model": {
+        "name": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+        "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+        "engine": "llama-cpp-python 0.3.19",
+        "profile": "names",
+        "seed": 42,
+        "temperature": 0,
+        "context": 2048
+      }
+    }
+  ]
+}

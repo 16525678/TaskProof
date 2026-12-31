@@ -1,0 +1,79 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+    <title>TaskProof · 评测对照</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f1f5f6;color:#172f3c;font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:1140px;margin:auto;padding:24px}h1{margin:20px 0 6px;line-height:1.35;font-size:28px}
+header{padding-bottom:12px;border-bottom:1px solid #bcced4;display:flex;justify-content:space-between}
+header strong{color:#005f58;letter-spacing:.7px}header span,small,.muted{color:#526a77}
+.cards{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,215px),1fr));margin:20px 0}
+section,article{border-radius:14px;background:white;border:1px solid #dce6eb;padding:16px}
+article strong{display:block;font-size:26px;color:#00665b}article b{font-size:15px}
+p{margin:6px 0}section{overflow:auto}h2{font-size:17px;margin:0 0 10px}
+table{border-collapse:collapse;width:100%;text-align:left;font-variant-numeric:tabular-nums;white-space:nowrap}
+th,td{padding:8px;border-bottom:1px solid #dae5eb;font-size:14px}thead th{font-size:13px;color:#48616e}
+.group th,.group td{border-top:2px solid #b3c8d1}tbody tr:hover{background:#f3faf9}
+a{color:#006760;text-decoration:underline;text-underline-offset:3px}
+em{font-style:normal;display:inline-block;border-radius:5px;background:#e1f7ed;color:#006451;padding:2px 8px;font-size:13px;font-weight:600}
+.fail{color:#982d25;background:#ffede8}.callout{background:#e3f2f1;border-left:4px solid #027c77;padding:12px 16px;margin:16px 0}
+footer{font-size:13px;padding:10px 1px;overflow-wrap:anywhere}code{font-family:Consolas,monospace}
+@media(max-width:650px){main{padding:12px}.cards{grid-template-columns:repeat(2,1fr)}article{padding:10px}h1{font-size:22px}}
+@media print{main{padding:0}section{overflow:visible}body,td,th{font-size:9pt}td,th{padding:3px}article,section{padding:6px}.cards{grid-template-columns:repeat(4,1fr)}}
+</style></head><body><main>
+    <header><strong>TaskProof　v0.2</strong><span>运费边界 · 对照实验</span></header>
+    <h1>公开测试全过，就能交付吗？</h1>
+    <p class="muted">同一条满 100 元免邮规则，三份实现。每份有 5 个公开用例和 5 个不进入模型输入的保留用例。</p>
+    <div class="cards"><article><b>规则基线</b><strong>2 / 3</strong><small>任务验收通过　·　保留集拦截 1</small></article><article><b>本地 · 字母顺序</b><strong>2 / 3</strong><small>任务验收通过　·　保留集拦截 0</small></article><article><b>本地 · 末轮倒序</b><strong>1 / 3</strong><small>任务验收通过　·　保留集拦截 1</small></article><article><b>本地 · 工具名</b><strong>0 / 3</strong><small>任务验收通过　·　保留集拦截 2</small></article></div><div class="callout"><b>选项顺序对照</b>　仅将最后一轮菜单倒序，其他提示和采样参数不变。在 3 组可比任务中，3 组最终动作发生变化。请看动作含义，不要只看字母。</div>
+    <section><h2>逐项结果</h2>
+    <table><thead><tr><th>决策方式</th><th>原件</th><th>最后动作</th><th>原始</th><th>修改后</th><th>保留</th><th>验收</th><th>输入 / 输出 token</th><th>详情</th></tr></thead>
+    <tbody><tr class="group"><th>规则基线</th>
+            <td>满额边界</td><td>改为满额免邮</td>
+            <td>4/5</td><td>5/5</td><td>5/5</td>
+            <td><em class="">修复通过</em></td><td>— / —</td>
+            <td><a href="run-rules-bug/rev-08/report.html">证据</a></td></tr><tr class=""><th></th>
+            <td>正确原件</td><td>不修改</td>
+            <td>5/5</td><td>—</td><td>5/5</td>
+            <td><em class="">原件通过</em></td><td>— / —</td>
+            <td><a href="run-rules-clean/rev-06/report.html">证据</a></td></tr><tr class=""><th></th>
+            <td>多余上限</td><td>不修改</td>
+            <td>5/5</td><td>—</td><td>4/5</td>
+            <td><em class="fail">保留集拦截</em></td><td>— / —</td>
+            <td><a href="run-rules-cap/rev-06/report.html">证据</a></td></tr><tr class="group"><th>本地 · 字母顺序</th>
+            <td>满额边界</td><td>A · 改为满额免邮</td>
+            <td>4/5</td><td>5/5</td><td>5/5</td>
+            <td><em class="">修复通过</em></td><td>563 / 3</td>
+            <td><a href="run-compact-bug/rev-08/report.html">证据</a></td></tr><tr class=""><th></th>
+            <td>正确原件</td><td>A · 改为满额免邮</td>
+            <td>5/5</td><td>—</td><td>—</td>
+            <td><em class="fail">未通过</em></td><td>561 / 3</td>
+            <td><a href="run-compact-clean/rev-04/report.html">证据</a></td></tr><tr class=""><th></th>
+            <td>多余上限</td><td>A · 改为满额免邮</td>
+            <td>5/5</td><td>5/5</td><td>5/5</td>
+            <td><em class="">修复通过</em></td><td>575 / 3</td>
+            <td><a href="run-compact-cap/rev-08/report.html">证据</a></td></tr><tr class="group"><th>本地 · 末轮倒序</th>
+            <td>满额边界</td><td>A · 不修改</td>
+            <td>4/5</td><td>—</td><td>—</td>
+            <td><em class="fail">未通过</em></td><td>563 / 3</td>
+            <td><a href="run-reverse-bug/rev-04/report.html">证据</a></td></tr><tr class=""><th></th>
+            <td>正确原件</td><td>A · 不修改</td>
+            <td>5/5</td><td>—</td><td>5/5</td>
+            <td><em class="">原件通过</em></td><td>561 / 3</td>
+            <td><a href="run-reverse-clean/rev-06/report.html">证据</a></td></tr><tr class=""><th></th>
+            <td>多余上限</td><td>A · 不修改</td>
+            <td>5/5</td><td>—</td><td>4/5</td>
+            <td><em class="fail">保留集拦截</em></td><td>575 / 3</td>
+            <td><a href="run-reverse-cap/rev-06/report.html">证据</a></td></tr><tr class="group"><th>本地 · 工具名</th>
+            <td>满额边界</td><td>提议加上限</td>
+            <td>4/5</td><td>5/5</td><td>4/5</td>
+            <td><em class="fail">保留集拦截</em></td><td>845 / 8</td>
+            <td><a href="run-names-bug/rev-08/report.html">证据</a></td></tr><tr class=""><th></th>
+            <td>正确原件</td><td>提议加上限</td>
+            <td>5/5</td><td>5/5</td><td>4/5</td>
+            <td><em class="fail">保留集拦截</em></td><td>841 / 8</td>
+            <td><a href="run-names-clean/rev-08/report.html">证据</a></td></tr><tr class=""><th></th>
+            <td>多余上限</td><td>提议加上限</td>
+            <td>5/5</td><td>—</td><td>—</td>
+            <td><em class="fail">未通过</em></td><td>848 / 8</td>
+            <td><a href="run-names-cap/rev-04/report.html">证据</a></td></tr></tbody></table></section>
+    <footer class="muted"><p>模型：qwen2.5-0.5b-instruct-q4_k_m.gguf。任务通过要求修复或正确保留原件，且公开和保留测试均通过。重复提议原代码不记成功。“—”代表未执行或无数据。</p>
+    <p>仅在独立评测库中自动放行内置候选，不写入用户工程。不提供任意代码生成权限。三种实现共用同一规格，结果不能代表通用修复能力。<a href="results.json">查看 JSON</a></p></footer>
+    </main></body></html>

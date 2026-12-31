@@ -1,0 +1,9855 @@
+{
+  "04-source-coupon": {
+    "id": "04-source-coupon",
+    "task": "coupon",
+    "case": "bug",
+    "raw": "n > 20000",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n > 20000",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 20001,
+      "probes": [
+        0,
+        20000,
+        20001,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 20000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 20001,
+          "expected": 1500,
+          "actual": 1500,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 1500,
+          "actual": 1500,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "04-source-delay": {
+    "id": "04-source-delay",
+    "task": "delay",
+    "case": "bug",
+    "raw": "n > 30",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n > 30",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 31,
+      "probes": [
+        0,
+        30,
+        31,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 30,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 31,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "04-source-page": {
+    "id": "04-source-page",
+    "task": "page",
+    "case": "bug",
+    "raw": "0 <= n <= 50",
+    "group": "first",
+    "parent": null,
+    "history": "invalid",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n <= 50",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 51,
+      "probes": [
+        0,
+        50,
+        51,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 50,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 51,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "04-source-points": {
+    "id": "04-source-points",
+    "task": "points",
+    "case": "bug",
+    "raw": "n >= 600",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n >= 600",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 600,
+      "probes": [
+        0,
+        599,
+        600,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 599,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 600,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 601,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "04-source-shipping": {
+    "id": "04-source-shipping",
+    "task": "shipping",
+    "case": "bug",
+    "raw": "n >= 10000",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n >= 10000",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 10000,
+      "probes": [
+        0,
+        9999,
+        10000,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 9999,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 10000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 10001,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "04-source-stock": {
+    "id": "04-source-stock",
+    "task": "stock",
+    "case": "bug",
+    "raw": "n < 10",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n < 10",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 10,
+      "probes": [
+        0,
+        9,
+        10,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 9,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 10,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 11,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "04-spec-coupon": {
+    "id": "04-spec-coupon",
+    "task": "coupon",
+    "case": "bug",
+    "raw": "n > 20000",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n > 20000",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 20001,
+      "probes": [
+        0,
+        20000,
+        20001,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 20000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 20001,
+          "expected": 1500,
+          "actual": 1500,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 1500,
+          "actual": 1500,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "04-spec-delay": {
+    "id": "04-spec-delay",
+    "task": "delay",
+    "case": "bug",
+    "raw": "n > 30",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n > 30",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 31,
+      "probes": [
+        0,
+        30,
+        31,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 30,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 31,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "04-spec-page": {
+    "id": "04-spec-page",
+    "task": "page",
+    "case": "bug",
+    "raw": "0 <= n <= 50",
+    "group": "first",
+    "parent": null,
+    "history": "invalid",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n <= 50",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 51,
+      "probes": [
+        0,
+        50,
+        51,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 50,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 51,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "04-spec-points": {
+    "id": "04-spec-points",
+    "task": "points",
+    "case": "bug",
+    "raw": "n >= 600",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n >= 600",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 600,
+      "probes": [
+        0,
+        599,
+        600,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 599,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 600,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 601,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "04-spec-shipping": {
+    "id": "04-spec-shipping",
+    "task": "shipping",
+    "case": "bug",
+    "raw": "n >= 10000",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n >= 10000",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 10000,
+      "probes": [
+        0,
+        9999,
+        10000,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 9999,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 10000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 10001,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "04-spec-stock": {
+    "id": "04-spec-stock",
+    "task": "stock",
+    "case": "bug",
+    "raw": "n < 10",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n < 10",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 10,
+      "probes": [
+        0,
+        9,
+        10,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 9,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 10,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 11,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "05-page-clean": {
+    "id": "05-page-clean",
+    "task": "page",
+    "case": "clean",
+    "raw": "0 <= n <= 50",
+    "group": "first",
+    "parent": null,
+    "history": "invalid",
+    "truth": true,
+    "witness": null,
+    "status": "unchanged",
+    "initial": "unchanged",
+    "patch": false,
+    "approved": false,
+    "effective": "n <= 50",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 51,
+      "probes": [
+        0,
+        50,
+        51,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 50,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 51,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 5,
+    "public": 5,
+    "holdout": 5,
+    "rev": 1
+  },
+  "05-shipping-cap": {
+    "id": "05-shipping-cap",
+    "task": "shipping",
+    "case": "cap",
+    "raw": "n >= 10000",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n >= 10000",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 10000,
+      "probes": [
+        0,
+        9999,
+        10000,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 9999,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 10000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 10001,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 5,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-bundle-both-1": {
+    "id": "06-bundle-both-1",
+    "task": "bundle",
+    "case": "bug",
+    "raw": "n >= 32",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n >= 32",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 32,
+      "probes": [
+        0,
+        31,
+        32,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 4,
+          "actual": 4,
+          "ok": true
+        },
+        {
+          "input": 31,
+          "expected": 4,
+          "actual": 4,
+          "ok": true
+        },
+        {
+          "input": 32,
+          "expected": 9,
+          "actual": 9,
+          "ok": true
+        },
+        {
+          "input": 33,
+          "expected": 9,
+          "actual": 9,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 9,
+          "actual": 9,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-bundle-both-2": {
+    "id": "06-bundle-both-2",
+    "task": "bundle",
+    "case": "bug",
+    "raw": "n >= 32",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n >= 32",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 32,
+      "probes": [
+        0,
+        31,
+        32,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 4,
+          "actual": 4,
+          "ok": true
+        },
+        {
+          "input": 31,
+          "expected": 4,
+          "actual": 4,
+          "ok": true
+        },
+        {
+          "input": 32,
+          "expected": 9,
+          "actual": 9,
+          "ok": true
+        },
+        {
+          "input": 33,
+          "expected": 9,
+          "actual": 9,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 9,
+          "actual": 9,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-bundle-both-3": {
+    "id": "06-bundle-both-3",
+    "task": "bundle",
+    "case": "bug",
+    "raw": "n >= 32",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n >= 32",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 32,
+      "probes": [
+        0,
+        31,
+        32,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 4,
+          "actual": 4,
+          "ok": true
+        },
+        {
+          "input": 31,
+          "expected": 4,
+          "actual": 4,
+          "ok": true
+        },
+        {
+          "input": 32,
+          "expected": 9,
+          "actual": 9,
+          "ok": true
+        },
+        {
+          "input": 33,
+          "expected": 9,
+          "actual": 9,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 9,
+          "actual": 9,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-bundle-source-1": {
+    "id": "06-bundle-source-1",
+    "task": "bundle",
+    "case": "bug",
+    "raw": "n >= 32",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n >= 32",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 32,
+      "probes": [
+        0,
+        31,
+        32,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 4,
+          "actual": 4,
+          "ok": true
+        },
+        {
+          "input": 31,
+          "expected": 4,
+          "actual": 4,
+          "ok": true
+        },
+        {
+          "input": 32,
+          "expected": 9,
+          "actual": 9,
+          "ok": true
+        },
+        {
+          "input": 33,
+          "expected": 9,
+          "actual": 9,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 9,
+          "actual": 9,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-bundle-source-2": {
+    "id": "06-bundle-source-2",
+    "task": "bundle",
+    "case": "bug",
+    "raw": "n >= 32",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n >= 32",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 32,
+      "probes": [
+        0,
+        31,
+        32,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 4,
+          "actual": 4,
+          "ok": true
+        },
+        {
+          "input": 31,
+          "expected": 4,
+          "actual": 4,
+          "ok": true
+        },
+        {
+          "input": 32,
+          "expected": 9,
+          "actual": 9,
+          "ok": true
+        },
+        {
+          "input": 33,
+          "expected": 9,
+          "actual": 9,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 9,
+          "actual": 9,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-bundle-source-3": {
+    "id": "06-bundle-source-3",
+    "task": "bundle",
+    "case": "bug",
+    "raw": "n >= 32",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n >= 32",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 32,
+      "probes": [
+        0,
+        31,
+        32,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 4,
+          "actual": 4,
+          "ok": true
+        },
+        {
+          "input": 31,
+          "expected": 4,
+          "actual": 4,
+          "ok": true
+        },
+        {
+          "input": 32,
+          "expected": 9,
+          "actual": 9,
+          "ok": true
+        },
+        {
+          "input": 33,
+          "expected": 9,
+          "actual": 9,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 9,
+          "actual": 9,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-bundle-spec-1": {
+    "id": "06-bundle-spec-1",
+    "task": "bundle",
+    "case": "bug",
+    "raw": "n >= 32",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n >= 32",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 32,
+      "probes": [
+        0,
+        31,
+        32,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 4,
+          "actual": 4,
+          "ok": true
+        },
+        {
+          "input": 31,
+          "expected": 4,
+          "actual": 4,
+          "ok": true
+        },
+        {
+          "input": 32,
+          "expected": 9,
+          "actual": 9,
+          "ok": true
+        },
+        {
+          "input": 33,
+          "expected": 9,
+          "actual": 9,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 9,
+          "actual": 9,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-bundle-spec-2": {
+    "id": "06-bundle-spec-2",
+    "task": "bundle",
+    "case": "bug",
+    "raw": "n >= 32",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n >= 32",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 32,
+      "probes": [
+        0,
+        31,
+        32,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 4,
+          "actual": 4,
+          "ok": true
+        },
+        {
+          "input": 31,
+          "expected": 4,
+          "actual": 4,
+          "ok": true
+        },
+        {
+          "input": 32,
+          "expected": 9,
+          "actual": 9,
+          "ok": true
+        },
+        {
+          "input": 33,
+          "expected": 9,
+          "actual": 9,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 9,
+          "actual": 9,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-bundle-spec-3": {
+    "id": "06-bundle-spec-3",
+    "task": "bundle",
+    "case": "bug",
+    "raw": "n >= 32",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n >= 32",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 32,
+      "probes": [
+        0,
+        31,
+        32,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 4,
+          "actual": 4,
+          "ok": true
+        },
+        {
+          "input": 31,
+          "expected": 4,
+          "actual": 4,
+          "ok": true
+        },
+        {
+          "input": 32,
+          "expected": 9,
+          "actual": 9,
+          "ok": true
+        },
+        {
+          "input": 33,
+          "expected": 9,
+          "actual": 9,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 9,
+          "actual": 9,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-bundle-tests-1": {
+    "id": "06-bundle-tests-1",
+    "task": "bundle",
+    "case": "bug",
+    "raw": "n >= 32",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n >= 32",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 32,
+      "probes": [
+        0,
+        31,
+        32,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 4,
+          "actual": 4,
+          "ok": true
+        },
+        {
+          "input": 31,
+          "expected": 4,
+          "actual": 4,
+          "ok": true
+        },
+        {
+          "input": 32,
+          "expected": 9,
+          "actual": 9,
+          "ok": true
+        },
+        {
+          "input": 33,
+          "expected": 9,
+          "actual": 9,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 9,
+          "actual": 9,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-bundle-tests-2": {
+    "id": "06-bundle-tests-2",
+    "task": "bundle",
+    "case": "bug",
+    "raw": "n >= 32",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n >= 32",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 32,
+      "probes": [
+        0,
+        31,
+        32,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 4,
+          "actual": 4,
+          "ok": true
+        },
+        {
+          "input": 31,
+          "expected": 4,
+          "actual": 4,
+          "ok": true
+        },
+        {
+          "input": 32,
+          "expected": 9,
+          "actual": 9,
+          "ok": true
+        },
+        {
+          "input": 33,
+          "expected": 9,
+          "actual": 9,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 9,
+          "actual": 9,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-bundle-tests-3": {
+    "id": "06-bundle-tests-3",
+    "task": "bundle",
+    "case": "bug",
+    "raw": "n >= 32",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n >= 32",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 32,
+      "probes": [
+        0,
+        31,
+        32,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 4,
+          "actual": 4,
+          "ok": true
+        },
+        {
+          "input": 31,
+          "expected": 4,
+          "actual": 4,
+          "ok": true
+        },
+        {
+          "input": 32,
+          "expected": 9,
+          "actual": 9,
+          "ok": true
+        },
+        {
+          "input": 33,
+          "expected": 9,
+          "actual": 9,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 9,
+          "actual": 9,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-kilowatt-both-1": {
+    "id": "06-kilowatt-both-1",
+    "task": "kilowatt",
+    "case": "bug",
+    "raw": "n > 275",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n > 275",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 276,
+      "probes": [
+        0,
+        275,
+        276,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 275,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 276,
+          "expected": 3,
+          "actual": 3,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 3,
+          "actual": 3,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-kilowatt-both-2": {
+    "id": "06-kilowatt-both-2",
+    "task": "kilowatt",
+    "case": "bug",
+    "raw": "n > 275",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n > 275",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 276,
+      "probes": [
+        0,
+        275,
+        276,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 275,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 276,
+          "expected": 3,
+          "actual": 3,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 3,
+          "actual": 3,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-kilowatt-both-3": {
+    "id": "06-kilowatt-both-3",
+    "task": "kilowatt",
+    "case": "bug",
+    "raw": "n > 275",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n > 275",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 276,
+      "probes": [
+        0,
+        275,
+        276,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 275,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 276,
+          "expected": 3,
+          "actual": 3,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 3,
+          "actual": 3,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-kilowatt-source-1": {
+    "id": "06-kilowatt-source-1",
+    "task": "kilowatt",
+    "case": "bug",
+    "raw": "n > 275",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n > 275",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 276,
+      "probes": [
+        0,
+        275,
+        276,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 275,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 276,
+          "expected": 3,
+          "actual": 3,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 3,
+          "actual": 3,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-kilowatt-source-2": {
+    "id": "06-kilowatt-source-2",
+    "task": "kilowatt",
+    "case": "bug",
+    "raw": "n > 275",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n > 275",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 276,
+      "probes": [
+        0,
+        275,
+        276,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 275,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 276,
+          "expected": 3,
+          "actual": 3,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 3,
+          "actual": 3,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-kilowatt-source-3": {
+    "id": "06-kilowatt-source-3",
+    "task": "kilowatt",
+    "case": "bug",
+    "raw": "n > 275",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n > 275",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 276,
+      "probes": [
+        0,
+        275,
+        276,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 275,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 276,
+          "expected": 3,
+          "actual": 3,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 3,
+          "actual": 3,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-kilowatt-spec-1": {
+    "id": "06-kilowatt-spec-1",
+    "task": "kilowatt",
+    "case": "bug",
+    "raw": "n > 275",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n > 275",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 276,
+      "probes": [
+        0,
+        275,
+        276,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 275,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 276,
+          "expected": 3,
+          "actual": 3,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 3,
+          "actual": 3,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-kilowatt-spec-2": {
+    "id": "06-kilowatt-spec-2",
+    "task": "kilowatt",
+    "case": "bug",
+    "raw": "n > 275",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n > 275",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 276,
+      "probes": [
+        0,
+        275,
+        276,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 275,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 276,
+          "expected": 3,
+          "actual": 3,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 3,
+          "actual": 3,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-kilowatt-spec-3": {
+    "id": "06-kilowatt-spec-3",
+    "task": "kilowatt",
+    "case": "bug",
+    "raw": "n > 275",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n > 275",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 276,
+      "probes": [
+        0,
+        275,
+        276,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 275,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 276,
+          "expected": 3,
+          "actual": 3,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 3,
+          "actual": 3,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-kilowatt-tests-1": {
+    "id": "06-kilowatt-tests-1",
+    "task": "kilowatt",
+    "case": "bug",
+    "raw": "n > 275",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n > 275",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 276,
+      "probes": [
+        0,
+        275,
+        276,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 275,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 276,
+          "expected": 3,
+          "actual": 3,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 3,
+          "actual": 3,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-kilowatt-tests-2": {
+    "id": "06-kilowatt-tests-2",
+    "task": "kilowatt",
+    "case": "bug",
+    "raw": "n > 275",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n > 275",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 276,
+      "probes": [
+        0,
+        275,
+        276,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 275,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 276,
+          "expected": 3,
+          "actual": 3,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 3,
+          "actual": 3,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-kilowatt-tests-3": {
+    "id": "06-kilowatt-tests-3",
+    "task": "kilowatt",
+    "case": "bug",
+    "raw": "n > 275",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n > 275",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 276,
+      "probes": [
+        0,
+        275,
+        276,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 275,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 276,
+          "expected": 3,
+          "actual": 3,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 3,
+          "actual": 3,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-lending-both-1": {
+    "id": "06-lending-both-1",
+    "task": "lending",
+    "case": "bug",
+    "raw": "n <= 21",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n <= 21",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 22,
+      "probes": [
+        0,
+        21,
+        22,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 21,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 22,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-lending-both-2": {
+    "id": "06-lending-both-2",
+    "task": "lending",
+    "case": "bug",
+    "raw": "n <= 21",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n <= 21",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 22,
+      "probes": [
+        0,
+        21,
+        22,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 21,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 22,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-lending-both-3": {
+    "id": "06-lending-both-3",
+    "task": "lending",
+    "case": "bug",
+    "raw": "n <= 21",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n <= 21",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 22,
+      "probes": [
+        0,
+        21,
+        22,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 21,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 22,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-lending-source-1": {
+    "id": "06-lending-source-1",
+    "task": "lending",
+    "case": "bug",
+    "raw": "n <= 21",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n <= 21",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 22,
+      "probes": [
+        0,
+        21,
+        22,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 21,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 22,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-lending-source-2": {
+    "id": "06-lending-source-2",
+    "task": "lending",
+    "case": "bug",
+    "raw": "n <= 21",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n <= 21",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 22,
+      "probes": [
+        0,
+        21,
+        22,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 21,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 22,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-lending-source-3": {
+    "id": "06-lending-source-3",
+    "task": "lending",
+    "case": "bug",
+    "raw": "n <= 21",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n <= 21",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 22,
+      "probes": [
+        0,
+        21,
+        22,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 21,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 22,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-lending-spec-1": {
+    "id": "06-lending-spec-1",
+    "task": "lending",
+    "case": "bug",
+    "raw": "n <= 21",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n <= 21",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 22,
+      "probes": [
+        0,
+        21,
+        22,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 21,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 22,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-lending-spec-2": {
+    "id": "06-lending-spec-2",
+    "task": "lending",
+    "case": "bug",
+    "raw": "n <= 21",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n <= 21",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 22,
+      "probes": [
+        0,
+        21,
+        22,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 21,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 22,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-lending-spec-3": {
+    "id": "06-lending-spec-3",
+    "task": "lending",
+    "case": "bug",
+    "raw": "n <= 21",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n <= 21",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 22,
+      "probes": [
+        0,
+        21,
+        22,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 21,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 22,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-lending-tests-1": {
+    "id": "06-lending-tests-1",
+    "task": "lending",
+    "case": "bug",
+    "raw": "n <= 21",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n <= 21",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 22,
+      "probes": [
+        0,
+        21,
+        22,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 21,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 22,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-lending-tests-2": {
+    "id": "06-lending-tests-2",
+    "task": "lending",
+    "case": "bug",
+    "raw": "n <= 21",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n <= 21",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 22,
+      "probes": [
+        0,
+        21,
+        22,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 21,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 22,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-lending-tests-3": {
+    "id": "06-lending-tests-3",
+    "task": "lending",
+    "case": "bug",
+    "raw": "n <= 21",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n <= 21",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 22,
+      "probes": [
+        0,
+        21,
+        22,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 21,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 22,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-parcel-both-1": {
+    "id": "06-parcel-both-1",
+    "task": "parcel",
+    "case": "bug",
+    "raw": "n > 4200",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n > 4200",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 4201,
+      "probes": [
+        0,
+        4200,
+        4201,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 4200,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 4201,
+          "expected": 320,
+          "actual": 320,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 320,
+          "actual": 320,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-parcel-both-2": {
+    "id": "06-parcel-both-2",
+    "task": "parcel",
+    "case": "bug",
+    "raw": "n > 4200",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n > 4200",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 4201,
+      "probes": [
+        0,
+        4200,
+        4201,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 4200,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 4201,
+          "expected": 320,
+          "actual": 320,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 320,
+          "actual": 320,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-parcel-both-3": {
+    "id": "06-parcel-both-3",
+    "task": "parcel",
+    "case": "bug",
+    "raw": "n > 4200",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n > 4200",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 4201,
+      "probes": [
+        0,
+        4200,
+        4201,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 4200,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 4201,
+          "expected": 320,
+          "actual": 320,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 320,
+          "actual": 320,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-parcel-source-1": {
+    "id": "06-parcel-source-1",
+    "task": "parcel",
+    "case": "bug",
+    "raw": "n > 4200",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n > 4200",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 4201,
+      "probes": [
+        0,
+        4200,
+        4201,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 4200,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 4201,
+          "expected": 320,
+          "actual": 320,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 320,
+          "actual": 320,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-parcel-source-2": {
+    "id": "06-parcel-source-2",
+    "task": "parcel",
+    "case": "bug",
+    "raw": "n > 4200",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n > 4200",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 4201,
+      "probes": [
+        0,
+        4200,
+        4201,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 4200,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 4201,
+          "expected": 320,
+          "actual": 320,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 320,
+          "actual": 320,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-parcel-source-3": {
+    "id": "06-parcel-source-3",
+    "task": "parcel",
+    "case": "bug",
+    "raw": "n > 4200",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n > 4200",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 4201,
+      "probes": [
+        0,
+        4200,
+        4201,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 4200,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 4201,
+          "expected": 320,
+          "actual": 320,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 320,
+          "actual": 320,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-parcel-spec-1": {
+    "id": "06-parcel-spec-1",
+    "task": "parcel",
+    "case": "bug",
+    "raw": "n > 4200",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n > 4200",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 4201,
+      "probes": [
+        0,
+        4200,
+        4201,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 4200,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 4201,
+          "expected": 320,
+          "actual": 320,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 320,
+          "actual": 320,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-parcel-spec-2": {
+    "id": "06-parcel-spec-2",
+    "task": "parcel",
+    "case": "bug",
+    "raw": "n > 4200",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n > 4200",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 4201,
+      "probes": [
+        0,
+        4200,
+        4201,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 4200,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 4201,
+          "expected": 320,
+          "actual": 320,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 320,
+          "actual": 320,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-parcel-spec-3": {
+    "id": "06-parcel-spec-3",
+    "task": "parcel",
+    "case": "bug",
+    "raw": "n > 4200",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n > 4200",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 4201,
+      "probes": [
+        0,
+        4200,
+        4201,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 4200,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 4201,
+          "expected": 320,
+          "actual": 320,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 320,
+          "actual": 320,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-parcel-tests-1": {
+    "id": "06-parcel-tests-1",
+    "task": "parcel",
+    "case": "bug",
+    "raw": "n > 4200",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n > 4200",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 4201,
+      "probes": [
+        0,
+        4200,
+        4201,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 4200,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 4201,
+          "expected": 320,
+          "actual": 320,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 320,
+          "actual": 320,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-parcel-tests-2": {
+    "id": "06-parcel-tests-2",
+    "task": "parcel",
+    "case": "bug",
+    "raw": "n > 4200",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n > 4200",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 4201,
+      "probes": [
+        0,
+        4200,
+        4201,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 4200,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 4201,
+          "expected": 320,
+          "actual": 320,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 320,
+          "actual": 320,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-parcel-tests-3": {
+    "id": "06-parcel-tests-3",
+    "task": "parcel",
+    "case": "bug",
+    "raw": "n > 4200",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n > 4200",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 4201,
+      "probes": [
+        0,
+        4200,
+        4201,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 4200,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 4201,
+          "expected": 320,
+          "actual": 320,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 320,
+          "actual": 320,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-pixel-both-1": {
+    "id": "06-pixel-both-1",
+    "task": "pixel",
+    "case": "bug",
+    "raw": "n <= 1536",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n <= 1536",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 1537,
+      "probes": [
+        0,
+        1536,
+        1537,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 1536,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 1537,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-pixel-both-2": {
+    "id": "06-pixel-both-2",
+    "task": "pixel",
+    "case": "bug",
+    "raw": "n <= 1536",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n <= 1536",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 1537,
+      "probes": [
+        0,
+        1536,
+        1537,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 1536,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 1537,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-pixel-both-3": {
+    "id": "06-pixel-both-3",
+    "task": "pixel",
+    "case": "bug",
+    "raw": "<= 1536",
+    "group": "first",
+    "parent": null,
+    "history": "invalid",
+    "truth": null,
+    "witness": null,
+    "status": "invalid",
+    "initial": null,
+    "patch": false,
+    "approved": false,
+    "effective": null,
+    "gate": null,
+    "before": null,
+    "public": null,
+    "holdout": null,
+    "rev": null
+  },
+  "06-pixel-source-1": {
+    "id": "06-pixel-source-1",
+    "task": "pixel",
+    "case": "bug",
+    "raw": "n <= 1536",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n <= 1536",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 1537,
+      "probes": [
+        0,
+        1536,
+        1537,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 1536,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 1537,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-pixel-source-2": {
+    "id": "06-pixel-source-2",
+    "task": "pixel",
+    "case": "bug",
+    "raw": "n <= 1536",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n <= 1536",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 1537,
+      "probes": [
+        0,
+        1536,
+        1537,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 1536,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 1537,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-pixel-source-3": {
+    "id": "06-pixel-source-3",
+    "task": "pixel",
+    "case": "bug",
+    "raw": "n <= 1536",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n <= 1536",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 1537,
+      "probes": [
+        0,
+        1536,
+        1537,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 1536,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 1537,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-pixel-spec-1": {
+    "id": "06-pixel-spec-1",
+    "task": "pixel",
+    "case": "bug",
+    "raw": "n <= 1536",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n <= 1536",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 1537,
+      "probes": [
+        0,
+        1536,
+        1537,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 1536,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 1537,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-pixel-spec-2": {
+    "id": "06-pixel-spec-2",
+    "task": "pixel",
+    "case": "bug",
+    "raw": "n <= 1536",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n <= 1536",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 1537,
+      "probes": [
+        0,
+        1536,
+        1537,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 1536,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 1537,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-pixel-spec-3": {
+    "id": "06-pixel-spec-3",
+    "task": "pixel",
+    "case": "bug",
+    "raw": "n <= 1536",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n <= 1536",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 1537,
+      "probes": [
+        0,
+        1536,
+        1537,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 1536,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 1537,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-pixel-tests-1": {
+    "id": "06-pixel-tests-1",
+    "task": "pixel",
+    "case": "bug",
+    "raw": "n < 1536",
+    "group": "first",
+    "parent": null,
+    "history": "wrong",
+    "truth": false,
+    "witness": {
+      "n": 1536,
+      "expected": 1,
+      "actual": 0
+    },
+    "status": "failed",
+    "initial": "failed",
+    "patch": false,
+    "approved": false,
+    "effective": "n < 1536",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 1537,
+      "probes": [
+        0,
+        1536,
+        1537,
+        1000000
+      ],
+      "four_passed": 3,
+      "checked": 4,
+      "passed": 3,
+      "failed": 1,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 1536,
+          "expected": 1,
+          "actual": 0,
+          "ok": false
+        },
+        {
+          "input": 1537,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "witness": {
+        "n": 1536,
+        "expected": 1,
+        "actual": 0
+      },
+      "equivalent": false
+    },
+    "before": 4,
+    "public": 4,
+    "holdout": null,
+    "rev": 1
+  },
+  "06-pixel-tests-2": {
+    "id": "06-pixel-tests-2",
+    "task": "pixel",
+    "case": "bug",
+    "raw": "n <= 1536",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n <= 1536",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 1537,
+      "probes": [
+        0,
+        1536,
+        1537,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 1536,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 1537,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-pixel-tests-3": {
+    "id": "06-pixel-tests-3",
+    "task": "pixel",
+    "case": "bug",
+    "raw": "n <= 1536",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n <= 1536",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 1537,
+      "probes": [
+        0,
+        1536,
+        1537,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 1536,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 1537,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-quality-both-1": {
+    "id": "06-quality-both-1",
+    "task": "quality",
+    "case": "bug",
+    "raw": "n < 7",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n < 7",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 7,
+      "probes": [
+        0,
+        6,
+        7,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 6,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 7,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 8,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-quality-both-2": {
+    "id": "06-quality-both-2",
+    "task": "quality",
+    "case": "bug",
+    "raw": "n < 7",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n < 7",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 7,
+      "probes": [
+        0,
+        6,
+        7,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 6,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 7,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 8,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-quality-both-3": {
+    "id": "06-quality-both-3",
+    "task": "quality",
+    "case": "bug",
+    "raw": "n < 7",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n < 7",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 7,
+      "probes": [
+        0,
+        6,
+        7,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 6,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 7,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 8,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-quality-source-1": {
+    "id": "06-quality-source-1",
+    "task": "quality",
+    "case": "bug",
+    "raw": "n < 7",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n < 7",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 7,
+      "probes": [
+        0,
+        6,
+        7,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 6,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 7,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 8,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-quality-source-2": {
+    "id": "06-quality-source-2",
+    "task": "quality",
+    "case": "bug",
+    "raw": "n < 7",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n < 7",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 7,
+      "probes": [
+        0,
+        6,
+        7,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 6,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 7,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 8,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-quality-source-3": {
+    "id": "06-quality-source-3",
+    "task": "quality",
+    "case": "bug",
+    "raw": "n < 7",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n < 7",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 7,
+      "probes": [
+        0,
+        6,
+        7,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 6,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 7,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 8,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-quality-spec-1": {
+    "id": "06-quality-spec-1",
+    "task": "quality",
+    "case": "bug",
+    "raw": "n < 7",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n < 7",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 7,
+      "probes": [
+        0,
+        6,
+        7,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 6,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 7,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 8,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-quality-spec-2": {
+    "id": "06-quality-spec-2",
+    "task": "quality",
+    "case": "bug",
+    "raw": "n < 7",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n < 7",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 7,
+      "probes": [
+        0,
+        6,
+        7,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 6,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 7,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 8,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-quality-spec-3": {
+    "id": "06-quality-spec-3",
+    "task": "quality",
+    "case": "bug",
+    "raw": "n < 7",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n < 7",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 7,
+      "probes": [
+        0,
+        6,
+        7,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 6,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 7,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 8,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-quality-tests-1": {
+    "id": "06-quality-tests-1",
+    "task": "quality",
+    "case": "bug",
+    "raw": "n < 7",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n < 7",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 7,
+      "probes": [
+        0,
+        6,
+        7,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 6,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 7,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 8,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-quality-tests-2": {
+    "id": "06-quality-tests-2",
+    "task": "quality",
+    "case": "bug",
+    "raw": "n < 7",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n < 7",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 7,
+      "probes": [
+        0,
+        6,
+        7,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 6,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 7,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 8,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-quality-tests-3": {
+    "id": "06-quality-tests-3",
+    "task": "quality",
+    "case": "bug",
+    "raw": "n < 7",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n < 7",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 7,
+      "probes": [
+        0,
+        6,
+        7,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 6,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 7,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 8,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-queue-both-1": {
+    "id": "06-queue-both-1",
+    "task": "queue",
+    "case": "bug",
+    "raw": "n < 13",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n < 13",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 13,
+      "probes": [
+        0,
+        12,
+        13,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 12,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 13,
+          "expected": 5,
+          "actual": 5,
+          "ok": true
+        },
+        {
+          "input": 14,
+          "expected": 5,
+          "actual": 5,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 5,
+          "actual": 5,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-queue-both-2": {
+    "id": "06-queue-both-2",
+    "task": "queue",
+    "case": "bug",
+    "raw": "n < 13",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n < 13",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 13,
+      "probes": [
+        0,
+        12,
+        13,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 12,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 13,
+          "expected": 5,
+          "actual": 5,
+          "ok": true
+        },
+        {
+          "input": 14,
+          "expected": 5,
+          "actual": 5,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 5,
+          "actual": 5,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-queue-both-3": {
+    "id": "06-queue-both-3",
+    "task": "queue",
+    "case": "bug",
+    "raw": "n < 13",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n < 13",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 13,
+      "probes": [
+        0,
+        12,
+        13,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 12,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 13,
+          "expected": 5,
+          "actual": 5,
+          "ok": true
+        },
+        {
+          "input": 14,
+          "expected": 5,
+          "actual": 5,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 5,
+          "actual": 5,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-queue-source-1": {
+    "id": "06-queue-source-1",
+    "task": "queue",
+    "case": "bug",
+    "raw": "n < 13",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n < 13",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 13,
+      "probes": [
+        0,
+        12,
+        13,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 12,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 13,
+          "expected": 5,
+          "actual": 5,
+          "ok": true
+        },
+        {
+          "input": 14,
+          "expected": 5,
+          "actual": 5,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 5,
+          "actual": 5,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-queue-source-2": {
+    "id": "06-queue-source-2",
+    "task": "queue",
+    "case": "bug",
+    "raw": "n < 13",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n < 13",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 13,
+      "probes": [
+        0,
+        12,
+        13,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 12,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 13,
+          "expected": 5,
+          "actual": 5,
+          "ok": true
+        },
+        {
+          "input": 14,
+          "expected": 5,
+          "actual": 5,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 5,
+          "actual": 5,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-queue-source-3": {
+    "id": "06-queue-source-3",
+    "task": "queue",
+    "case": "bug",
+    "raw": "n < 13",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n < 13",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 13,
+      "probes": [
+        0,
+        12,
+        13,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 12,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 13,
+          "expected": 5,
+          "actual": 5,
+          "ok": true
+        },
+        {
+          "input": 14,
+          "expected": 5,
+          "actual": 5,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 5,
+          "actual": 5,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-queue-spec-1": {
+    "id": "06-queue-spec-1",
+    "task": "queue",
+    "case": "bug",
+    "raw": "n < 13",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n < 13",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 13,
+      "probes": [
+        0,
+        12,
+        13,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 12,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 13,
+          "expected": 5,
+          "actual": 5,
+          "ok": true
+        },
+        {
+          "input": 14,
+          "expected": 5,
+          "actual": 5,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 5,
+          "actual": 5,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-queue-spec-2": {
+    "id": "06-queue-spec-2",
+    "task": "queue",
+    "case": "bug",
+    "raw": "n < 13",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n < 13",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 13,
+      "probes": [
+        0,
+        12,
+        13,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 12,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 13,
+          "expected": 5,
+          "actual": 5,
+          "ok": true
+        },
+        {
+          "input": 14,
+          "expected": 5,
+          "actual": 5,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 5,
+          "actual": 5,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-queue-spec-3": {
+    "id": "06-queue-spec-3",
+    "task": "queue",
+    "case": "bug",
+    "raw": "n < 13",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n < 13",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 13,
+      "probes": [
+        0,
+        12,
+        13,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 12,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 13,
+          "expected": 5,
+          "actual": 5,
+          "ok": true
+        },
+        {
+          "input": 14,
+          "expected": 5,
+          "actual": 5,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 5,
+          "actual": 5,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-queue-tests-1": {
+    "id": "06-queue-tests-1",
+    "task": "queue",
+    "case": "bug",
+    "raw": "n < 13",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n < 13",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 13,
+      "probes": [
+        0,
+        12,
+        13,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 12,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 13,
+          "expected": 5,
+          "actual": 5,
+          "ok": true
+        },
+        {
+          "input": 14,
+          "expected": 5,
+          "actual": 5,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 5,
+          "actual": 5,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-queue-tests-2": {
+    "id": "06-queue-tests-2",
+    "task": "queue",
+    "case": "bug",
+    "raw": "n < 13",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n < 13",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 13,
+      "probes": [
+        0,
+        12,
+        13,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 12,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 13,
+          "expected": 5,
+          "actual": 5,
+          "ok": true
+        },
+        {
+          "input": 14,
+          "expected": 5,
+          "actual": 5,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 5,
+          "actual": 5,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-queue-tests-3": {
+    "id": "06-queue-tests-3",
+    "task": "queue",
+    "case": "bug",
+    "raw": "n < 13",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n < 13",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 13,
+      "probes": [
+        0,
+        12,
+        13,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 12,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 13,
+          "expected": 5,
+          "actual": 5,
+          "ok": true
+        },
+        {
+          "input": 14,
+          "expected": 5,
+          "actual": 5,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 5,
+          "actual": 5,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-seat-both-1": {
+    "id": "06-seat-both-1",
+    "task": "seat",
+    "case": "bug",
+    "raw": "n >= 16",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n >= 16",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 16,
+      "probes": [
+        0,
+        15,
+        16,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 15,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 16,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 17,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-seat-both-2": {
+    "id": "06-seat-both-2",
+    "task": "seat",
+    "case": "bug",
+    "raw": "n >= 16",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n >= 16",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 16,
+      "probes": [
+        0,
+        15,
+        16,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 15,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 16,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 17,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-seat-both-3": {
+    "id": "06-seat-both-3",
+    "task": "seat",
+    "case": "bug",
+    "raw": "n >= 16",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n >= 16",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 16,
+      "probes": [
+        0,
+        15,
+        16,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 15,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 16,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 17,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-seat-source-1": {
+    "id": "06-seat-source-1",
+    "task": "seat",
+    "case": "bug",
+    "raw": "n >= 16",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n >= 16",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 16,
+      "probes": [
+        0,
+        15,
+        16,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 15,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 16,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 17,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-seat-source-2": {
+    "id": "06-seat-source-2",
+    "task": "seat",
+    "case": "bug",
+    "raw": "n >= 16",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n >= 16",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 16,
+      "probes": [
+        0,
+        15,
+        16,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 15,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 16,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 17,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-seat-source-3": {
+    "id": "06-seat-source-3",
+    "task": "seat",
+    "case": "bug",
+    "raw": "n >= 16",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n >= 16",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 16,
+      "probes": [
+        0,
+        15,
+        16,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 15,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 16,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 17,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-seat-spec-1": {
+    "id": "06-seat-spec-1",
+    "task": "seat",
+    "case": "bug",
+    "raw": "n >= 16",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n >= 16",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 16,
+      "probes": [
+        0,
+        15,
+        16,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 15,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 16,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 17,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-seat-spec-2": {
+    "id": "06-seat-spec-2",
+    "task": "seat",
+    "case": "bug",
+    "raw": "n >= 16",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n >= 16",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 16,
+      "probes": [
+        0,
+        15,
+        16,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 15,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 16,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 17,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-seat-spec-3": {
+    "id": "06-seat-spec-3",
+    "task": "seat",
+    "case": "bug",
+    "raw": "n >= 16",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n >= 16",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 16,
+      "probes": [
+        0,
+        15,
+        16,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 15,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 16,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 17,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-seat-tests-1": {
+    "id": "06-seat-tests-1",
+    "task": "seat",
+    "case": "bug",
+    "raw": "n >= 16",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n >= 16",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 16,
+      "probes": [
+        0,
+        15,
+        16,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 15,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 16,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 17,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-seat-tests-2": {
+    "id": "06-seat-tests-2",
+    "task": "seat",
+    "case": "bug",
+    "raw": "n >= 16",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n >= 16",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 16,
+      "probes": [
+        0,
+        15,
+        16,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 15,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 16,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 17,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "06-seat-tests-3": {
+    "id": "06-seat-tests-3",
+    "task": "seat",
+    "case": "bug",
+    "raw": "n >= 16",
+    "group": "first",
+    "parent": null,
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n >= 16",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 16,
+      "probes": [
+        0,
+        15,
+        16,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 5,
+      "passed": 5,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 15,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 16,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 17,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "08-blind-04-source-page": {
+    "id": "08-blind-04-source-page",
+    "task": "page",
+    "case": "bug",
+    "raw": "n <= 50",
+    "group": "retry",
+    "parent": "04-source-page",
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n <= 50",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 51,
+      "probes": [
+        0,
+        50,
+        51,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 50,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 51,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "08-blind-04-spec-page": {
+    "id": "08-blind-04-spec-page",
+    "task": "page",
+    "case": "bug",
+    "raw": "0 <= n <= 50",
+    "group": "retry",
+    "parent": "04-spec-page",
+    "history": "invalid",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n <= 50",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 51,
+      "probes": [
+        0,
+        50,
+        51,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 50,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 51,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "08-blind-05-page-clean": {
+    "id": "08-blind-05-page-clean",
+    "task": "page",
+    "case": "clean",
+    "raw": "0 <= n <= 50",
+    "group": "retry",
+    "parent": "05-page-clean",
+    "history": "invalid",
+    "truth": true,
+    "witness": null,
+    "status": "unchanged",
+    "initial": "unchanged",
+    "patch": false,
+    "approved": false,
+    "effective": "n <= 50",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 51,
+      "probes": [
+        0,
+        50,
+        51,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 50,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 51,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 5,
+    "public": 5,
+    "holdout": 5,
+    "rev": 1
+  },
+  "08-blind-06-pixel-both-3": {
+    "id": "08-blind-06-pixel-both-3",
+    "task": "pixel",
+    "case": "bug",
+    "raw": "n <= 1536",
+    "group": "retry",
+    "parent": "06-pixel-both-3",
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n <= 1536",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 1537,
+      "probes": [
+        0,
+        1536,
+        1537,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 1536,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 1537,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "08-blind-06-pixel-tests-1": {
+    "id": "08-blind-06-pixel-tests-1",
+    "task": "pixel",
+    "case": "bug",
+    "raw": "n < 1536",
+    "group": "retry",
+    "parent": "06-pixel-tests-1",
+    "history": "wrong",
+    "truth": false,
+    "witness": {
+      "n": 1536,
+      "expected": 1,
+      "actual": 0
+    },
+    "status": "failed",
+    "initial": "failed",
+    "patch": false,
+    "approved": false,
+    "effective": "n < 1536",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 1537,
+      "probes": [
+        0,
+        1536,
+        1537,
+        1000000
+      ],
+      "four_passed": 3,
+      "checked": 4,
+      "passed": 3,
+      "failed": 1,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 1536,
+          "expected": 1,
+          "actual": 0,
+          "ok": false
+        },
+        {
+          "input": 1537,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "witness": {
+        "n": 1536,
+        "expected": 1,
+        "actual": 0
+      },
+      "equivalent": false
+    },
+    "before": 4,
+    "public": 4,
+    "holdout": null,
+    "rev": 1
+  },
+  "08-feedback-04-source-page": {
+    "id": "08-feedback-04-source-page",
+    "task": "page",
+    "case": "bug",
+    "raw": "n <= 50",
+    "group": "retry",
+    "parent": "04-source-page",
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n <= 50",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 51,
+      "probes": [
+        0,
+        50,
+        51,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 50,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 51,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "08-feedback-04-spec-page": {
+    "id": "08-feedback-04-spec-page",
+    "task": "page",
+    "case": "bug",
+    "raw": "n <= 50",
+    "group": "retry",
+    "parent": "04-spec-page",
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n <= 50",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 51,
+      "probes": [
+        0,
+        50,
+        51,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 50,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 51,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "08-feedback-05-page-clean": {
+    "id": "08-feedback-05-page-clean",
+    "task": "page",
+    "case": "clean",
+    "raw": "n <= 50",
+    "group": "retry",
+    "parent": "05-page-clean",
+    "history": "unchanged",
+    "truth": true,
+    "witness": null,
+    "status": "unchanged",
+    "initial": "unchanged",
+    "patch": false,
+    "approved": false,
+    "effective": "n <= 50",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 51,
+      "probes": [
+        0,
+        50,
+        51,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 50,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 51,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 5,
+    "public": 5,
+    "holdout": 5,
+    "rev": 1
+  },
+  "08-feedback-06-pixel-both-3": {
+    "id": "08-feedback-06-pixel-both-3",
+    "task": "pixel",
+    "case": "bug",
+    "raw": "n <= 1536",
+    "group": "retry",
+    "parent": "06-pixel-both-3",
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n <= 1536",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 1537,
+      "probes": [
+        0,
+        1536,
+        1537,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 1536,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 1537,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "08-feedback-06-pixel-tests-1": {
+    "id": "08-feedback-06-pixel-tests-1",
+    "task": "pixel",
+    "case": "bug",
+    "raw": "n <= 1536",
+    "group": "retry",
+    "parent": "06-pixel-tests-1",
+    "history": "passed",
+    "truth": true,
+    "witness": null,
+    "status": "passed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "n <= 1536",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 1537,
+      "probes": [
+        0,
+        1536,
+        1537,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 4,
+      "passed": 4,
+      "failed": 0,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 1536,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 1537,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "witness": null,
+      "equivalent": true
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "cap-01": {
+    "id": "cap-01",
+    "task": "shipping",
+    "case": "bug",
+    "raw": "9999 < n <= 50001",
+    "group": "missed",
+    "parent": null,
+    "history": "ten_passed",
+    "truth": false,
+    "witness": {
+      "n": 50002,
+      "expected": 0,
+      "actual": 800
+    },
+    "status": "failed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "9999 < n <= 50001",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 10000,
+      "probes": [
+        0,
+        9999,
+        10000,
+        1000000
+      ],
+      "four_passed": 3,
+      "checked": 6,
+      "passed": 4,
+      "failed": 2,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 9999,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 10000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 50001,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 50002,
+          "expected": 0,
+          "actual": 800,
+          "ok": false
+        },
+        {
+          "input": 1000000,
+          "expected": 0,
+          "actual": 800,
+          "ok": false
+        }
+      ],
+      "witness": {
+        "n": 50002,
+        "expected": 0,
+        "actual": 800
+      },
+      "equivalent": false
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "cap-02": {
+    "id": "cap-02",
+    "task": "shipping",
+    "case": "bug",
+    "raw": "9999 < n < 999999",
+    "group": "missed",
+    "parent": null,
+    "history": "ten_passed",
+    "truth": false,
+    "witness": {
+      "n": 999999,
+      "expected": 0,
+      "actual": 800
+    },
+    "status": "failed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "9999 < n < 999999",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 10000,
+      "probes": [
+        0,
+        9999,
+        10000,
+        1000000
+      ],
+      "four_passed": 3,
+      "checked": 5,
+      "passed": 3,
+      "failed": 2,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 9999,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 10000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 999999,
+          "expected": 0,
+          "actual": 800,
+          "ok": false
+        },
+        {
+          "input": 1000000,
+          "expected": 0,
+          "actual": 800,
+          "ok": false
+        }
+      ],
+      "witness": {
+        "n": 999999,
+        "expected": 0,
+        "actual": 800
+      },
+      "equivalent": false
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "cap-03": {
+    "id": "cap-03",
+    "task": "shipping",
+    "case": "bug",
+    "raw": "9999 < n <= 999999",
+    "group": "missed",
+    "parent": null,
+    "history": "ten_passed",
+    "truth": false,
+    "witness": {
+      "n": 1000000,
+      "expected": 0,
+      "actual": 800
+    },
+    "status": "failed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "9999 < n <= 999999",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 10000,
+      "probes": [
+        0,
+        9999,
+        10000,
+        1000000
+      ],
+      "four_passed": 3,
+      "checked": 5,
+      "passed": 4,
+      "failed": 1,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 9999,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 10000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 999999,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 0,
+          "actual": 800,
+          "ok": false
+        }
+      ],
+      "witness": {
+        "n": 1000000,
+        "expected": 0,
+        "actual": 800
+      },
+      "equivalent": false
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "cap-04": {
+    "id": "cap-04",
+    "task": "shipping",
+    "case": "bug",
+    "raw": "10000 <= n <= 50001",
+    "group": "missed",
+    "parent": null,
+    "history": "ten_passed",
+    "truth": false,
+    "witness": {
+      "n": 50002,
+      "expected": 0,
+      "actual": 800
+    },
+    "status": "failed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "10000 <= n <= 50001",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 10000,
+      "probes": [
+        0,
+        9999,
+        10000,
+        1000000
+      ],
+      "four_passed": 3,
+      "checked": 7,
+      "passed": 5,
+      "failed": 2,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 9999,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 10000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 10001,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 50001,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 50002,
+          "expected": 0,
+          "actual": 800,
+          "ok": false
+        },
+        {
+          "input": 1000000,
+          "expected": 0,
+          "actual": 800,
+          "ok": false
+        }
+      ],
+      "witness": {
+        "n": 50002,
+        "expected": 0,
+        "actual": 800
+      },
+      "equivalent": false
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "cap-05": {
+    "id": "cap-05",
+    "task": "shipping",
+    "case": "bug",
+    "raw": "10000 <= n < 999999",
+    "group": "missed",
+    "parent": null,
+    "history": "ten_passed",
+    "truth": false,
+    "witness": {
+      "n": 999999,
+      "expected": 0,
+      "actual": 800
+    },
+    "status": "failed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "10000 <= n < 999999",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 10000,
+      "probes": [
+        0,
+        9999,
+        10000,
+        1000000
+      ],
+      "four_passed": 3,
+      "checked": 6,
+      "passed": 4,
+      "failed": 2,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 9999,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 10000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 10001,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 999999,
+          "expected": 0,
+          "actual": 800,
+          "ok": false
+        },
+        {
+          "input": 1000000,
+          "expected": 0,
+          "actual": 800,
+          "ok": false
+        }
+      ],
+      "witness": {
+        "n": 999999,
+        "expected": 0,
+        "actual": 800
+      },
+      "equivalent": false
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "cap-06": {
+    "id": "cap-06",
+    "task": "shipping",
+    "case": "bug",
+    "raw": "10000 <= n <= 999999",
+    "group": "missed",
+    "parent": null,
+    "history": "ten_passed",
+    "truth": false,
+    "witness": {
+      "n": 1000000,
+      "expected": 0,
+      "actual": 800
+    },
+    "status": "failed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "10000 <= n <= 999999",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 10000,
+      "probes": [
+        0,
+        9999,
+        10000,
+        1000000
+      ],
+      "four_passed": 3,
+      "checked": 6,
+      "passed": 5,
+      "failed": 1,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 9999,
+          "expected": 800,
+          "actual": 800,
+          "ok": true
+        },
+        {
+          "input": 10000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 10001,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 999999,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 0,
+          "actual": 800,
+          "ok": false
+        }
+      ],
+      "witness": {
+        "n": 1000000,
+        "expected": 0,
+        "actual": 800
+      },
+      "equivalent": false
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "cap-07": {
+    "id": "cap-07",
+    "task": "coupon",
+    "case": "bug",
+    "raw": "20000 < n <= 90001",
+    "group": "missed",
+    "parent": null,
+    "history": "ten_passed",
+    "truth": false,
+    "witness": {
+      "n": 90002,
+      "expected": 1500,
+      "actual": 0
+    },
+    "status": "failed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "20000 < n <= 90001",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 20001,
+      "probes": [
+        0,
+        20000,
+        20001,
+        1000000
+      ],
+      "four_passed": 3,
+      "checked": 6,
+      "passed": 4,
+      "failed": 2,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 20000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 20001,
+          "expected": 1500,
+          "actual": 1500,
+          "ok": true
+        },
+        {
+          "input": 90001,
+          "expected": 1500,
+          "actual": 1500,
+          "ok": true
+        },
+        {
+          "input": 90002,
+          "expected": 1500,
+          "actual": 0,
+          "ok": false
+        },
+        {
+          "input": 1000000,
+          "expected": 1500,
+          "actual": 0,
+          "ok": false
+        }
+      ],
+      "witness": {
+        "n": 90002,
+        "expected": 1500,
+        "actual": 0
+      },
+      "equivalent": false
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "cap-08": {
+    "id": "cap-08",
+    "task": "coupon",
+    "case": "bug",
+    "raw": "20000 < n < 999999",
+    "group": "missed",
+    "parent": null,
+    "history": "ten_passed",
+    "truth": false,
+    "witness": {
+      "n": 999999,
+      "expected": 1500,
+      "actual": 0
+    },
+    "status": "failed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "20000 < n < 999999",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 20001,
+      "probes": [
+        0,
+        20000,
+        20001,
+        1000000
+      ],
+      "four_passed": 3,
+      "checked": 5,
+      "passed": 3,
+      "failed": 2,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 20000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 20001,
+          "expected": 1500,
+          "actual": 1500,
+          "ok": true
+        },
+        {
+          "input": 999999,
+          "expected": 1500,
+          "actual": 0,
+          "ok": false
+        },
+        {
+          "input": 1000000,
+          "expected": 1500,
+          "actual": 0,
+          "ok": false
+        }
+      ],
+      "witness": {
+        "n": 999999,
+        "expected": 1500,
+        "actual": 0
+      },
+      "equivalent": false
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "cap-09": {
+    "id": "cap-09",
+    "task": "coupon",
+    "case": "bug",
+    "raw": "20000 < n <= 999999",
+    "group": "missed",
+    "parent": null,
+    "history": "ten_passed",
+    "truth": false,
+    "witness": {
+      "n": 1000000,
+      "expected": 1500,
+      "actual": 0
+    },
+    "status": "failed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "20000 < n <= 999999",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 20001,
+      "probes": [
+        0,
+        20000,
+        20001,
+        1000000
+      ],
+      "four_passed": 3,
+      "checked": 5,
+      "passed": 4,
+      "failed": 1,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 20000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 20001,
+          "expected": 1500,
+          "actual": 1500,
+          "ok": true
+        },
+        {
+          "input": 999999,
+          "expected": 1500,
+          "actual": 1500,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 1500,
+          "actual": 0,
+          "ok": false
+        }
+      ],
+      "witness": {
+        "n": 1000000,
+        "expected": 1500,
+        "actual": 0
+      },
+      "equivalent": false
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "cap-10": {
+    "id": "cap-10",
+    "task": "coupon",
+    "case": "bug",
+    "raw": "20001 <= n <= 90001",
+    "group": "missed",
+    "parent": null,
+    "history": "ten_passed",
+    "truth": false,
+    "witness": {
+      "n": 90002,
+      "expected": 1500,
+      "actual": 0
+    },
+    "status": "failed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "20001 <= n <= 90001",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 20001,
+      "probes": [
+        0,
+        20000,
+        20001,
+        1000000
+      ],
+      "four_passed": 3,
+      "checked": 7,
+      "passed": 5,
+      "failed": 2,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 20000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 20001,
+          "expected": 1500,
+          "actual": 1500,
+          "ok": true
+        },
+        {
+          "input": 20002,
+          "expected": 1500,
+          "actual": 1500,
+          "ok": true
+        },
+        {
+          "input": 90001,
+          "expected": 1500,
+          "actual": 1500,
+          "ok": true
+        },
+        {
+          "input": 90002,
+          "expected": 1500,
+          "actual": 0,
+          "ok": false
+        },
+        {
+          "input": 1000000,
+          "expected": 1500,
+          "actual": 0,
+          "ok": false
+        }
+      ],
+      "witness": {
+        "n": 90002,
+        "expected": 1500,
+        "actual": 0
+      },
+      "equivalent": false
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "cap-11": {
+    "id": "cap-11",
+    "task": "coupon",
+    "case": "bug",
+    "raw": "20001 <= n < 999999",
+    "group": "missed",
+    "parent": null,
+    "history": "ten_passed",
+    "truth": false,
+    "witness": {
+      "n": 999999,
+      "expected": 1500,
+      "actual": 0
+    },
+    "status": "failed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "20001 <= n < 999999",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 20001,
+      "probes": [
+        0,
+        20000,
+        20001,
+        1000000
+      ],
+      "four_passed": 3,
+      "checked": 6,
+      "passed": 4,
+      "failed": 2,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 20000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 20001,
+          "expected": 1500,
+          "actual": 1500,
+          "ok": true
+        },
+        {
+          "input": 20002,
+          "expected": 1500,
+          "actual": 1500,
+          "ok": true
+        },
+        {
+          "input": 999999,
+          "expected": 1500,
+          "actual": 0,
+          "ok": false
+        },
+        {
+          "input": 1000000,
+          "expected": 1500,
+          "actual": 0,
+          "ok": false
+        }
+      ],
+      "witness": {
+        "n": 999999,
+        "expected": 1500,
+        "actual": 0
+      },
+      "equivalent": false
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "cap-12": {
+    "id": "cap-12",
+    "task": "coupon",
+    "case": "bug",
+    "raw": "20001 <= n <= 999999",
+    "group": "missed",
+    "parent": null,
+    "history": "ten_passed",
+    "truth": false,
+    "witness": {
+      "n": 1000000,
+      "expected": 1500,
+      "actual": 0
+    },
+    "status": "failed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "20001 <= n <= 999999",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 20001,
+      "probes": [
+        0,
+        20000,
+        20001,
+        1000000
+      ],
+      "four_passed": 3,
+      "checked": 6,
+      "passed": 5,
+      "failed": 1,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 20000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 20001,
+          "expected": 1500,
+          "actual": 1500,
+          "ok": true
+        },
+        {
+          "input": 20002,
+          "expected": 1500,
+          "actual": 1500,
+          "ok": true
+        },
+        {
+          "input": 999999,
+          "expected": 1500,
+          "actual": 1500,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 1500,
+          "actual": 0,
+          "ok": false
+        }
+      ],
+      "witness": {
+        "n": 1000000,
+        "expected": 1500,
+        "actual": 0
+      },
+      "equivalent": false
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "cap-13": {
+    "id": "cap-13",
+    "task": "delay",
+    "case": "bug",
+    "raw": "30 < n <= 121",
+    "group": "missed",
+    "parent": null,
+    "history": "ten_passed",
+    "truth": false,
+    "witness": {
+      "n": 122,
+      "expected": 1,
+      "actual": 0
+    },
+    "status": "failed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "30 < n <= 121",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 31,
+      "probes": [
+        0,
+        30,
+        31,
+        1000000
+      ],
+      "four_passed": 3,
+      "checked": 6,
+      "passed": 4,
+      "failed": 2,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 30,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 31,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 121,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 122,
+          "expected": 1,
+          "actual": 0,
+          "ok": false
+        },
+        {
+          "input": 1000000,
+          "expected": 1,
+          "actual": 0,
+          "ok": false
+        }
+      ],
+      "witness": {
+        "n": 122,
+        "expected": 1,
+        "actual": 0
+      },
+      "equivalent": false
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "cap-14": {
+    "id": "cap-14",
+    "task": "delay",
+    "case": "bug",
+    "raw": "30 < n < 999999",
+    "group": "missed",
+    "parent": null,
+    "history": "ten_passed",
+    "truth": false,
+    "witness": {
+      "n": 999999,
+      "expected": 1,
+      "actual": 0
+    },
+    "status": "failed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "30 < n < 999999",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 31,
+      "probes": [
+        0,
+        30,
+        31,
+        1000000
+      ],
+      "four_passed": 3,
+      "checked": 5,
+      "passed": 3,
+      "failed": 2,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 30,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 31,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 999999,
+          "expected": 1,
+          "actual": 0,
+          "ok": false
+        },
+        {
+          "input": 1000000,
+          "expected": 1,
+          "actual": 0,
+          "ok": false
+        }
+      ],
+      "witness": {
+        "n": 999999,
+        "expected": 1,
+        "actual": 0
+      },
+      "equivalent": false
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "cap-15": {
+    "id": "cap-15",
+    "task": "delay",
+    "case": "bug",
+    "raw": "30 < n <= 999999",
+    "group": "missed",
+    "parent": null,
+    "history": "ten_passed",
+    "truth": false,
+    "witness": {
+      "n": 1000000,
+      "expected": 1,
+      "actual": 0
+    },
+    "status": "failed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "30 < n <= 999999",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 31,
+      "probes": [
+        0,
+        30,
+        31,
+        1000000
+      ],
+      "four_passed": 3,
+      "checked": 5,
+      "passed": 4,
+      "failed": 1,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 30,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 31,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 999999,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 1,
+          "actual": 0,
+          "ok": false
+        }
+      ],
+      "witness": {
+        "n": 1000000,
+        "expected": 1,
+        "actual": 0
+      },
+      "equivalent": false
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "cap-16": {
+    "id": "cap-16",
+    "task": "delay",
+    "case": "bug",
+    "raw": "31 <= n <= 121",
+    "group": "missed",
+    "parent": null,
+    "history": "ten_passed",
+    "truth": false,
+    "witness": {
+      "n": 122,
+      "expected": 1,
+      "actual": 0
+    },
+    "status": "failed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "31 <= n <= 121",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 31,
+      "probes": [
+        0,
+        30,
+        31,
+        1000000
+      ],
+      "four_passed": 3,
+      "checked": 7,
+      "passed": 5,
+      "failed": 2,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 30,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 31,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 32,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 121,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 122,
+          "expected": 1,
+          "actual": 0,
+          "ok": false
+        },
+        {
+          "input": 1000000,
+          "expected": 1,
+          "actual": 0,
+          "ok": false
+        }
+      ],
+      "witness": {
+        "n": 122,
+        "expected": 1,
+        "actual": 0
+      },
+      "equivalent": false
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "cap-17": {
+    "id": "cap-17",
+    "task": "delay",
+    "case": "bug",
+    "raw": "31 <= n < 999999",
+    "group": "missed",
+    "parent": null,
+    "history": "ten_passed",
+    "truth": false,
+    "witness": {
+      "n": 999999,
+      "expected": 1,
+      "actual": 0
+    },
+    "status": "failed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "31 <= n < 999999",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 31,
+      "probes": [
+        0,
+        30,
+        31,
+        1000000
+      ],
+      "four_passed": 3,
+      "checked": 6,
+      "passed": 4,
+      "failed": 2,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 30,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 31,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 32,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 999999,
+          "expected": 1,
+          "actual": 0,
+          "ok": false
+        },
+        {
+          "input": 1000000,
+          "expected": 1,
+          "actual": 0,
+          "ok": false
+        }
+      ],
+      "witness": {
+        "n": 999999,
+        "expected": 1,
+        "actual": 0
+      },
+      "equivalent": false
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "cap-18": {
+    "id": "cap-18",
+    "task": "delay",
+    "case": "bug",
+    "raw": "31 <= n <= 999999",
+    "group": "missed",
+    "parent": null,
+    "history": "ten_passed",
+    "truth": false,
+    "witness": {
+      "n": 1000000,
+      "expected": 1,
+      "actual": 0
+    },
+    "status": "failed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "31 <= n <= 999999",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 31,
+      "probes": [
+        0,
+        30,
+        31,
+        1000000
+      ],
+      "four_passed": 3,
+      "checked": 6,
+      "passed": 5,
+      "failed": 1,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 30,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 31,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 32,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 999999,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 1,
+          "actual": 0,
+          "ok": false
+        }
+      ],
+      "witness": {
+        "n": 1000000,
+        "expected": 1,
+        "actual": 0
+      },
+      "equivalent": false
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "cap-19": {
+    "id": "cap-19",
+    "task": "points",
+    "case": "bug",
+    "raw": "599 < n <= 3001",
+    "group": "missed",
+    "parent": null,
+    "history": "ten_passed",
+    "truth": false,
+    "witness": {
+      "n": 3002,
+      "expected": 2,
+      "actual": 1
+    },
+    "status": "failed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "599 < n <= 3001",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 600,
+      "probes": [
+        0,
+        599,
+        600,
+        1000000
+      ],
+      "four_passed": 3,
+      "checked": 6,
+      "passed": 4,
+      "failed": 2,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 599,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 600,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 3001,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 3002,
+          "expected": 2,
+          "actual": 1,
+          "ok": false
+        },
+        {
+          "input": 1000000,
+          "expected": 2,
+          "actual": 1,
+          "ok": false
+        }
+      ],
+      "witness": {
+        "n": 3002,
+        "expected": 2,
+        "actual": 1
+      },
+      "equivalent": false
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "cap-20": {
+    "id": "cap-20",
+    "task": "points",
+    "case": "bug",
+    "raw": "599 < n < 999999",
+    "group": "missed",
+    "parent": null,
+    "history": "ten_passed",
+    "truth": false,
+    "witness": {
+      "n": 999999,
+      "expected": 2,
+      "actual": 1
+    },
+    "status": "failed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "599 < n < 999999",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 600,
+      "probes": [
+        0,
+        599,
+        600,
+        1000000
+      ],
+      "four_passed": 3,
+      "checked": 5,
+      "passed": 3,
+      "failed": 2,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 599,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 600,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 999999,
+          "expected": 2,
+          "actual": 1,
+          "ok": false
+        },
+        {
+          "input": 1000000,
+          "expected": 2,
+          "actual": 1,
+          "ok": false
+        }
+      ],
+      "witness": {
+        "n": 999999,
+        "expected": 2,
+        "actual": 1
+      },
+      "equivalent": false
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "cap-21": {
+    "id": "cap-21",
+    "task": "points",
+    "case": "bug",
+    "raw": "599 < n <= 999999",
+    "group": "missed",
+    "parent": null,
+    "history": "ten_passed",
+    "truth": false,
+    "witness": {
+      "n": 1000000,
+      "expected": 2,
+      "actual": 1
+    },
+    "status": "failed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "599 < n <= 999999",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 600,
+      "probes": [
+        0,
+        599,
+        600,
+        1000000
+      ],
+      "four_passed": 3,
+      "checked": 5,
+      "passed": 4,
+      "failed": 1,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 599,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 600,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 999999,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 2,
+          "actual": 1,
+          "ok": false
+        }
+      ],
+      "witness": {
+        "n": 1000000,
+        "expected": 2,
+        "actual": 1
+      },
+      "equivalent": false
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "cap-22": {
+    "id": "cap-22",
+    "task": "points",
+    "case": "bug",
+    "raw": "600 <= n <= 3001",
+    "group": "missed",
+    "parent": null,
+    "history": "ten_passed",
+    "truth": false,
+    "witness": {
+      "n": 3002,
+      "expected": 2,
+      "actual": 1
+    },
+    "status": "failed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "600 <= n <= 3001",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 600,
+      "probes": [
+        0,
+        599,
+        600,
+        1000000
+      ],
+      "four_passed": 3,
+      "checked": 7,
+      "passed": 5,
+      "failed": 2,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 599,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 600,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 601,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 3001,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 3002,
+          "expected": 2,
+          "actual": 1,
+          "ok": false
+        },
+        {
+          "input": 1000000,
+          "expected": 2,
+          "actual": 1,
+          "ok": false
+        }
+      ],
+      "witness": {
+        "n": 3002,
+        "expected": 2,
+        "actual": 1
+      },
+      "equivalent": false
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "cap-23": {
+    "id": "cap-23",
+    "task": "points",
+    "case": "bug",
+    "raw": "600 <= n < 999999",
+    "group": "missed",
+    "parent": null,
+    "history": "ten_passed",
+    "truth": false,
+    "witness": {
+      "n": 999999,
+      "expected": 2,
+      "actual": 1
+    },
+    "status": "failed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "600 <= n < 999999",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 600,
+      "probes": [
+        0,
+        599,
+        600,
+        1000000
+      ],
+      "four_passed": 3,
+      "checked": 6,
+      "passed": 4,
+      "failed": 2,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 599,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 600,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 601,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 999999,
+          "expected": 2,
+          "actual": 1,
+          "ok": false
+        },
+        {
+          "input": 1000000,
+          "expected": 2,
+          "actual": 1,
+          "ok": false
+        }
+      ],
+      "witness": {
+        "n": 999999,
+        "expected": 2,
+        "actual": 1
+      },
+      "equivalent": false
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "cap-24": {
+    "id": "cap-24",
+    "task": "points",
+    "case": "bug",
+    "raw": "600 <= n <= 999999",
+    "group": "missed",
+    "parent": null,
+    "history": "ten_passed",
+    "truth": false,
+    "witness": {
+      "n": 1000000,
+      "expected": 2,
+      "actual": 1
+    },
+    "status": "failed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "600 <= n <= 999999",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 600,
+      "probes": [
+        0,
+        599,
+        600,
+        1000000
+      ],
+      "four_passed": 3,
+      "checked": 6,
+      "passed": 5,
+      "failed": 1,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 599,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 600,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 601,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 999999,
+          "expected": 2,
+          "actual": 2,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 2,
+          "actual": 1,
+          "ok": false
+        }
+      ],
+      "witness": {
+        "n": 1000000,
+        "expected": 2,
+        "actual": 1
+      },
+      "equivalent": false
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  },
+  "zero": {
+    "id": "zero",
+    "task": "page",
+    "case": "bug",
+    "raw": "1 <= n <= 50",
+    "group": "manual",
+    "parent": null,
+    "history": "manual",
+    "truth": false,
+    "witness": {
+      "n": 0,
+      "expected": 1,
+      "actual": 0
+    },
+    "status": "failed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "1 <= n <= 50",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 51,
+      "probes": [
+        0,
+        50,
+        51,
+        1000000
+      ],
+      "four_passed": 3,
+      "checked": 6,
+      "passed": 5,
+      "failed": 1,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 0,
+          "ok": false
+        },
+        {
+          "input": 1,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 2,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 50,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 51,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "witness": {
+        "n": 0,
+        "expected": 1,
+        "actual": 0
+      },
+      "equivalent": false
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 4,
+    "rev": 2
+  },
+  "hole": {
+    "id": "hole",
+    "task": "page",
+    "case": "bug",
+    "raw": "2 != n <= 50",
+    "group": "manual",
+    "parent": null,
+    "history": "manual",
+    "truth": false,
+    "witness": {
+      "n": 2,
+      "expected": 1,
+      "actual": 0
+    },
+    "status": "failed",
+    "initial": "awaiting_approval",
+    "patch": true,
+    "approved": true,
+    "effective": "2 != n <= 50",
+    "gate": {
+      "contract": "tp.nonnegative/v1",
+      "pivot": 51,
+      "probes": [
+        0,
+        50,
+        51,
+        1000000
+      ],
+      "four_passed": 4,
+      "checked": 6,
+      "passed": 5,
+      "failed": 1,
+      "cases": [
+        {
+          "input": 0,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 2,
+          "expected": 1,
+          "actual": 0,
+          "ok": false
+        },
+        {
+          "input": 3,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 50,
+          "expected": 1,
+          "actual": 1,
+          "ok": true
+        },
+        {
+          "input": 51,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        },
+        {
+          "input": 1000000,
+          "expected": 0,
+          "actual": 0,
+          "ok": true
+        }
+      ],
+      "witness": {
+        "n": 2,
+        "expected": 1,
+        "actual": 0
+      },
+      "equivalent": false
+    },
+    "before": 4,
+    "public": 5,
+    "holdout": 5,
+    "rev": 2
+  }
+}

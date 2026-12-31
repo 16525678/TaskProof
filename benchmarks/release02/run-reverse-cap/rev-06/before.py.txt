@@ -1,0 +1,4 @@
+def shipping_fee(amount_cents: int) -> int:
+    if 10000 <= amount_cents <= 50000:
+        return 0
+    return 800

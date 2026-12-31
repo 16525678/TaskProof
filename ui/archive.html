@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>TaskProof · DeepSeek 修复实验室 · v1.0</title>
+<style>@@STYLE@@</style>
+</head>
+<body class="archive">
+@@SPRITE@@
+<a class="skip" href="#sample">跳到修复回放</a>
+<header class="barhead">
+ <div class="wrap navline">
+  <a class="brand" href="#overview">@@BRAND@@ TaskProof</a>
+  <nav class="navgroup" aria-label="演示分区">
+   <a href="#overview" aria-current="location">{{dash}}实验概览</a>
+   <a href="#sample">{{replay}}修复回放</a>
+   <a href="#retry">{{fork}}重试对照</a>
+   <a href="#bounds">{{checks}}边界实验</a>
+   <a href="#records">{{meter}}调用明细</a>
+  </nav>
+  <div class="navtools">
+   <span class="status" title="本页不请求外部资源"><span class="led"></span>离线演示</span>
+   <span class="separator"></span>
+   @@THEME@@
+  </div>
+ </div>
+</header>
+<main class="wrap">
+ <section id="overview" aria-labelledby="heroTitle">
+  <div class="hero">
+   <div class="hero-text">
+    <div class="eyebrow"><span class="signal">{{bolt}}</span>DeepSeek Flash <span class="divider"></span><span class="edition">v1.0 · 离线回放</span></div>
+    <h1 id="heroTitle">代码修复实验室</h1>
+    <p>同一份回答，为什么旧版拒绝、新版通过？<br class="hero-break">226 次 DeepSeek 实测记录，<a class="r10Link" id="reviewLink" href="#review10">查看 1.0 验收复盘</a>。</p>
+    <div class="main-actions">
+      <a href="#sample" class="primary" id="start">{{play}}回放一次修复</a>
+      <button id="jumpSearch" class="btn" type="button">{{search}}查找记录 <kbd>/</kbd></button>
+    </div>
+   </div>
+   <div class="hero-art">@@LAYERS@@</div>
+  </div>
+  <div class="panel strip" id="totals" aria-label="实验数据摘要"></div>
+ </section>
+ @@QUALIFY@@
+ <noscript>本地交互需要启用 JavaScript；本页不联网。</noscript>
+ <section class="chapter" id="sample" aria-labelledby="sampleTitle">
+   <div class="chapter-title">
+    <div class="title-group"><span class="number">01</span><h2 id="sampleTitle">修复回放</h2></div>
+    <button id="snapshot" class="smallbtn" type="button" aria-haspopup="dialog">{{expand}}原始实测截图</button>
+   </div>
+   <article class="panel replay">
+     <div class="case-head">
+      <div>
+       <h3>列名转序号 <span class="filetag">openpyxl 3.1.5</span></h3>
+       <p>为什么 <code>AZ</code> 能转成 <code>52</code>，而 <code>b</code> 却报错？</p>
+      </div>
+      <div id="phase" class="seg trio" role="group" aria-label="回放阶段">
+       <button type="button" data-stage="0">原始故障</button>
+       <button type="button" data-stage="1">模型提案</button>
+       <button type="button" data-stage="2">验收结果</button>
+      </div>
+     </div>
+     <div class="dual">
+      <div class="pane"><div id="diffArea"></div><div class="trace-line" id="traceLine"></div></div>
+      <div class="pane"><div class="case-table" id="caseTable"></div><div class="trace-line" id="caseNote"></div></div>
+     </div>
+     <div class="step-desc" aria-live="polite">
+       <span class="explain" id="stepExplanation"></span>
+       <button class="primary" type="button" id="advance"></button>
+     </div>
+   </article>
+   <div class="deeper">
+    <section class="panel results-inset">
+     <div class="spread"><h3>各阶段验收</h3><span class="hint">点击一行查看记录</span></div>
+     <div id="rates"></div>
+     <p class="hint">各阶段的计数单位不同。v0.5 包含人工拒绝，单独列为审批流程，不计入通过率比较。</p>
+    </section>
+    <section class="panel finding">
+     <div class="spread"><h3>公开测试也会漏掉边界</h3><span class="pill">v0.3</span></div>
+     <p>分页允许 0 到 50 条。模型把最小值改成了 1，恰好公开样例里没有 0。</p>
+     <pre class="inequality"><code><span>1</span> &lt;= n &lt;= 50</code></pre>
+     <div class="examples"><div><span>公开输入　1</span><b class="pos">{{check}}通过</b></div><div><span>保留输入　0</span><b class="neg">{{close}}被拦截</b></div></div>
+     <button id="findPage" type="button" class="as-link">查看 3 次原始选择 {{right}}</button>
+    </section>
+   </div>
+ </section>
+ <section class="chapter" id="retry" aria-labelledby="retryTitle">
+  <div class="chapter-title">
+   <div class="title-group"><span class="number">02</span><h2 id="retryTitle">重试对照</h2></div>
+   <span class="hint">同一批失败样本 · 8 组配对</span>
+  </div>
+  <div class="panel retry-box">
+   <div class="compare-top">
+    <div>
+     <h3>再问一遍，还是给出错误信息？</h3>
+     <p>从首轮失败中选出 8 条：6 条格式不合规，2 条未通过公开样例。每条原样重试一次，再给出公开错误信息重试一次。</p>
+    </div>
+    <div class="twins" id="twins" aria-label="两种重试方式的通过情况"></div>
+   </div>
+   <div class="compare">
+    <div class="select-case">
+     <label for="pair" class="hint">选择一组</label>
+     <div class="select"><select id="pair" aria-label="重试样本"></select>{{down}}</div>
+     <div class="row">
+      <button class="icon-btn" id="lastPair" type="button" aria-label="上一组" data-tip="上一组">{{left}}</button>
+      <span id="pairNum" class="mono"></span>
+      <button class="icon-btn" id="nextPair" type="button" aria-label="下一组" data-tip="下一组">{{right}}</button>
+     </div>
+    </div>
+    <div id="triptych" aria-live="polite"></div>
+    <p class="pair-note" id="pairNote"></p>
+   </div>
+   <p class="hint caveat">{{info}}<span>补充错误信息后，7 条修复、1 条正确保留原代码。只反映这 8 条定向补测，不覆盖首轮成绩。</span></p>
+  </div>
+ </section>
+ @@BOUNDS@@
+ <section class="chapter" id="records" aria-labelledby="recordTitle">
+  <div class="chapter-title">
+   <div class="title-group"><span class="number">04</span><h2 id="recordTitle">调用明细</h2></div>
+   <button class="smallbtn" id="export" type="button">{{save}}导出 JSON</button>
+  </div>
+  <div class="panel explorer">
+   <div class="filters">
+    <label class="search">{{search}}<input type="search" aria-label="搜索调用编号或回答" id="q" maxlength="180" placeholder="搜索编号或回答，例如 07-sheet" autocomplete="off"></label>
+    <div class="select"><select id="scope" aria-label="按阶段筛选">
+      <option value="">全部阶段</option><option value="02-">0.2 · 工具选择</option><option value="03-">0.3 · 选择候选</option>
+      <option value="04-">0.4 · 生成条件</option><option value="05-">0.5 · 审批流程</option>
+      <option value="06-">0.6 · 输入因素</option><option value="07-">0.7 · 受限修复</option>
+      <option value="08-blind-">0.8 · 原样重试</option><option value="08-feedback-">0.8 · 带反馈重试</option>
+      <option value="08-web-">0.8 · 浏览器实测</option>
+     </select>{{down}}</div>
+    <div class="select"><select id="verdict" aria-label="按判定筛选"><option value="">全部判定</option></select>{{down}}</div>
+    <button type="button" id="clear" class="smallbtn">重置</button>
+   </div>
+   <div class="spread count"><span role="status" id="count"></span><span class="hint">点开编号查看原回答与耗时</span></div>
+   <div class="scrollbox" role="region" aria-label="生成记录" tabindex="0">
+    <table class="trace">
+      <thead><tr><th scope="col">调用编号</th><th scope="col">模型回答</th><th scope="col">判定</th><th scope="col">输入 / 输出</th><th scope="col" id="timeHeader" aria-sort="none"><button type="button" id="sort">耗时 <span>↕</span></button></th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+    <div id="empty" hidden><p>没有匹配的记录</p><button class="as-link" type="button" id="showAll">清除筛选 {{right}}</button></div>
+   </div>
+   <div class="records-end"><span>主实验 209 次　·　补测 16 次　·　独立实测 1 次</span><span class="mono">deepseek-flash</span></div>
+  </div>
+ </section>
+</main>
+<footer class="wrap foot">
+ <p>TaskProof　/　界面 v1.0　·　实验对象为人工设置故障的函数副本，并非上游项目缺陷。</p>
+ <a href="#overview" class="as-link">返回顶部 {{right}}</a>
+</footer>
+<dialog id="viewer" aria-labelledby="screenTitle">
+ <div class="spread d-head"><h2 id="screenTitle">工作台原始截图 · v0.8</h2><button class="icon-btn" aria-label="关闭原始截图" type="button" data-dismiss="viewer">{{close}}</button></div>
+ <p>这是生成记录时的旧版工作台，非本次界面回放。模型调用编号：08-web-live。</p>
+ <img src="data:image/jpeg;base64,@@SCREEN@@" alt="旧版工作台在批准后显示公开、保留和扩展网格均通过">
+</dialog>
+<dialog id="recordModal" aria-labelledby="recTitle">
+ <div class="spread d-head"><h2 id="recTitle">调用详情</h2><button type="button" class="icon-btn" aria-label="关闭详情" data-dismiss="recordModal">{{close}}</button></div>
+ <div id="payload"></div>
+</dialog>
+<div id="toast" role="status" hidden></div>
+<script id="bundle" type="application/json">@@BUNDLE@@</script>
+<script>@@JS@@</script>
+</body>
+</html>
